@@ -1,0 +1,12 @@
+name: theme-advisor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - openai>=1.40
+      - pydantic>=2.7
+      - pydantic-settings>=2.3
+      - python-dotenv>=1.0
+      - rich>=13.7
