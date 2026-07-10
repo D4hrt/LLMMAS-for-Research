@@ -2,13 +2,14 @@
 
 制御の流れ(図と対応):
     ②面談 → ①調査プラン(切り口N個+検索クエリ)
-          → [各切り口ごとに arXiv検索(RAG) → 深掘り分析⇄評価 の自己批評ループ] → 完了
+          → [各切り口ごとに 論文検索(RAG) → 文献マップ生成⇄忠実性チェック の自己批評ループ] → 完了
 
-深掘り⇄評価 は Reflexion に対応:
-    Actor      = 深掘り分析 (analyze_direction, 実論文に接地)
-    Evaluator  = 新規性・妥当性評価 (evaluate_direction)
-    Reflection = 評価が返す critique を蓄積し(エピソード記憶)、分析の再試行に渡す
+文献マップ⇄チェック は Reflexion に対応:
+    Actor      = 文献マップ生成 (map_literature, 実論文に接地)
+    Evaluator  = 忠実性チェック (check_faithfulness, 新規性ではなく捏造/無関係を検査)
+    Reflection = チェックが返す critique を蓄積し(エピソード記憶)、再生成に渡す
 """
+import statistics
 from typing import Callable
 
 from . import agents, retrieval
@@ -18,8 +19,8 @@ from .schemas import (
     StudentProfile,
     Angle,
     Paper,
-    DirectionVerdict,
     DirectionResult,
+    DirectionSignals,
 )
 
 # 進捗を CLI に伝えるためのコールバック(なければ黙る)
@@ -30,47 +31,47 @@ def _noop(_: str) -> None:
     pass
 
 
+def _compute_signals(papers: list[Paper]) -> DirectionSignals:
+    """LLMではなくデータから客観シグナルを計算する(被引用数・出版年レンジ・論文数)。"""
+    years = [p.year for p in papers if p.year]
+    cites = [p.citation_count for p in papers if p.citation_count is not None]
+    return DirectionSignals(
+        num_papers=len(papers),
+        year_min=min(years) if years else None,
+        year_max=max(years) if years else None,
+        median_citations=int(statistics.median(cites)) if cites else None,
+    )
+
+
 def refine_direction(
     profile: StudentProfile,
     angle: Angle,
     papers: list[Paper],
     report: Reporter = _noop,
 ) -> DirectionResult:
-    """1つの切り口について 深掘り⇄評価 の Reflexion ループを回し、素材を確定する。
+    """1つの切り口について 文献マップ生成⇄忠実性チェック の Reflexion ループを回す。
 
-    C(ループ改良):
-      - ベスト版を保持: 最も overall_score が高かった版を最終結果として残す
-        (再分析で悪化した場合に上書きしない)。
-      - 早期打ち切り: 再分析でスコアが改善しなければ、上限を待たずに止める
-        (改善しないループを無駄に回さない)。
+    新規性の採点はしない。チェックは「地図が論文に忠実か・無関係論文が無いか」の門番で、
+    問題があれば critique を返して作り直させ、忠実になったら(または上限で)確定する。
     """
     reflections: list[str] = []  # エピソード記憶(過去の批評)
 
-    direction = agents.analyze_direction(profile, angle, papers, reflections)
-    assessment = agents.evaluate_direction(profile, direction, papers)
-    best_dir, best_assess = direction, assessment  # ベスト版
+    lit_map = agents.map_literature(profile, angle, papers, reflections)
+    check = agents.check_faithfulness(lit_map, papers)
 
-    while (
-        assessment.verdict == DirectionVerdict.needs_revision
-        and len(reflections) < settings.max_revisions
-    ):
+    while not check.ok and len(reflections) < settings.max_revisions:
         report(
-            f"    ↳ 深掘り不足 (新規{assessment.novelty_score}/妥当{assessment.soundness_score})。"
-            f"批評を反映して再分析 [{len(reflections) + 1}/{settings.max_revisions}]"
+            f"    ↳ 忠実性に問題 ({len(check.issues)}件: 捏造/無関係/取りこぼし)。"
+            f"修正して再生成 [{len(reflections) + 1}/{settings.max_revisions}]"
         )
-        reflections.append(assessment.critique)                       # 反省文を記憶に追加
-        direction = agents.analyze_direction(profile, angle, papers, reflections)  # 記憶を渡して再試行
-        assessment = agents.evaluate_direction(profile, direction, papers)
-
-        if assessment.overall_score > best_assess.overall_score:
-            best_dir, best_assess = direction, assessment  # 改善したので更新
-        else:
-            report("    ↳ 改善が見られないため早期打ち切り(ベスト版を採用)")
-            break
+        reflections.append(check.critique)                          # 反省文を記憶に追加
+        lit_map = agents.map_literature(profile, angle, papers, reflections)  # 記憶を渡して再生成
+        check = agents.check_faithfulness(lit_map, papers)
 
     return DirectionResult(
-        direction=best_dir,
-        assessment=best_assess,
+        lit_map=lit_map,
+        check=check,
+        signals=_compute_signals(papers),
         papers=papers,
         revision_count=len(reflections),
         reflections=reflections,
@@ -110,7 +111,7 @@ def run(
             source=settings.source,
             s2_key=settings.semantic_scholar_api_key,
         )
-        report(f"    → {len(papers)}件取得。深掘り⇄評価中...")
+        report(f"    → {len(papers)}件取得。文献マップ生成⇄忠実性チェック中...")
         result = refine_direction(state.profile, angle, papers, report)
         state.results.append(result)
 

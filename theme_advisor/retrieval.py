@@ -113,7 +113,7 @@ def search_openalex(query: str, max_results: int = 5) -> list[Paper]:
         {
             "search": query,
             "per_page": max_results,
-            "select": "id,display_name,publication_year,authorships,abstract_inverted_index,primary_location",
+            "select": "id,display_name,publication_year,authorships,abstract_inverted_index,primary_location,cited_by_count",
         }
     )
     raw = _fetch(f"{_OPENALEX}?{params}")
@@ -139,6 +139,7 @@ def search_openalex(query: str, max_results: int = 5) -> list[Paper]:
                 url=loc.get("landing_page_url") or w.get("id", ""),
                 arxiv_id=(w.get("id", "").rsplit("/", 1)[-1]),  # OpenAlex ID (Wxxxx)
                 abstract=_reconstruct_abstract(w.get("abstract_inverted_index"))[:1500],
+                citation_count=w.get("cited_by_count"),
             )
         )
     return papers
@@ -156,7 +157,7 @@ def search_semantic_scholar(query: str, max_results: int = 5, api_key: str = "")
         {
             "query": query,
             "limit": max_results,
-            "fields": "title,abstract,year,authors,url,externalIds",
+            "fields": "title,abstract,year,authors,url,externalIds,citationCount",
         }
     )
     headers = {"x-api-key": api_key} if api_key else None
@@ -180,6 +181,7 @@ def search_semantic_scholar(query: str, max_results: int = 5, api_key: str = "")
                 url=w.get("url") or "",
                 arxiv_id=ident,
                 abstract=(w.get("abstract") or "")[:1500],
+                citation_count=w.get("citationCount"),
             )
         )
     return papers

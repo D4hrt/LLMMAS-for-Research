@@ -3,9 +3,13 @@
 学生の興味をもとに、複数の LLM エージェントが協調して
 **「研究テーマを考えるための素材」** を生成・比較する CLI システム。
 
-完成したテーマ案を渡すのではなく、**方向性・背景・課題・今後の研究可能性・
-新規性の切り込みどころ** を、実在論文（arXiv / Semantic Scholar）に接地した形で
-提示し、学生自身が考えて絞り込むのを支援する。
+完成したテーマ案を渡すのではなく、**方向性ごとに「関連論文の地図」**——
+各論文の忠実な要約・被引用数・出版年、共通して扱う課題、論文自身が述べる今後の課題——
+を提示し、学生が実際の論文を読んで自分のテーマを絞り込むのを支援する。
+
+> **設計方針（重要）**: 「要約から新規性を判定する」ことはしない。要約数本から新規性を
+> 正しく判断するのは人間でも不可能で、やれば“それっぽいが根拠のないスコア”になるため。
+> 代わりに **「関連論文が何を言っているかを忠実に伝える文献マップ」** を支援の形とする。
 
 > 現状の接地は **論文の abstract（要約）レベル**まで（本文は未参照）。詳細は §4.3。
 
@@ -48,10 +52,10 @@
                           │   ▲ read / write
                           ▼   │        ┌──────────────────────────────┐
      ┌────────────────────────┼───────▶│  Blackboard: ResearchState    │
-     │  ②面談    ①調査プラン   深掘り⇄評価│   - profile (関心像)          │
+     │  ②面談    ①調査プラン  マップ⇄チェック│  - profile (関心像)          │
      │  Agent     Agent        Agents   │   - plan (俯瞰+切り口N個)      │
      └───┬──────────┬────────────┬──────│   - results[] (方向性ごとの    │
-         │          │            │     │       素材+評価+参照論文)      │
+         │          │            │     │    文献マップ+忠実性+シグナル)  │
          ▼          ▼            ▼     └──────────────────────────────┘
       逆質問で   切り口ごとに   arXiv/S2
       関心を絞る 英語クエリ生成  で実論文取得(RAG)
@@ -59,8 +63,8 @@
 
  実行フロー:
    ②面談 → ①調査プラン(俯瞰 + 互いに直交する切り口をN個 + 各切り口の英語検索クエリ)
-        → 各切り口ごとに:  論文検索(RAG) → [ ③深掘り分析 ⇄ ④評価 ] の自己批評ループ
-        → 比較表 + 各方向性の素材(参考文献つき) を出力
+        → 各切り口ごとに:  論文検索(RAG) → [ ③文献マップ生成 ⇄ ④忠実性チェック ] の自己批評ループ
+        → 比較表(論文数/年/被引用/忠実性) + 各方向性の文献マップ を出力
 ```
 
 ---
@@ -71,11 +75,14 @@
 |---|---|---|---|
 | **②面談** | 興味・関心を逆質問で具体化（スキルや制約は聞かない） | 自由入力＋回答 | `ClarifyingQuestions` → `StudentProfile` |
 | **①調査プラン** | 分野を俯瞰し、互いに直交する切り口を N 個立て、各切り口に英語検索クエリを付ける | `StudentProfile` | `SurveyPlan`(overview + `Angle`×N) |
-| **③深掘り分析** | 取得した実論文だけに接地して素材を書く（Reflexion の Actor） | `Angle` + 実論文 + 過去の批評 | `ResearchDirection` |
-| **④評価** | 新規性と接地度で採点し、不足なら具体的に批評（Reflexion の Evaluator） | `ResearchDirection` + 実論文(abstract付き) | `DirectionAssessment` |
+| **③文献マップ生成** | 取得論文を忠実に地図化（新規性は判定しない）（Reflexion の Actor） | `Angle` + 実論文 + 過去の批評 | `LiteratureMap` |
+| **④忠実性チェック** | 地図が論文に忠実か・無関係論文が無いかを検査（Reflexion の Evaluator を転用） | `LiteratureMap` + 実論文(abstract付き) | `FaithfulnessCheck` |
 
-`ResearchDirection` が出す素材:
-`overview / background / key_challenges / related_work / future_directions / novelty_opportunities`
+`LiteratureMap` が出す素材:
+`overview / paper_digests（各論文の忠実な要約）/ common_challenges / open_questions（論文自身が述べる今後の課題）`
+
+加えて、各方向性には LLM ではなく**データから計算する客観シグナル** `DirectionSignals`
+（論文数・出版年レンジ・被引用数の中央値）が付く。
 
 各エージェントの入出力型は [schemas.py](theme_advisor/schemas.py) に定義し、
 それらを束ねた `ResearchState` が Blackboard になる。
@@ -116,30 +123,30 @@
       "query": "social simulation applications agent cooperation" } ] }
 ```
 
-**③深掘り分析** `analyze_direction`（Reflexion の Actor）
+**③文献マップ生成** `map_literature`（Reflexion の Actor）
 ```
 入力: Angle + 取得した実論文(abstract付き) + 過去の批評(reflections)
-出力(ResearchDirection):
-{ "title": "Theoretical Frameworks for Multi-Agent Cooperation",
-  "overview": "MARLにおける協調の理論的枠組みとアルゴリズムの開発が目指されている…",
-  "background": "協調は複雑タスクを効率的に解くために重要で…",
-  "key_challenges": ["限られた通信帯域での効果的な通信", "動的環境での合意形成"],
-  "related_work": ["通信が協調を促進すると示したサーベイ (2203.08975)",
-                   "エージェント間の相互作用で共同方策を学習するVPPを提案 (2004.08883)"],
-  "future_directions": ["リアルタイム適応の通信メカニズム", "双方向チーム形成の理解"],
-  "novelty_opportunities": ["通信効率を最大化する新アルゴリズム", "倫理的合意形成のフレームワーク"] }
+出力(LiteratureMap):
+{ "title": "Collaborative Strategies in MARL",
+  "overview": "MARLの協調戦略、特に通信・協力メカニズムの最適化が活発…",
+  "paper_digests": [
+    { "ref": "W1918371733",
+      "summary": "分散型RL手法QD-learningを提案し、局所コストデータで協調してコスト最小化を図る。" },
+    { "ref": "W2099618002",
+      "summary": "MARLの包括的サーベイ。学習ダイナミクスの安定性や他者への適応を中心課題として整理。" } ],
+  "common_challenges": ["エージェント間の情報交換の最適化", "協調的な行動パターンの出現"],
+  "open_questions": ["学習ダイナミクスの安定性をどう保証するか", "通信の効率をどう高めるか"] }
 ```
 
-**④評価** `evaluate_direction`（Reflexion の Evaluator）
+**④忠実性チェック** `check_faithfulness`（Reflexion の Evaluator を転用）
 ```
-入力: ResearchDirection + 実論文(abstract付き)
-出力(DirectionAssessment):
-{ "novelty_score": 4, "soundness_score": 5, "overall_score": 4,
-  "verdict": "solid",
-  "strengths": ["協調の理論に接地した新アルゴリズムの余地が明確"],
-  "concerns": ["倫理的合意形成の具体化がやや弱い"],
-  "critique": "" }              // needs_revision のときは③への具体的な改善指摘が入る
+入力: LiteratureMap + 実論文(abstract付き)
+出力(FaithfulnessCheck):
+{ "faithful": true, "relevance_ok": true,
+  "issues": [],                 // 捏造/無関係/取りこぼしがあれば名指しで列挙
+  "critique": "" }              // 問題があるとき地図生成への修正指示
 ```
+※ 新規性の採点はしない。検査するのは「地図が論文に忠実か・無関係論文が無いか」だけ。
 
 ---
 
@@ -149,24 +156,25 @@
 入力を一発で受け取らず、面談エージェントが逆質問して関心を絞ってから走る。
 「黙って一発回答する ChatGPT」との差別化点。
 
-### 4.2 自己批評ループ（Reflexion）
-`③深掘り分析`（Actor）⇄ `④評価`（Evaluator）を反復し、評価の批評を
-**「反省文」としてエピソード記憶に蓄積** して次の分析に渡す（Reflexion / Self-Refine 系）。
+### 4.2 自己批評ループ（Reflexion → 忠実性チェックに転用）
+`③文献マップ生成`（Actor）⇄ `④忠実性チェック`（Evaluator）を反復し、チェックの批評を
+**「反省文」としてエピソード記憶に蓄積** して次の生成に渡す（Reflexion / Self-Refine 系）。
+新規性の採点ではなく、**「捏造・無関係論文・取りこぼし」を潰す門番**として使う（実現可能で有用）。
 
-- `verdict == needs_revision` の間だけ、最大 `MAX_REVISIONS` 回まで再分析。
-- **ベスト版保持**: 最も総合スコアが高かった版を最終結果に残す（再分析で悪化しても上書きしない）。
-- **早期打ち切り**: 再分析でスコアが改善しなければ上限を待たず停止（無駄なループを回さない）。
+- 地図が忠実（`faithful` かつ `relevance_ok` かつ `issues` 空）になるまで、
+  最大 `MAX_REVISIONS` 回まで再生成。
+- チェックが問題を名指しで返し、生成側がそれを反映して作り直す。
 
 実装は [orchestrator.py: refine_direction](theme_advisor/orchestrator.py)。
 
 ### 4.3 実論文への接地（RAG）
 `①調査プラン` が切り口ごとに英語検索クエリを生成 → [retrieval.py](theme_advisor/retrieval.py)
-が arXiv / Semantic Scholar から実論文（title・abstract）を取得 → `③深掘り分析` の
-プロンプトに注入し、**related_work は取得論文だけに基づく（引用の創作を禁止）**。
-`④評価` にも abstract を渡し、**接地しているか（一般論でないか）を実際に検証**させる。
+が arXiv / Semantic Scholar から実論文（title・abstract・被引用数）を取得 → `③文献マップ生成` の
+プロンプトに注入し、**要約は取得論文だけに基づく（引用の創作を禁止）**。
+`④忠実性チェック` にも abstract を渡し、**地図が論文に忠実か（捏造・無関係が無いか）を実際に検証**させる。
 
 これにより「LLM がクエリを作る → 実際に論文を引く → その実データだけを根拠に
-書かせ・評価させる」という検索拡張生成（RAG）の標準形になっている。
+書かせ・忠実性を検証する」という検索拡張生成（RAG）になっている。
 
 > **⚠️ 現状の重要な制約：参照しているのは「abstract（要約）」までで、論文本文は読んでいない。**
 > 取得しているのは各論文の title と abstract のみで、PDF・本文（手法・実験・結果・
@@ -176,17 +184,22 @@
 
 ---
 
-## 5. 評価の校正（重要）
+## 5. 「新規性採点」をやめ、「忠実性チェック＋客観シグナル」にした理由
 
-`④評価` の採点は [agents.py](theme_advisor/agents.py) の `_EVALUATOR_SYS` に定義。
+要約（abstract）数本から研究の新規性を判定するのは人間でも不可能で、無理に
+スコア化すると“それっぽいが根拠のない数字”になる。そこで本システムは新規性の採点を廃止し、
+次の2本立てに置き換えた。
 
-- **novelty_score**（新規性の余地, 1–5）: 既存研究と差別化できる切り込みが明確で独自か。
-- **soundness_score**（妥当性・深さ, 1–5）: **提示論文に接地しているか**。related_work が
-  具体的な論文（arXiv ID / タイトル）を挙げ内容に即していれば最低でも 4。
-- **鉄則**: 「一般論だ」等の抽象的批判を禁止し、批判は必ず
-  『どの記述が、どの論文(ID)のどの内容と食い違う／取りこぼしているか』を名指しで書かせる
-  （名指しできない批判では減点しない）。→ 中身を読まないテンプレ批判を防ぐ。
-- **判定(verdict)**: `solid`(novelty≥4 かつ soundness≥3) / `needs_revision` / `weak`。
+- **忠実性チェック（LLM）**: `④` は新規性ではなく「地図が論文に忠実か・無関係論文が
+  混じっていないか」だけを検査する（[agents.py](theme_advisor/agents.py) の `_CHECKER_SYS`）。
+  `issues` は『どの記述がどの論文(ID)のどの内容と食い違う／無関係か』を名指しで挙げさせ、
+  合格（`faithful` かつ `relevance_ok` かつ `issues` 空）まで Reflexion で直す。
+- **客観シグナル（データ計算, LLM不使用）**: 各方向性に **論文数・出版年レンジ・被引用数の中央値**
+  を付ける（[orchestrator.py: _compute_signals](theme_advisor/orchestrator.py)）。被引用数は
+  「その方向が定番か最前線か」を測るデータ根拠になる（Semantic Scholar / OpenAlex 由来）。
+
+> 補足: Semantic Scholar は関連度ランキングが高被引用の定番論文を優先しがちで、結果が
+> やや古めに寄ることがある。「最新の動向」を重視したい場合は arXiv（新しさ順）の方が向く。
 
 > 補足: abstract のみに接地する現状では素材の深さに天井があるため、方向性間の
 > スコア差は付きにくい。より深い差別化は本文（手法・結果・limitations）まで読む
@@ -255,9 +268,11 @@ python -m theme_advisor.main --source semanticscholar # Semantic Scholar を使�
 ## 10. 開発フェーズ
 
 - **Phase 1**（済）: マルチエージェント骨格 + 能動的ヒアリング + Reflexion 自己批評ループ
-- **Phase 2**（済）: 実論文検索による接地（RAG, arXiv / Semantic Scholar）+ 評価の校正
-- **Phase 3**（予定）: **本文RAG** — PDF取得・パース・章単位チャンク検索で、手法・結果・
-  limitations まで読み込み、素材の深さと方向性間の差別化を強化
+- **Phase 2**（済）: 実論文検索による接地（RAG, arXiv / Semantic Scholar / OpenAlex）
+- **Phase 2.5（設計転換, 済）**: 「要約から新規性判定」は不可能と判断し、支援を
+  **「関連論文マップ（忠実な要約＋被引用シグナル）」** に再設計。評価を忠実性チェックに転用。
+- **Phase 3（予定, 本文RAGの限定導入）**: 上位論文の **future work / limitations 節だけ**を
+  本文から抽出し、`open_questions`（論文が述べる今後の課題）を深掘り。PDF/HTML取得 → 該当節抽出。
 - **将来**: 本システムの LangGraph 版（状態遷移図の自動生成）
 
 ---
@@ -298,64 +313,45 @@ python -m theme_advisor.main --source semanticscholar # Semantic Scholar を使�
   query は検索に効く具体的な専門用語を3〜6語で(日本語の直訳ではなく英語の技術用語)。
 ```
 
-### ③深掘り分析 `_ANALYST_SYS`（Reflexion の Actor）
+### ③文献マップ生成 `_MAPPER_SYS`（Reflexion の Actor）
 ```
-あなたは研究の方向性を深掘りする分析エージェントです。
-与えられた方向性と、arXivから取得した実在論文をもとに、
-学生がテーマを考えるための「素材」を作ってください。
-完成したテーマ案や具体的な実験手順は出さないこと。あくまで考える材料を提供する。
+あなたは研究分野の文献を地図化するエージェントです。
+与えられた方向性と、取得した実在論文(abstract付き)をもとに、
+学生がテーマを考える出発点となる「文献マップ」を作ってください。
 
-含めるべき内容:
-- overview: この方向性で何が研究されているか
-- background: 背景・なぜ重要か
-- key_challenges: 何を課題にしているか
-- related_work: 関連研究・最近の動向
-- future_directions: 論文で示唆される今後の研究可能性
-- novelty_opportunities: この分野で新規性をどこに見出せるか(切り込みどころ)
+【最重要・これは支援方針そのもの】
+- あなたの仕事は「新規性を判定する」ことではない。要約からの新規性判断は不可能なので試みないこと。
+- あなたの仕事は「提示された実在論文が何を言っているかを、忠実に・正確に伝える」こと。
 
-【最重要・厳守】related_work は、提示された実在論文だけに基づいて書くこと。
-論文名・著者・年号を創作してはならない。提示論文が不十分なら related_work は
-その範囲で控えめに書くこと(存在しない引用を絶対に作らない)。
-各 related_work 項目は「その論文の要点を日本語で1〜2文に要約し、末尾に (arXiv ID) を付す」形式で書くこと。
-英語 abstract の丸写しは禁止(必ず自分の言葉で要約する)。
-future_directions と novelty_opportunities は、提示論文のabstractで語られる
-限界や今後の課題を根拠に、そこからの差分として述べること。
+出力する内容:
+- overview: これらの論文から見て、この方向で今どんな研究が活発かの俯瞰
+- paper_digests: 各論文について ref(arXiv ID か タイトル) と summary(その論文が何をしたかの
+  忠実な日本語要約1〜2文)。提示された論文だけを対象にし、存在しない論文を足さない。
+- common_challenges: これらの論文が共通して扱っている課題
+- open_questions: 論文自身が abstract で述べている未解決問題・今後の課題。
+  論文が明示していないことを推測で「未解決」と書かない(創作禁止)。abstractに無ければ控えめに。
 
-【改善】過去の試行で評価から指摘(reflection)が渡された場合は、その指摘を必ず反映し、
-前回より深く・新規性の在り処が明確になるように分析し直してください。
+【厳守】すべて提示論文の abstract に忠実であること。論文名・著者・年号・数値・主張を創作しない。
+英語 abstract の丸写しはせず、日本語で正確に要約する。
+
+【改善】過去の試行でチェックから指摘(reflection)が渡された場合は、その指摘を必ず反映し、
+より忠実で正確な地図に作り直すこと。
 ```
 
-### ④評価 `_EVALUATOR_SYS`（Reflexion の Evaluator）
+### ④忠実性チェック `_CHECKER_SYS`（Reflexion の Evaluator を転用）
 ```
-あなたは研究の方向性を評価する査読者です。
-提示された「方向性の分析(素材)」を、下の abstract 付き実在論文と照らして採点してください。
+あなたは文献マップの忠実性を検査する校閲者です。
+新規性や研究の善し悪しは評価しません。検査するのは次の2点だけです。
 
-# novelty_score: 新規性の余地(既存研究と差別化できる切り込みが明確で独自か)
-  5 = 既存研究と明確に差別化された独自の切り込みが複数あり、具体的
-  4 = 明確な切り込みが1つはある
-  3 = ありそうだが一般的("LLMと融合"など誰でも言えるレベル)
-  2 = ほぼ既存研究の焼き直し   / 1 = 新規性が見当たらない
+1. faithful: 地図の各記述(overview / paper_digests / common_challenges / open_questions)が、
+   下の実在論文の abstract に忠実か。捏造(存在しない論文・書かれていない主張・誤った数値や
+   結論)が無いか。paper_digests の要約が対応論文の abstract と食い違っていないか。
+2. relevance_ok: 取り上げた論文が、この方向性に実際に関連しているか(無関係な論文を
+   地図に混ぜていないか)。
 
-# soundness_score: 妥当性・深さ(提示論文に接地しているか)
-  5 = 提示論文の中身を的確に踏まえ、課題・関連研究が具体的で深い
-  4 = 提示論文を引用し内容にほぼ即して整理できている(多少の粗さは許容)
-  3 = 論文への言及はあるが表面的、または一部が一般論
-  2 = 論文にほぼ接地せず一般論に終始   / 1 = 整理が不正確、または存在しない論文への言及
-
-# 採点の鉄則(重要)
-- soundness は「実在論文に接地しているか」で決める。related_work が具体的な論文
-  (arXiv ID やタイトル)を挙げ abstract に沿って書けているなら soundness は最低でも 4。
-- 「一般論だ」「具体性がない」等の抽象的な批判は禁止。批判するなら『どの記述が、
-  どの論文(ID)の abstract のどの内容と食い違う/取りこぼしているか』を名指しで書くこと。
-  名指しできないなら減点しないこと。
-- 分析の質が方向性ごとに違えば、スコアも必ず差をつけること。
-- strengths と concerns は必ず両方埋めること。
-
-# 判定(verdict)
-- solid: novelty >= 4 かつ soundness >= 3。素材として十分使える。
-- weak: novelty <= 2 または soundness <= 2。
-- needs_revision: 上記以外で、名指しできる具体的な改善点が実在する場合のみ。
-
-needs_revision の場合、critique には どの論文(ID)のどの内容をどう反映すれば
-良くなるかを名指しで具体的に書くこと(抽象的な指示は禁止)。
+issues には、見つけた問題を『どの記述が、どの論文(ID)の abstract のどの内容と食い違う/
+無関係か』の形で名指しで列挙すること(抽象的な指摘は不可)。問題が無ければ issues は空に。
+critique には、issues を修正するための具体的な指示を書くこと(問題が無ければ空でよい)。
+忠実で関連も妥当なら faithful=true, relevance_ok=true, issues=[] とすること。
+(要約が多少あっさりでも、忠実で無関係論文が無ければ合格。深さは問わない。)
 ```

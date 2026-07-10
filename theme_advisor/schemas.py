@@ -7,7 +7,6 @@
       学生がテーマを考えるための「素材」(方向性・背景・課題・今後の可能性・新規性の在り処)。
 """
 from __future__ import annotations
-from enum import Enum
 from pydantic import BaseModel, Field
 
 
@@ -38,12 +37,14 @@ class Paper(BaseModel):
     url: str = ""
     arxiv_id: str = ""
     abstract: str = ""
+    citation_count: int | None = None  # S2 / OpenAlex が返す被引用数(arXiv単体は None)
 
     def short(self, abstract_chars: int = 1200) -> str:
-        """プロンプトに埋め込む用の表現。abstract はほぼ全文渡す(①: 切り詰めすぎない)。"""
+        """プロンプトに埋め込む用の表現。abstract はほぼ全文渡す(切り詰めすぎない)。"""
         y = f", {self.year}" if self.year else ""
+        c = f", 被引用{self.citation_count}" if self.citation_count is not None else ""
         abst = self.abstract[:abstract_chars]
-        return f"[{self.arxiv_id}{y}] {self.title}\n  abstract: {abst}"
+        return f"[{self.arxiv_id}{y}{c}] {self.title}\n  abstract: {abst}"
 
 
 # ============================================================
@@ -62,55 +63,63 @@ class SurveyPlan(BaseModel):
 
 
 # ============================================================
-# 深掘り分析エージェント（Reflexion の Actor）
-#   1つの方向性について「考える材料」を生成する。
+# 文献マップ生成エージェント（Reflexion の Actor）
+#   方針転換: 新規性を「判定」せず、関連論文を忠実に地図化する。
+#   1つの方向性について、取得論文の忠実な要約と、論文自身が語る課題を出す。
 # ============================================================
-class ResearchDirection(BaseModel):
+class PaperDigest(BaseModel):
+    ref: str = Field(description="対応する論文の arXiv ID もしくはタイトル")
+    summary: str = Field(description="その論文が何をしたかの忠実な日本語要約(1〜2文)")
+
+
+class LiteratureMap(BaseModel):
     title: str = Field(description="研究の方向性の名前")
-    overview: str = Field(description="この方向性で何が研究されているか")
-    background: str = Field(description="背景・なぜ重要か")
-    key_challenges: list[str] = Field(description="この方向性が何を課題にしているか")
-    related_work: list[str] = Field(description="関連研究・最近の動向(代表的な研究/手法)")
-    future_directions: list[str] = Field(description="研究内で述べられている今後の研究可能性")
-    novelty_opportunities: list[str] = Field(description="新規性をどこに見出せるか(切り込みどころ)")
-
-
-# ============================================================
-# 評価エージェント（Reflexion の Evaluator）
-#   実現可能性ではなく「新規性の余地」と「研究としての妥当性/深さ」で評価。
-# ============================================================
-class DirectionVerdict(str, Enum):
-    solid = "solid"                    # 素材として十分深く筋が通っている
-    needs_revision = "needs_revision"  # 方向は良いが浅い/根拠が弱い → 深掘り直し
-    weak = "weak"                      # 新規性・妥当性ともに乏しい
-
-
-class DirectionAssessment(BaseModel):
-    novelty_score: int = Field(ge=1, le=5, description="新規性の余地 1(乏)〜5(豊)")
-    soundness_score: int = Field(ge=1, le=5, description="研究としての妥当性・深さ 1〜5")
-    overall_score: int = Field(ge=1, le=5, description="総合 1〜5")
-    verdict: DirectionVerdict = Field(description="判定")
-    strengths: list[str] = Field(description="良い点(どこに新規性/面白さがあるか)")
-    concerns: list[str] = Field(description="懸念(既存研究との差別化の弱さ・浅さなど)")
-    critique: str = Field(
-        description="深掘り分析への具体的な改善指摘。needs_revision のとき分析はこれを読んで深掘り直す。"
+    overview: str = Field(description="この方向で今どんな研究が活発かの俯瞰(提示論文に基づく)")
+    paper_digests: list[PaperDigest] = Field(description="取得した各論文の忠実な要約")
+    common_challenges: list[str] = Field(description="これらの論文が共通して扱っている課題")
+    open_questions: list[str] = Field(
+        description="論文自身が述べている未解決問題・今後の課題(abstractで言及される範囲。創作禁止)"
     )
+
+
+# ============================================================
+# 忠実性チェックエージェント（Reflexion の Evaluator を転用）
+#   新規性を採点するのではなく、「地図が論文に忠実か」を検査する。
+# ============================================================
+class FaithfulnessCheck(BaseModel):
+    faithful: bool = Field(description="要約・記述が提示論文の内容に忠実で、捏造がないか")
+    relevance_ok: bool = Field(description="取り上げた論文が方向性に実際に関連しているか")
+    issues: list[str] = Field(description="見つかった問題(捏造・無関係論文・根拠のない主張・取りこぼし)")
+    critique: str = Field(description="問題があるとき、地図生成への具体的な修正指示(名指しで)")
+
+    @property
+    def ok(self) -> bool:
+        return self.faithful and self.relevance_ok and not self.issues
+
+
+# ============================================================
+# 方向性ごとの客観シグナル（LLMではなくデータから計算する）
+# ============================================================
+class DirectionSignals(BaseModel):
+    num_papers: int = 0
+    year_min: int | None = None
+    year_max: int | None = None
+    median_citations: int | None = None  # S2/OpenAlex 由来。arXiv単体なら None
 
 
 # ============================================================
 # 1方向性の結果 と Blackboard
 # ============================================================
 class DirectionResult(BaseModel):
-    """1つの方向性についての 素材 + 評価 + 参照した実論文 の束。最終一覧の単位。"""
-    direction: ResearchDirection
-    assessment: DirectionAssessment | None = None
-    papers: list[Paper] = Field(
-        default_factory=list, description="RAGで取得し、分析の根拠にした実論文"
-    )
-    revision_count: int = Field(default=0, description="自己批評ループで深掘り直した回数")
+    """1つの方向性についての 文献マップ + 忠実性チェック + シグナル + 実論文 の束。"""
+    lit_map: LiteratureMap
+    check: FaithfulnessCheck | None = None
+    signals: DirectionSignals = Field(default_factory=DirectionSignals)
+    papers: list[Paper] = Field(default_factory=list, description="RAGで取得し地図の根拠にした実論文")
+    revision_count: int = Field(default=0, description="忠実性チェックで作り直した回数")
     reflections: list[str] = Field(
         default_factory=list,
-        description="Reflexionのエピソード記憶: 各試行で評価が返した批評を蓄積し、分析の再試行に渡す。",
+        description="Reflexionのエピソード記憶: 各試行でチェックが返した批評を蓄積し、再生成に渡す。",
     )
 
 
