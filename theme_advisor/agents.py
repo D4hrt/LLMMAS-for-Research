@@ -8,8 +8,9 @@ from .llm import complete
 from .schemas import (
     ClarifyingQuestions,
     StudentProfile,
-    SurveyPlan,
-    Angle,
+    SearchPlan,
+    PaperCluster,
+    DirectionClusters,
     Paper,
     LiteratureMap,
     FaithfulnessCheck,
@@ -42,23 +43,58 @@ def build_profile(raw_input: str, qa_text: str) -> StudentProfile:
 
 
 # ============================================================
-# ① 調査プランエージェント（異なる切り口を N個 + arXiv検索クエリを立てる）
+# ① 検索プランエージェント（ボトムアップ: 方向性は決めず、広めの種クエリだけ撒く）
 # ============================================================
-_SURVEY_SYS = """あなたは調査プランを立てるエージェントです。
-学生の関心像をもとに、その分野で「今どんな研究が行われているか」を俯瞰し、
-学生が深掘りする価値のある研究の方向性(切り口)を {n} 個立ててください。
+_SEARCH_SYS = """あなたは論文検索のクエリを設計するエージェントです。
+学生の関心像をもとに、関連論文を「広く集める」ための英語検索クエリを {n} 本作ってください。
 
-重要:
-- {n} 個の切り口は必ず「互いに直交」させること。同じ話題の言い換えは禁止。
-  例として、理論寄り/応用寄り/評価・ベンチマーク/学際・異分野融合 のように軸をずらす。
-- 各切り口には、その方向の論文を arXiv で引くための英語キーワード列(query)を付けること。
-  query は検索に効く具体的な専門用語を3〜6語で(日本語の直訳ではなく英語の技術用語)。"""
+【最重要】ここでは研究の方向性を決めないこと。方向性は、実際に集まった論文から
+後段が立ち上げます。あなたの仕事は、その材料となる論文を偏りなく集めることです。
+
+クエリ設計の指針:
+- {n} 本は互いに重ならないように、学生の関心の周辺を別々の角度からカバーすること
+  (例: 中心概念そのもの / 主要な応用先 / 隣接する技術 / 評価やベンチマーク)。
+- 各クエリは検索に効く具体的な英語の専門用語を3〜6語で(日本語の直訳は不可)。
+- 狭すぎるクエリは避ける(1本で数十件ヒットする程度の広さが望ましい)。
+- 特定の方向性に誘導するような、結論を先取りしたクエリにしないこと。"""
 
 
-def plan_survey(profile: StudentProfile, n: int) -> SurveyPlan:
+def plan_searches(profile: StudentProfile, n: int) -> SearchPlan:
     return complete(
-        _SURVEY_SYS.format(n=n), f"学生の関心像:\n{profile.model_dump_json(indent=2)}", SurveyPlan
+        _SEARCH_SYS.format(n=n), f"学生の関心像:\n{profile.model_dump_json(indent=2)}", SearchPlan
     )
+
+
+# ============================================================
+# ② クラスタリングエージェント（集めた実論文から方向性を立ち上げる）
+# ============================================================
+_CLUSTER_SYS = """あなたは集めた論文群を主題ごとに束ねるエージェントです。
+提示された論文プール(実際に検索で集まった実在論文)を読み、
+共通する主題ごとに {n} 個前後の「研究の方向性」に束ねてください。
+
+【最重要・これが設計の肝】
+- 方向性を事前の想像で作らないこと。**実際に集まった論文の内容から立ち上げる**こと。
+- overview も、あなたの知識ではなく「このプールに何があるか」に基づいて書くこと。
+- プールに無い方向性を捏造しないこと。逆に、プールに実際にある主題は取りこぼさないこと。
+
+束ね方の指針:
+- 各クラスタには、そこに属する論文の ID を paper_refs に列挙すること(提示されたIDのみ使用)。
+- 1本の論文は最も適した1つのクラスタに入れる(無理に全クラスタを均等にしない)。
+- どのクラスタにも入らない論文は無理に入れなくてよい。
+- クラスタ数は厳密に {n} でなくてよい。プールの実態に応じて前後してよいが、
+  中身が薄すぎるクラスタは作らないこと。
+- title は、その論文群を的確に表す日本語の名前にすること。"""
+
+
+def cluster_papers(profile: StudentProfile, pool: list[Paper], n: int) -> DirectionClusters:
+    """プールの論文を方向性に束ねる。abstractは要点だけ(300字)でクラスタリングには十分。"""
+    listing = "\n\n".join(p.short(abstract_chars=300) for p in pool)
+    user = (
+        f"# 学生の関心像(参考: どの主題が学生に関係するかの判断に使う)\n"
+        f"{profile.model_dump_json(indent=2)}\n\n"
+        f"# 論文プール({len(pool)}件)\n{listing}"
+    )
+    return complete(_CLUSTER_SYS.format(n=n), user, DirectionClusters)
 
 
 # ============================================================
@@ -97,15 +133,16 @@ def _papers_block(papers: list[Paper]) -> str:
 
 def map_literature(
     profile: StudentProfile,
-    angle: Angle,
+    cluster: PaperCluster,
     papers: list[Paper],
     reflections: list[str],
 ) -> LiteratureMap:
-    """papers = 取得した実論文(接地の根拠)。
+    """cluster = 実論文から立ち上がった方向性。papers = そのクラスタに属する実論文。
     reflections = 過去の試行で忠実性チェックが返した批評(Reflexionのエピソード記憶)。"""
     parts = [
         f"# 学生の関心像\n{profile.model_dump_json(indent=2)}",
-        f"# 対象の方向性\n{angle.model_dump_json(indent=2)}",
+        f"# 対象の方向性(この論文群から立ち上がったもの)\n"
+        f"{cluster.model_dump_json(include={'title', 'rationale'}, indent=2)}",
         _papers_block(papers),
     ]
     if reflections:

@@ -48,18 +48,28 @@ class Paper(BaseModel):
 
 
 # ============================================================
-# ① 調査プランエージェント（breadth: 異なる切り口を N個立て、英語検索クエリを付ける）
-#   ※ N個の切り口を「互いに直交」させることで方向性の多様性を担保する。
+# ① 検索プランエージェント（ボトムアップ: 方向性は決めず「広めの種クエリ」だけ出す）
+#   ※ 方向性を先に決めると、まだ論文を見ていないLLMの想像が調査を歪めるため、
+#     ここでは最終的な方向性を決めない。網羅のための検索の種だけを撒く。
 # ============================================================
-class Angle(BaseModel):
-    title: str = Field(description="研究の方向性の名前(日本語, 例: 〇〇という方向)")
-    rationale: str = Field(description="なぜこの切り口が学生の興味に合うか")
-    query: str = Field(description="arXiv検索用の英語キーワード列(この切り口の論文を引くため)")
+class SearchPlan(BaseModel):
+    queries: list[str] = Field(
+        description="論文を広く集めるための英語検索クエリ(種)。最終的な方向性ではない。"
+    )
 
 
-class SurveyPlan(BaseModel):
-    overview: str = Field(description="その分野で今どんな研究が行われているかの俯瞰")
-    angles: list[Angle] = Field(description="互いに異なる切り口の研究の方向性")
+# ============================================================
+# ② クラスタリングエージェント（集めた実論文から方向性を立ち上げる）
+# ============================================================
+class PaperCluster(BaseModel):
+    title: str = Field(description="この論文群に共通する研究の方向性の名前(日本語)")
+    rationale: str = Field(description="なぜこの論文群が1つの方向性としてまとまるか")
+    paper_refs: list[str] = Field(description="この方向性に属する論文の参照ID(プール内のID)")
+
+
+class DirectionClusters(BaseModel):
+    overview: str = Field(description="集まった論文全体から見た、この分野の俯瞰(論文に基づくこと)")
+    clusters: list[PaperCluster] = Field(description="論文から立ち上がった研究の方向性")
 
 
 # ============================================================
@@ -127,5 +137,7 @@ class ResearchState(BaseModel):
     """Blackboard: 全エージェントが読み書きする共有状態。"""
     raw_input: str = Field(description="学生からの最初の入力(自由記述)")
     profile: StudentProfile | None = None
-    plan: SurveyPlan | None = None
-    results: list[DirectionResult] = Field(default_factory=list)
+    plan: SearchPlan | None = None                                  # 撒いた種クエリ
+    pool: list[Paper] = Field(default_factory=list, description="集めた論文プール(重複除去済み)")
+    overview: str = Field(default="", description="プールの実論文から生成した分野の俯瞰")
+    results: list[DirectionResult] = Field(default_factory=list)   # クラスタ(方向性)ごとの結果

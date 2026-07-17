@@ -58,10 +58,14 @@ def show_profile(state: ResearchState) -> None:
 
 
 def show_field_overview(state: ResearchState) -> None:
-    if state.plan is None:
+    if not state.overview:
         return
     console.print(
-        Panel(state.plan.overview, title="分野の俯瞰 (調査プラン)", border_style="blue")
+        Panel(
+            state.overview,
+            title=f"分野の俯瞰 (収集した実論文{len(state.pool)}件から生成)",
+            border_style="blue",
+        )
     )
 
 

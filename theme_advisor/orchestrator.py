@@ -1,8 +1,13 @@
 """オーケストレータ: 決定的な制御フロー(A1) + 共有状態 Blackboard(B2)。
 
-制御の流れ(図と対応):
-    ②面談 → ①調査プラン(切り口N個+検索クエリ)
-          → [各切り口ごとに 論文検索(RAG) → 文献マップ生成⇄忠実性チェック の自己批評ループ] → 完了
+制御の流れ(図と対応) — ボトムアップ:
+    ②面談 → ①検索プラン(広めの種クエリをN本)
+          → 論文を大きめに収集＆重複除去(プール)
+          → ②クラスタリング(実論文から方向性を立ち上げる)
+          → [各クラスタごとに 文献マップ生成⇄忠実性チェック の自己批評ループ] → 完了
+
+※ 方向性を先に決める(トップダウン)と、まだ論文を見ていないLLMの想像が調査を歪めるため、
+   方向性は「実際に集まった論文」から立ち上げる設計にしている。
 
 文献マップ⇄チェック は Reflexion に対応:
     Actor      = 文献マップ生成 (map_literature, 実論文に接地)
@@ -17,7 +22,7 @@ from .config import settings
 from .schemas import (
     ResearchState,
     StudentProfile,
-    Angle,
+    PaperCluster,
     Paper,
     DirectionResult,
     DirectionSignals,
@@ -29,6 +34,33 @@ Reporter = Callable[[str], None]
 
 def _noop(_: str) -> None:
     pass
+
+
+def _paper_key(p: Paper) -> str:
+    """重複除去のキー。IDがあればID、無ければタイトルで正規化。"""
+    return p.arxiv_id.strip().lower() or p.title.strip().lower()
+
+
+def _gather_pool(queries: list[str], report: Reporter) -> list[Paper]:
+    """種クエリごとに検索し、重複を除いた論文プールを作る。"""
+    pool: list[Paper] = []
+    seen: set[str] = set()
+    for i, q in enumerate(queries, 1):
+        papers = retrieval.search(
+            q,
+            settings.papers_per_query,
+            source=settings.source,
+            s2_key=settings.semantic_scholar_api_key,
+        )
+        new = 0
+        for p in papers:
+            k = _paper_key(p)
+            if k and k not in seen:
+                seen.add(k)
+                pool.append(p)
+                new += 1
+        report(f"  [種{i}/{len(queries)}] {q!r} → {len(papers)}件取得 (新規{new}件)")
+    return pool
 
 
 def _compute_signals(papers: list[Paper]) -> DirectionSignals:
@@ -43,20 +75,37 @@ def _compute_signals(papers: list[Paper]) -> DirectionSignals:
     )
 
 
+def _resolve_papers(cluster: PaperCluster, pool: list[Paper]) -> list[Paper]:
+    """クラスタの paper_refs を、プール内の実 Paper に解決する。
+    LLM が実在しない ref を返した場合は黙って捨てる(捏造を混ぜないため)。"""
+    by_key: dict[str, Paper] = {}
+    for p in pool:
+        by_key[_paper_key(p)] = p
+        by_key[p.title.strip().lower()] = p
+    out: list[Paper] = []
+    seen: set[str] = set()
+    for ref in cluster.paper_refs:
+        p = by_key.get(ref.strip().lower())
+        if p and _paper_key(p) not in seen:
+            seen.add(_paper_key(p))
+            out.append(p)
+    return out
+
+
 def refine_direction(
     profile: StudentProfile,
-    angle: Angle,
+    cluster: PaperCluster,
     papers: list[Paper],
     report: Reporter = _noop,
 ) -> DirectionResult:
-    """1つの切り口について 文献マップ生成⇄忠実性チェック の Reflexion ループを回す。
+    """1つのクラスタについて 文献マップ生成⇄忠実性チェック の Reflexion ループを回す。
 
     新規性の採点はしない。チェックは「地図が論文に忠実か・無関係論文が無いか」の門番で、
     問題があれば critique を返して作り直させ、忠実になったら(または上限で)確定する。
     """
     reflections: list[str] = []  # エピソード記憶(過去の批評)
 
-    lit_map = agents.map_literature(profile, angle, papers, reflections)
+    lit_map = agents.map_literature(profile, cluster, papers, reflections)
     check = agents.check_faithfulness(lit_map, papers)
 
     while not check.ok and len(reflections) < settings.max_revisions:
@@ -65,7 +114,7 @@ def refine_direction(
             f"修正して再生成 [{len(reflections) + 1}/{settings.max_revisions}]"
         )
         reflections.append(check.critique)                          # 反省文を記憶に追加
-        lit_map = agents.map_literature(profile, angle, papers, reflections)  # 記憶を渡して再生成
+        lit_map = agents.map_literature(profile, cluster, papers, reflections)  # 記憶を渡して再生成
         check = agents.check_faithfulness(lit_map, papers)
 
     return DirectionResult(
@@ -97,23 +146,31 @@ def run(
     report("② 面談エージェント: 関心像を構造化中...")
     state.profile = agents.build_profile(raw_input, qa_text)
 
-    # ① 調査プラン: 互いに直交する切り口を N個 + 検索クエリ
-    report(f"① 調査プランエージェント: 切り口を{settings.num_directions}件立案中...")
-    state.plan = agents.plan_survey(state.profile, settings.num_directions)
+    # ① 検索プラン: 方向性は決めず、広めの種クエリだけ撒く
+    report(f"① 検索プランエージェント: 種クエリを{settings.num_seed_queries}本生成中...")
+    state.plan = agents.plan_searches(state.profile, settings.num_seed_queries)
 
-    # 各切り口: 論文検索(RAG) → 深掘り⇄評価 の自己批評ループ
-    angles = state.plan.angles
-    for i, angle in enumerate(angles, 1):
-        report(f"[{i}/{len(angles)}] 「{angle.title}」 {settings.source}検索: {angle.query!r}")
-        papers = retrieval.search(
-            angle.query,
-            settings.papers_per_direction,
-            source=settings.source,
-            s2_key=settings.semantic_scholar_api_key,
-        )
-        report(f"    → {len(papers)}件取得。文献マップ生成⇄忠実性チェック中...")
-        result = refine_direction(state.profile, angle, papers, report)
-        state.results.append(result)
+    # 収集: 種クエリごとに検索し、重複除去してプールを作る
+    report(f"論文を収集中 ({settings.source})...")
+    state.pool = _gather_pool(state.plan.queries, report)
+    report(f"→ プール {len(state.pool)}件(重複除去後)")
+    if not state.pool:
+        report("論文が集まらなかったため終了します。")
+        return state
+
+    # ② クラスタリング: 実論文から方向性を立ち上げる
+    report(f"② クラスタリングエージェント: プールから方向性を立ち上げ中(目安{settings.num_directions}個)...")
+    clusters = agents.cluster_papers(state.profile, state.pool, settings.num_directions)
+    state.overview = clusters.overview
+
+    # 各クラスタ: 文献マップ生成⇄忠実性チェック
+    for i, cluster in enumerate(clusters.clusters, 1):
+        papers = _resolve_papers(cluster, state.pool)
+        if not papers:
+            report(f"[{i}] 「{cluster.title}」: 有効な論文が解決できずスキップ")
+            continue
+        report(f"[{i}/{len(clusters.clusters)}] 「{cluster.title}」({len(papers)}件) マップ生成⇄チェック中...")
+        state.results.append(refine_direction(state.profile, cluster, papers, report))
 
     report("完了。")
     return state

@@ -7,8 +7,9 @@ class Settings(BaseSettings):
 
     openai_api_key: str = ""
     model: str = "gpt-4o-mini"      # 構造化出力対応モデル。必要なら .env の MODEL= で変更
-    num_directions: int = 3          # ①調査プランでいくつ切り口を出すか
-    papers_per_direction: int = 5    # 各切り口で取得する論文数(RAG)
+    num_seed_queries: int = 4        # ①検索プランで撒く種クエリの本数(広く集めるため)
+    papers_per_query: int = 8        # 種クエリ1本あたり取得する論文数
+    num_directions: int = 3          # ②クラスタリングで立ち上げる方向性の目安数
     max_revisions: int = 2           # 自己批評ループの最大やり直し回数(Reflexion)
     temperature: float = 0.7
 
