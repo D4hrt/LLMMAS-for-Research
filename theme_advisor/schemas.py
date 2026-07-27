@@ -72,6 +72,18 @@ class DirectionClusters(BaseModel):
     clusters: list[PaperCluster] = Field(description="論文から立ち上がった研究の方向性")
 
 
+class ClusterCheck(BaseModel):
+    """クラスタリングの質を検査する(Reflexion の Evaluator)。数ではなく質を見る。"""
+    coherent: bool = Field(description="各クラスタが内部で1つの主題にまとまっているか")
+    distinct: bool = Field(description="クラスタ同士が実質的に別の主題か(言い回し違いの過分割がないか)")
+    issues: list[str] = Field(description="見つけた問題(同一主題の分割・主題が混在・取りこぼし等)を名指しで")
+    critique: str = Field(description="問題があるとき、クラスタリングをやり直すための具体的な指示")
+
+    @property
+    def ok(self) -> bool:
+        return self.coherent and self.distinct and not self.issues
+
+
 # ============================================================
 # 文献マップ生成エージェント（Reflexion の Actor）
 #   方針転換: 新規性を「判定」せず、関連論文を忠実に地図化する。
@@ -140,4 +152,5 @@ class ResearchState(BaseModel):
     plan: SearchPlan | None = None                                  # 撒いた種クエリ
     pool: list[Paper] = Field(default_factory=list, description="集めた論文プール(重複除去済み)")
     overview: str = Field(default="", description="プールの実論文から生成した分野の俯瞰")
+    cluster_revisions: int = Field(default=0, description="クラスタ品質チェックが発火して束ね直した回数")
     results: list[DirectionResult] = Field(default_factory=list)   # クラスタ(方向性)ごとの結果

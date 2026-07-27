@@ -187,6 +187,31 @@ def search_semantic_scholar(query: str, max_results: int = 5, api_key: str = "")
     return papers
 
 
+def fetch_arxiv_by_id(arxiv_id: str) -> Paper | None:
+    """arXiv ID から論文を直接引く(実在確認の権威的な照合に使う)。見つからなければ None。"""
+    aid = arxiv_id.strip()
+    if not aid:
+        return None
+    params = urllib.parse.urlencode({"id_list": aid, "max_results": 1})
+    raw = _fetch(f"{_API}?{params}")
+    if raw is None:
+        return None
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        return None
+    entry = root.find(f"{_ATOM}entry")
+    if entry is None:
+        return None
+    title = _text(entry.find(f"{_ATOM}title"))
+    if not title:
+        return None
+    summary = _text(entry.find(f"{_ATOM}summary"))
+    return Paper(
+        title=" ".join(title.split()), arxiv_id=aid, abstract=" ".join(summary.split())
+    )
+
+
 def search(query: str, max_results: int = 5, source: str = "arxiv", s2_key: str = "") -> list[Paper]:
     """統一検索。source で主ソースを選択し、0件/失敗なら OpenAlex にフォールバック。
 

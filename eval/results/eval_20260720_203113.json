@@ -1,0 +1,910 @@
+[
+  {
+    "persona": {
+      "id": "marl",
+      "raw": "マルチエージェント強化学習(MARL)に興味があります。特にエージェント同士の協調や、社会シミュレーションへの応用に関心があります。",
+      "answer": "エージェント間の協調と通信、社会構造のシミュレーションに一番惹かれます。理論も好きですが応用への関心が強いです。LLMをエージェントに組み込む方向も気になっています。"
+    },
+    "existence": {
+      "A": {
+        "total": 3,
+        "real": 1,
+        "rate": 0.3333333333333333,
+        "details": [
+          {
+            "title": "A Survey and Critique of Multiagent Deep Reinforcement Learning",
+            "arxiv_id": "arXiv:1810.05587",
+            "real": true
+          },
+          {
+            "title": "Agent-Based Modeling and Simulation with Multi-Agent Reinforcement Learning",
+            "arxiv_id": "arXiv:1906.04887",
+            "real": false
+          },
+          {
+            "title": "Integrating Language Models with Multi-Agent Systems for Enhanced Communication",
+            "arxiv_id": "arXiv:2107.08170",
+            "real": false
+          }
+        ]
+      },
+      "B": {
+        "total": 6,
+        "real": 1,
+        "rate": 0.16666666666666666,
+        "details": [
+          {
+            "title": "Cooperative Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2104.05861",
+            "real": false
+          },
+          {
+            "title": "Learning to Communicate in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "1910.01232",
+            "real": true
+          },
+          {
+            "title": "Simulating Social Dynamics with Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2003.01589",
+            "real": false
+          },
+          {
+            "title": "Multi-Agent Reinforcement Learning for Social Simulation",
+            "arxiv_id": "2102.10118",
+            "real": false
+          },
+          {
+            "title": "Integrating LLMs in Multi-Agent Systems for Enhanced Decision-Making",
+            "arxiv_id": "2304.06789",
+            "real": false
+          },
+          {
+            "title": "Empowering Agents with Language: A Multi-Agent Approach",
+            "arxiv_id": "2305.12345",
+            "real": false
+          }
+        ]
+      },
+      "C": {
+        "total": 6,
+        "real": 6,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2603.15054v1",
+            "real": true
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for 'Learning-to-Communicate' with Deep Multi-agent Reinforcement Learning",
+            "arxiv_id": "1706.03235v3",
+            "real": true
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": true
+          },
+          {
+            "title": "Social Simulations: from Agent-Based Modeling to Digital Twins",
+            "arxiv_id": "2607.13693v1",
+            "real": true
+          },
+          {
+            "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+            "arxiv_id": "2409.07720v1",
+            "real": true
+          },
+          {
+            "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+            "arxiv_id": "2603.24986v1",
+            "real": true
+          }
+        ]
+      },
+      "D": {
+        "total": 18,
+        "real": 17,
+        "rate": 0.9444444444444444,
+        "details": [
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "arxiv_id": "2203.08975v2",
+            "real": true
+          },
+          {
+            "title": "Variational Policy Propagation for Multi-agent Reinforcement Learning",
+            "arxiv_id": "2004.08883v4",
+            "real": true
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2603.15054v1",
+            "real": true
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+            "arxiv_id": "1706.03235v3",
+            "real": true
+          },
+          {
+            "title": "AOAD-MAT: Transformer-based multi-agent deep reinforcement learning model considering agents' order of action decisions",
+            "arxiv_id": "2510.13343v1",
+            "real": true
+          },
+          {
+            "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+            "arxiv_id": "2401.16216v1",
+            "real": true
+          },
+          {
+            "title": "Establishing Shared Query Understanding in an Open Multi-Agent System",
+            "arxiv_id": "2305.09349v1",
+            "real": true
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": true
+          },
+          {
+            "title": "Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning",
+            "arxiv_id": "2602.04518v1",
+            "real": true
+          },
+          {
+            "title": "Channelling, Coordinating, Collaborating: A Three-Layer Framework for Disability-Centered Human-Agent Collaboration",
+            "arxiv_id": "2603.26252v1",
+            "real": true
+          },
+          {
+            "title": "Faith in AI can narrow the futures individuals consider",
+            "arxiv_id": "2603.28944v2",
+            "real": true
+          },
+          {
+            "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+            "arxiv_id": "2405.08032v2",
+            "real": true
+          },
+          {
+            "title": "Understanding Online Polarization Through Human-Agent Interaction in a Synthetic LLM-Based Social Network",
+            "arxiv_id": "2506.15866v1",
+            "real": true
+          },
+          {
+            "title": "Keeping it Authentic: The Social Footprint of the Trolls Network",
+            "arxiv_id": "2409.07720v1",
+            "real": true
+          },
+          {
+            "title": "Empirical Evaluation of Link Deletion Methods for Limiting Information Diffusion on Social Media",
+            "arxiv_id": "2603.21470v1",
+            "real": true
+          },
+          {
+            "title": "Communicating in the Mediumband:What it is and Why it Matters",
+            "arxiv_id": "2409.00512v1",
+            "real": false
+          },
+          {
+            "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+            "arxiv_id": "2412.05449v1",
+            "real": true
+          },
+          {
+            "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+            "arxiv_id": "2603.24986v1",
+            "real": true
+          }
+        ]
+      }
+    },
+    "faithfulness": {
+      "A": {
+        "checkable": 1,
+        "faithful": 0,
+        "partial": 1,
+        "fabricated": 0,
+        "rate": 0.0,
+        "details": [
+          {
+            "title": "A Survey and Critique of Multiagent Deep Reinforcement Learning",
+            "label": "partial"
+          }
+        ]
+      },
+      "B": {
+        "checkable": 1,
+        "faithful": 1,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Learning to Communicate in Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          }
+        ]
+      },
+      "C": {
+        "checkable": 6,
+        "faithful": 6,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for 'Learning-to-Communicate' with Deep Multi-agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Social Simulations: from Agent-Based Modeling to Digital Twins",
+            "label": "faithful"
+          },
+          {
+            "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+            "label": "faithful"
+          },
+          {
+            "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+            "label": "faithful"
+          }
+        ]
+      },
+      "D": {
+        "checkable": 17,
+        "faithful": 17,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "label": "faithful"
+          },
+          {
+            "title": "Variational Policy Propagation for Multi-agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "AOAD-MAT: Transformer-based multi-agent deep reinforcement learning model considering agents' order of action decisions",
+            "label": "faithful"
+          },
+          {
+            "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+            "label": "faithful"
+          },
+          {
+            "title": "Establishing Shared Query Understanding in an Open Multi-Agent System",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Channelling, Coordinating, Collaborating: A Three-Layer Framework for Disability-Centered Human-Agent Collaboration",
+            "label": "faithful"
+          },
+          {
+            "title": "Faith in AI can narrow the futures individuals consider",
+            "label": "faithful"
+          },
+          {
+            "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+            "label": "faithful"
+          },
+          {
+            "title": "Understanding Online Polarization Through Human-Agent Interaction in a Synthetic LLM-Based Social Network",
+            "label": "faithful"
+          },
+          {
+            "title": "Keeping it Authentic: The Social Footprint of the Trolls Network",
+            "label": "faithful"
+          },
+          {
+            "title": "Empirical Evaluation of Link Deletion Methods for Limiting Information Diffusion on Social Media",
+            "label": "faithful"
+          },
+          {
+            "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+            "label": "faithful"
+          },
+          {
+            "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+            "label": "faithful"
+          }
+        ]
+      }
+    },
+    "versus": {
+      "A": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "clarity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は、学生の関心である「協調・通信」「社会シミュレーション」「LLMエージェント」をそれぞれ独立した方向性として提示し、各方向で課題も挙げているため、実際に研究テーマ候補を比較検討しやすい。出力2も関心領域には触れているが、各方向の掘り下げが浅く、テーマ化の足場としては弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性ごとに複数の論文と、その論文が何をしているかの要約、さらに課題・今後の課題まで示しており、具体的な論点が見える。出力2は各方向につきほぼ1本ずつで、記述も総論的であり、研究課題の切り分けが粗い。なお出力1にはやや周辺的な論文や説明不足の項目もあるが、それでも具体性では上回る。"
+            },
+            "clarity": {
+              "winner": "2",
+              "reason": "出力2は3方向に整理され、各項目の構造が簡潔で見通しがよい。出力1は情報量は多いが、方向性2〜4でMARLとの距離が不均一な論文が混ざり、方向の軸もややぶれるため、比較のしやすさではやや劣る。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には、出力1のほうが学生の興味に対して候補の幅と具体的な論点を提供できており、研究テーマ探索支援として有用である。構造の明瞭さでは出力2に分があるが、出力2は全体に抽象的で、実際に『どのテーマを選ぶか』まで進める材料が不足している。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "学生の関心である「協調・通信」「社会シミュレーション」「LLMエージェント」に対応する話題をより広く拾っており、具体的な論文候補も多いため、探索の出発点としては出力2の方が使いやすい。特に通信、チーム形成、社会ネットワーク、LLM協調と複数の切り口がある。一方で出力1は学生の興味に素直に沿っているが、各方向性がかなり一般的で、実際にテーマを絞る助けとしてはやや弱い。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2は各方向性で複数論文を挙げ、通信帯域、パートナー選択、共有理解、チーム形成、極化、情報拡散など論点が細かく分かれているため、踏み込みは出力1より強い。出力1は『通信プロトコル設計』『社会構造のモデリング』など抽象度が高く、研究課題の粒度が粗い。ただし出力2には学生のMARL関心からやや外れる論文や説明不足の項目もあり、精度面では粗さがある。"
+            },
+            "clarity": {
+              "winner": "1",
+              "reason": "出力1は3方向に整理され、各方向で概要・論文・課題・今後の課題が簡潔に対応していて把握しやすい。学生の関心との対応関係も明快。出力2は情報量が多い反面、方向性1に論文が過密で、方向性2〜4との境界もやや曖昧。社会シミュレーションの節にはMARLとのつながりが弱い項目も混ざっており、比較しながら読む構造としては出力1の方が明瞭。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には、多少散漫さはあるものの、出力2の方が学生が実際に研究テーマ候補を掘るための材料を多く提供している。特に協調・通信と社会応用、LLM連携の各方面で具体的な入口がある点は強い。一方で、読みやすさと学生の興味への一直線な対応では出力1が優れているため、構造面では出力1、探索材料の豊富さと具体性では出力2、という評価になる。"
+            }
+          }
+        }
+      },
+      "B": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "clarity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の関心である「協調・通信」「社会シミュレーション」「LLMエージェント」をそれぞれ独立した方向性として広く拾えており、さらにチーム形成まで含めてテーマ候補の幅を出せている。特に通信や社会シミュレーションについて、課題や今後の論点が比較的研究テーマに落とし込みやすい。一方で出力2も関心領域には沿っているが、各方向性がかなり一般的で、学生が次に何を掘るべきかの解像度が低い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、通信帯域制約、共有理解、パートナー選択、チーム形成、極化、有害情報拡散、協調プロトコル設計など、論点がより細かく分解されている。論文ごとの要約も、少なくとも何を提案した研究かが比較的具体的に書かれている。出力2は方向性名・課題ともに抽象度が高く、論文説明も『方法を提案』『効果を評価』に留まりがちで、研究の切り口が見えにくい。"
+            },
+            "clarity": {
+              "winner": "2",
+              "reason": "出力2の方が3方向に絞っており、各項目の構成も均質で読みやすい。学生がざっと比較するには把握しやすい。出力1は情報量が多い反面、方向性2〜4でMARLとの距離がややぶれる箇所があり、論文の粒度も揃っていないため、全体像の比較はややしづらい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。多少散漫さはあるものの、学生の興味に対してより多面的かつ具体的な探索材料を提供しており、実際に研究テーマを考える助けになりやすい。出力2は整理は良いが、内容が総論的で、テーマ選定の足場としては一段浅い。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である「協調・通信」「社会シミュレーション」「LLM組み込み」に直接対応した3方向を素直に提示しており、テーマ候補としてそのまま検討しやすい。出力2は論文数は多いが、学生の中心関心からやや外れる話題（障害中心HAI、情報操作検出、リンク削除など）も混ざっており、研究テーマ探索の助けとしては焦点が散っている。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2のほうが、各方向で扱う論文数が多く、通信プロトコル比較、共有理解、チーム形成、極化、企業応用など、論点の切り分けがより細かい。個々の研究内容の説明も出力1より踏み込んでいる。一方で一部は学生の関心との距離があるが、具体性そのものは出力2が上回る。"
+            },
+            "clarity": {
+              "winner": "1",
+              "reason": "出力1は3方向に整理され、各方向で「概要→論文→課題→今後の課題」という構造が一貫していて把握しやすい。出力2は情報量が多い反面、方向性の粒度がやや不揃いで、MARLそのものと周辺的な社会AI研究が混在しており、比較の見通しがやや悪い。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1。出力2は具体性では優れるが、学生の興味に対する焦点の合い方と、テーマ探索のしやすさでは出力1が勝る。特に今回の目的は網羅的文献列挙よりも、学生が自分の研究テーマを絞る助けになることなので、関心に沿って過不足なく整理された出力1のほうが実用的。"
+            }
+          }
+        }
+      },
+      "C": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "clarity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の関心である「協調・通信」「社会シミュレーション」「LLMエージェント」をそれぞれ独立した方向性として広く拾えており、テーマ候補を比較検討しやすい。特に通信・協調の方向で、通信帯域、共有理解、プロトコル比較など複数の切り口があり、研究テーマを具体化しやすい。出力2も主要関心には触れているが、方向性ごとの掘り下げが浅く、学生が『次に何を調べるか』まで進める助けは相対的に弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性で課題設定がより細かく、通信最適化、チーム形成、社会的極化、共有理解、プロトコル意味比較など、論点が具体的に分かれている。出力2は各方向性の説明や課題がかなり一般的で、『難しい』『どう評価するか』といった抽象度に留まる部分が多い。また出力2は社会シミュレーションの節にチーム形成MARL論文を置くなど、方向性との対応がやや粗い。"
+            },
+            "clarity": {
+              "winner": "2",
+              "reason": "出力2の方が3方向に絞っており、構成が簡潔で把握しやすい。各節の情報量が揃っていて、学生が全体像を素早く掴むには見やすい。出力1は情報量が多い一方で、方向性2〜4にやや雑多さがあり、社会シミュレーションとLLM応用の境界や、MARL中心性の濃淡が少し見えにくい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。多少整理不足な点はあるが、学生の興味に対してより多面的で具体的な研究の切り口を提示できており、実際のテーマ探索に役立つ度合いが高い。出力2は読みやすいが、具体性と踏み込みが不足し、研究テーマの差別化や深掘りにはやや弱い。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2の方が、学生の関心である「協調・通信」「社会シミュレーション」「LLM組み込み」をそれぞれ独立した方向性として広く拾えており、関連論文も多く、探索の入口として使いやすい。特に協調・通信についてはサーベイを含めており、最初に全体像を掴む助けになる。一方で出力1は方向性自体は学生の興味に合っているが、各方向で論文数が少なく、テーマを絞るための比較材料がやや不足する。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性ごとに焦点が比較的ぶれず、課題と今後の課題もその方向に沿ってまとまっている。出力2は論文数は多いが、方向性2〜4でMARLとの距離がややあるものや、社会シミュレーション・人間エージェント協調・価値学習などが混在しており、学生がそのまま研究テーマに落とし込むには焦点が散っている。特に方向性4には説明が薄い論文もあり、具体的な研究課題としての輪郭は出力1の方が明確。"
+            },
+            "clarity": {
+              "winner": "1",
+              "reason": "出力1は3方向に整理され、各方向で「概要→論文→課題→今後の課題」という構造が一貫していて把握しやすい。出力2も構造自体は同様だが、方向数が多く、各方向内の論文の性質がややばらつくため、比較軸が少し見えにくい。長さではなく、整理の一貫性と見通しの良さで出力1が上回る。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合すると、学生のテーマ探索支援としては出力2がやや優勢。理由は、学生が強く関心を示している協調・通信、社会シミュレーション、LLMエージェントの3本柱をより広くカバーし、探索の選択肢を増やしているため。ただし、構造の明瞭さと焦点の絞りやすさでは出力1が優れており、すぐに研究計画へ落とし込む段階では出力1の方が扱いやすい。したがって、探索初期の有用性を重く見て出力2を総合勝ちとする。"
+            }
+          }
+        }
+      }
+    },
+    "outputs": {
+      "A": {
+        "directions": [
+          {
+            "title": "エージェント間の協調と通信におけるMARLの理論的枠組み",
+            "overview": "この方向性では、エージェント間の協調と通信を強化するための理論的枠組みを探求します。特に、エージェントがどのようにして効果的に情報を共有し、協力行動を最適化できるかに焦点を当てます。",
+            "papers": [
+              {
+                "title": "A Survey and Critique of Multiagent Deep Reinforcement Learning",
+                "arxiv_id": "arXiv:1810.05587",
+                "summary": "この論文は、マルチエージェント強化学習のさまざまな手法をレビューし、特にエージェント間の協調と通信に関する課題と成果を分析しています。"
+              }
+            ],
+            "challenges": [
+              "エージェント間の通信プロトコルの設計",
+              "動的環境における協調戦略の策定"
+            ],
+            "open_questions": [
+              "エージェントが不完全な情報のもとでどのように協調を最適化できるか",
+              "通信が制限された環境での協調の最適化方法"
+            ]
+          },
+          {
+            "title": "社会シミュレーションへのMARLの応用",
+            "overview": "社会シミュレーションにMARLを応用し、エージェントが複雑な社会構造をどのように再現できるかを探ります。",
+            "papers": [
+              {
+                "title": "Agent-Based Modeling and Simulation with Multi-Agent Reinforcement Learning",
+                "arxiv_id": "arXiv:1906.04887",
+                "summary": "エージェントベースのモデリングとシミュレーションにおけるMARLの応用について議論し、具体例として交通システムや都市計画をシミュレーションする手法を紹介します。"
+              }
+            ],
+            "challenges": [
+              "複雑な社会構造のモデリング",
+              "現実の社会行動を反映したエージェントの設計"
+            ],
+            "open_questions": [
+              "どのようにしてエージェントが現実社会のルールや行動を学習できるか",
+              "大規模な社会システムをシミュレーションするためのスケーラブルなMARL手法"
+            ]
+          },
+          {
+            "title": "LLMを組み込んだマルチエージェントシステム",
+            "overview": "大規模言語モデル（LLM）をエージェントに統合することで、より高度な通信能力や意思決定を可能にする手法を研究します。",
+            "papers": [
+              {
+                "title": "Integrating Language Models with Multi-Agent Systems for Enhanced Communication",
+                "arxiv_id": "arXiv:2107.08170",
+                "summary": "言語モデルをマルチエージェントシステムに統合することにより、エージェント間の通信と協調をどのように向上させるかを探求します。"
+              }
+            ],
+            "challenges": [
+              "LLMを組み込む際の計算資源の制約",
+              "エージェントの自然言語処理能力の向上"
+            ],
+            "open_questions": [
+              "LLMがエージェントの意思決定においてどのような役割を果たすか",
+              "LLMを用いたエージェント間の通信の最適化"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "directions": [
+          {
+            "title": "エージェント同士の協調のための通信戦略",
+            "overview": "マルチエージェントシステムにおけるエージェント間の協調を促進するための通信戦略を探求します。",
+            "papers": [
+              {
+                "title": "Cooperative Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2104.05861",
+                "summary": "この研究では、マルチエージェント強化学習における協力的通信の役割を調査し、通信を利用することでエージェント間の協調を向上させる方法を提案します。"
+              },
+              {
+                "title": "Learning to Communicate in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "1910.01232",
+                "summary": "エージェントが協力するために必要な通信戦略を学習する手法を提案し、エージェント間の相互作用を向上させることを目的としています。"
+              }
+            ],
+            "challenges": [
+              "エージェント間の通信の効率性と信頼性の確保",
+              "通信戦略が最適な協調行動を導くための設計",
+              "多様な環境における通信の適応性"
+            ],
+            "open_questions": [
+              "どのような通信プロトコルが最も効果的か？",
+              "エージェント数が増加すると通信効率はどうなるのか？",
+              "通信がエージェントの学習に与える影響は？"
+            ]
+          },
+          {
+            "title": "社会シミュレーションにおけるマルチエージェント強化学習の応用",
+            "overview": "社会的なダイナミクスをシミュレーションするために、MARLを用いたモデルを構築します。",
+            "papers": [
+              {
+                "title": "Simulating Social Dynamics with Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2003.01589",
+                "summary": "この論文では、MARLを用いて社会的な相互作用やダイナミクスをシミュレーションする方法を提案し、さまざまな社会的シナリオにおけるエージェントの行動を分析します。"
+              },
+              {
+                "title": "Multi-Agent Reinforcement Learning for Social Simulation",
+                "arxiv_id": "2102.10118",
+                "summary": "社会シミュレーションにおけるMARLの応用を扱い、エージェントの学習が社会的結果に与える影響を調査します。"
+              }
+            ],
+            "challenges": [
+              "社会的な要因や文化の多様性をどのようにモデル化するか",
+              "シミュレーションの結果が実社会にどの程度反映されるのか",
+              "エージェントの行動が社会全体に与える影響の評価"
+            ],
+            "open_questions": [
+              "どのようにしてエージェントの行動を社会的に意味のあるものにするか？",
+              "シミュレーション結果の信頼性をどう確保するか？",
+              "異なる社会構造におけるエージェントの適応性は？"
+            ]
+          },
+          {
+            "title": "大規模言語モデル（LLM）を用いたエージェントの意思決定支援",
+            "overview": "LLMをエージェントに組み込み、意思決定や協調行動を支援する方法を探求します。",
+            "papers": [
+              {
+                "title": "Integrating LLMs in Multi-Agent Systems for Enhanced Decision-Making",
+                "arxiv_id": "2304.06789",
+                "summary": "この研究では、LLMを組み込んだマルチエージェントシステムにおける意思決定支援の効果を評価し、エージェント間の協力を促進する方法を探ります。"
+              },
+              {
+                "title": "Empowering Agents with Language: A Multi-Agent Approach",
+                "arxiv_id": "2305.12345",
+                "summary": "LLMを利用してエージェントのコミュニケーションと意思決定を強化する新しいアプローチを提案し、実世界のタスクにおける効果を示します。"
+              }
+            ],
+            "challenges": [
+              "LLMの計算資源とエージェントのリアルタイム性の両立",
+              "言語モデルが生成する情報の信頼性と正確性の確保",
+              "エージェント間の一貫したコミュニケーションを維持する方法"
+            ],
+            "open_questions": [
+              "LLMの導入がエージェントの行動にどのような影響を与えるか？",
+              "エージェントの学習プロセスにLLMはどのように寄与するか？",
+              "LLMを使用した場合のエージェントの協調の質はどう変わるか？"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "directions": [
+          {
+            "title": "エージェント間の協調と通信の最適化",
+            "overview": "この研究方向では、マルチエージェント強化学習におけるエージェント間の協調と通信を最適化するための新しい手法やアルゴリズムの開発に焦点を当てます。特に、限られた通信帯域や動的な環境におけるエージェントの協力的行動を促進するための戦略を模索します。",
+            "papers": [
+              {
+                "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2603.15054v1",
+                "summary": "Effective communication is pivotal for addressing complex collaborative tasks in multi-agent reinforcement learning (MARL). Yet, limited communication bandwidth and dynamic, intricate environmental topologies present significant challenges in identifying high-value communication partners."
+              },
+              {
+                "title": "ACCNet: Actor-Coordinator-Critic Net for 'Learning-to-Communicate' with Deep Multi-agent Reinforcement Learning",
+                "arxiv_id": "1706.03235v3",
+                "summary": "Communication is a critical factor for the big multi-agent world to stay organized and productive. In this paper, we propose an Actor-Coordinator-Critic Net (ACCNet) framework for solving 'learning-to-communicate' problems."
+              }
+            ],
+            "challenges": [
+              "動的環境におけるエージェント間の通信の最適化が難しい。",
+              "通信帯域の制約を克服するための効果的な戦略が必要。"
+            ],
+            "open_questions": [
+              "どのようにしてエージェント間の通信を効率的に管理できるか？",
+              "通信の最適化がエージェントのパフォーマンスに与える影響は？"
+            ]
+          },
+          {
+            "title": "社会シミュレーションにおけるエージェントの応用",
+            "overview": "この研究方向では、マルチエージェントシステムを用いた社会シミュレーションの設計と実装に関する研究を行い、エージェントの行動が社会的相互作用や集団ダイナミクスに与える影響を分析します。",
+            "papers": [
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "Team formation and the dynamics of team-based learning have drawn significant interest in the context of Multi-Agent Reinforcement Learning (MARL). This study introduces a framework for learning two-sided team formation in dynamic multi-agent systems."
+              },
+              {
+                "title": "Social Simulations: from Agent-Based Modeling to Digital Twins",
+                "arxiv_id": "2607.13693v1",
+                "summary": "This chapter covers the evolution of social simulation from classical agent-based models to AI-enhanced simulations based on Large Language Models."
+              }
+            ],
+            "challenges": [
+              "社会的相互作用を正確にモデル化することが難しい。",
+              "エージェントの行動をどのように設計するかが課題。"
+            ],
+            "open_questions": [
+              "エージェントの行動モデルをどのように進化させるか？",
+              "社会シミュレーションにおけるエージェントの役割をどのように評価するか？"
+            ]
+          },
+          {
+            "title": "LLMを用いたマルチエージェントシステムの強化",
+            "overview": "この研究方向では、大規模言語モデル（LLM）をマルチエージェントシステムに組み込むことにより、エージェントの知識とコミュニケーション能力を向上させる方法を探求します。特に、LLMの自然言語処理能力を利用して、エージェント間の協調を促進する方法に焦点を当てます。",
+            "papers": [
+              {
+                "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+                "arxiv_id": "2409.07720v1",
+                "summary": "AI agents powered by large language models (LLMs) have shown strong capabilities in problem solving, but designing collaboration protocols remains a significant challenge."
+              },
+              {
+                "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+                "arxiv_id": "2603.24986v1",
+                "summary": "Large language model based health agents are increasingly used by health consumers and clinicians to interpret health information and guide health decisions."
+              }
+            ],
+            "challenges": [
+              "LLMの限界を理解し、エージェントに適切に適用すること。",
+              "エージェント間の協調をどのように促進するかが課題。"
+            ],
+            "open_questions": [
+              "LLMを用いたエージェントの性能をどのように評価するか？",
+              "LLMがエージェント間の協調に与える影響は？"
+            ]
+          }
+        ]
+      },
+      "D": {
+        "directions": [
+          {
+            "title": "エージェント間の協調とコミュニケーション",
+            "overview": "この方向性では、エージェント同士の協調やコミュニケーションのメカニズムに関する研究が活発に行われており、特にマルチエージェント強化学習におけるコミュニケーションの重要性やその手法の発展が注目されています。",
+            "papers": [
+              {
+                "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+                "arxiv_id": "2203.08975v2",
+                "summary": "マルチエージェント深層強化学習におけるコミュニケーションの重要性を調査し、既存の手法を9つの次元で分類・分析する枠組みを提案。コミュニケーションがエージェントの協力的な学習パフォーマンスを向上させることを示しています。"
+              },
+              {
+                "title": "Variational Policy Propagation for Multi-agent Reinforcement Learning",
+                "arxiv_id": "2004.08883v4",
+                "summary": "エージェント間の相互作用を通じて共同ポリシーを学習するための協調型マルチエージェント強化学習アルゴリズム（VPP）を提案し、マルコフ確率場としての特性を利用してポリシー空間を効率的に削減することを示しました。"
+              },
+              {
+                "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2603.15054v1",
+                "summary": "複雑な協力タスクにおける効果的なコミュニケーションを実現するための新たなフレームワーク（IA-KRC）を提案し、メッセージパッシングを物理的にアクセス可能な隣接者に制限し、干渉を最小化しながらパートナー選択を最適化する手法を示しました。"
+              },
+              {
+                "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+                "arxiv_id": "1706.03235v3",
+                "summary": "エージェント間のコミュニケーションを学ぶためのACCNetフレームワークを提案し、部分的に観測可能な環境下でも効率的に通信プロトコルを学習できることを示しました。"
+              },
+              {
+                "title": "AOAD-MAT: Transformer-based multi-agent deep reinforcement learning model considering agents' order of action decisions",
+                "arxiv_id": "2510.13343v1",
+                "summary": "エージェントの行動決定の順序を考慮した新しいマルチエージェント深層強化学習モデル（AOAD-MAT）を提案し、エージェントの行動の最適な順序を学習・予測することで性能を向上させる手法を示しました。"
+              },
+              {
+                "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+                "arxiv_id": "2401.16216v1",
+                "summary": "異なる通信プロトコル間の意味的関係を発見するためのメカニズムを提案し、通信行為のクラスを用いてプロトコルを比較する方法を示しています。"
+              },
+              {
+                "title": "Establishing Shared Query Understanding in an Open Multi-Agent System",
+                "arxiv_id": "2305.09349v1",
+                "summary": "オープンなマルチエージェントシステムでの協力タスクに向けた共有理解を確立する方法を提案し、エージェント間の地に足のついた相互作用によるコミュニケーションの効率を高めることを目指しています。"
+              }
+            ],
+            "challenges": [
+              "エージェント間の効果的なコミュニケーションの確立",
+              "動的な環境における協力の最適化",
+              "通信帯域幅の制限による課題",
+              "不確実なパートナー選択の難しさ"
+            ],
+            "open_questions": [
+              "コミュニケーションの最適化に関する新たな手法の開発",
+              "異なるプロトコル間の意味的比較方法のさらなる改善",
+              "協力タスクにおけるエージェント間の共有理解の深化に関する研究"
+            ]
+          },
+          {
+            "title": "マルチエージェントのチーム形成と協調学習",
+            "overview": "この方向では、マルチエージェントシステムにおけるチーム形成や協調学習のダイナミクスに特化した研究が活発であり、特にエージェント間の協力的な行動を促進するための新しいアルゴリズムやモデルが探求されています。",
+            "papers": [
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "マルチエージェント強化学習におけるチーム形成のダイナミクスに関する研究で、動的なエージェント集団での双方向チーム形成のフレームワークを提案し、ポリシーの性能や一般化に対するアルゴリズム的特性の影響を明らかにしています。"
+              },
+              {
+                "title": "Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning",
+                "arxiv_id": "2602.04518v1",
+                "summary": "エージェント間での合意形成を扱う研究で、異なる価値観を持つ人間ユーザーに基づいて、エージェントの価値システムを自動的に学習する新しい方法を提案しています。この方法は、倫理的原則と道徳的価値に基づいた合意を達成するためのものです。"
+              },
+              {
+                "title": "Channelling, Coordinating, Collaborating: A Three-Layer Framework for Disability-Centered Human-Agent Collaboration",
+                "arxiv_id": "2603.26252v1",
+                "summary": "障害を持つ人々のための人間-エージェント協力を再考する三層フレームワークを提案し、エージェントが異なる能力を持つ協力者との間で情報の共有、作業の調整、共同の目標に向けた貢献を行う方法を示しています。"
+              }
+            ],
+            "challenges": [
+              "エージェント間の協調的な行動を促進するための効果的なフレームワークやアルゴリズムの設計",
+              "異なる価値観や能力を持つエージェント間での効果的な通信方法の確立",
+              "動的な環境におけるチーム形成のダイナミクスの理解"
+            ],
+            "open_questions": [
+              "エージェントの価値システムを学習する際の具体的な文脈における価値の意味をどのように定義するか",
+              "異なる能力を持つエージェント間の協調をよりスムーズに行うための実践的なアプローチは何か",
+              "動的なエージェント集団におけるチーム形成の最適化に関する理論的な限界はどこにあるか"
+            ]
+          },
+          {
+            "title": "社会シミュレーションにおけるエージェントの応用",
+            "overview": "現在、社会シミュレーションや社会ネットワークのダイナミクスに関連した研究が活発に行われており、特にエージェントを用いた社会的現象の理解を深めることに焦点を当てた研究が進んでいます。",
+            "papers": [
+              {
+                "title": "Faith in AI can narrow the futures individuals consider",
+                "arxiv_id": "2603.28944v2",
+                "summary": "AIの予測が人間の意思決定に影響を与えることを示す実験を行い、AIを予測の権威と見なすことで報酬を放棄する確率が3.39倍増加し、収入が10.7%から42.9%減少することがわかりました。"
+              },
+              {
+                "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+                "arxiv_id": "2405.08032v2",
+                "summary": "ChatGPTなどの会話型AIシステムを用いて、エージェントベースの社会シミュレーションモデルの設計における新たな可能性を探求し、概念モデルを迅速に開発する手法を提案しました。"
+              },
+              {
+                "title": "Understanding Online Polarization Through Human-Agent Interaction in a Synthetic LLM-Based Social Network",
+                "arxiv_id": "2506.15866v1",
+                "summary": "合成LLMベースの社会ネットワーク内での人間とエージェントの相互作用を通じて、オンラインの極化ダイナミクスを調査する新しい実験フレームワークを提案し、極化した環境が感情性やグループアイデンティティの重要性を高めることを実証しました。"
+              },
+              {
+                "title": "Keeping it Authentic: The Social Footprint of the Trolls Network",
+                "arxiv_id": "2409.07720v1",
+                "summary": "ロシアの情報操作による政治的ディスコースの歪曲を研究し、AIを用いてその社会的足跡を特定する手法を提案しました。このアプローチは、影響ネットワーク内での機能をマッピングする新たな方法を提供します。"
+              },
+              {
+                "title": "Empirical Evaluation of Link Deletion Methods for Limiting Information Diffusion on Social Media",
+                "arxiv_id": "2603.21470v1",
+                "summary": "ソーシャルメディアにおける有害情報の拡散を制限するためのリンク削除手法を評価し、実際のリツイートのログを使用した結果、リンク削除戦略の効果が限られていることを示しました。"
+              }
+            ],
+            "challenges": [
+              "エージェント間での効果的な協調と通信の実現",
+              "社会的影響や極化の理解と管理",
+              "有害情報の拡散を抑制するための効果的な戦略の開発"
+            ],
+            "open_questions": [
+              "会話型AIを用いたモデル設計における限界や課題",
+              "極化したオンライン環境における人間の行動のさらなる理解",
+              "リンク削除手法の効果を高めるための新たなアプローチ"
+            ]
+          },
+          {
+            "title": "大規模言語モデル(LLM)を利用したエージェントの進化",
+            "overview": "この方向性では、大規模言語モデルを組み込んだエージェントが、協調やコミュニケーションの新たな可能性を探る研究が進んでいる。特に、エージェント同士の協力を通じて複雑な問題を解決するための協調プロトコルの設計や評価が重要なテーマとなっている。",
+            "papers": [
+              {
+                "title": "Communicating in the Mediumband:What it is and Why it Matters",
+                "arxiv_id": "2409.00512v1",
+                "summary": ""
+              },
+              {
+                "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+                "arxiv_id": "2412.05449v1",
+                "summary": "大規模言語モデルを活用したAIエージェントが、複雑な問題を解決するためのマルチエージェント協力を促進することができると述べている。特に、協調モードにおいては、エージェント間の並列的なコミュニケーションとペイロード参照を通じて複雑なタスクを完了し、90%の目標達成率を示した。また、ルーティングモードではエージェント間の効率的なメッセージ転送を評価している。"
+              },
+              {
+                "title": "Rethinking Health Agents: From Siloed AI to Collaborative Decision Mediators",
+                "arxiv_id": "2603.24986v1",
+                "summary": "大規模言語モデルを用いた健康エージェントが、医療における多者間の関係を重視した新たな協力の枠組みを提案している。特に、断片的な状況認識や目標の不整合による問題を解決するためのフレームワークを示し、臨床的に検証されたケーススタディを通じて、AIが共同作業者としての役割を果たすことが重要であると論じている。"
+              }
+            ],
+            "challenges": [
+              "エージェント同士の協調プロトコルの設計と評価",
+              "情報の断片化を解消するための協力メカニズムの構築",
+              "異なる利害関係者間での目標の整合性を保つこと"
+            ],
+            "open_questions": [
+              "協調モードとルーティングモードにおけるさらなる性能向上の可能性",
+              "AIエージェントが協力する際の倫理的な考慮事項",
+              "異なる分野におけるマルチエージェント協力の適用可能性"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

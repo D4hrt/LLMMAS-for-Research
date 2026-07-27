@@ -3,11 +3,13 @@
 制御の流れ(図と対応) — ボトムアップ:
     ②面談 → ①検索プラン(広めの種クエリをN本)
           → 論文を大きめに収集＆重複除去(プール)
-          → ②クラスタリング(実論文から方向性を立ち上げる)
+          → [②クラスタリング ⇄ クラスタ品質チェック の自己批評ループ]
           → [各クラスタごとに 文献マップ生成⇄忠実性チェック の自己批評ループ] → 完了
 
 ※ 方向性を先に決める(トップダウン)と、まだ論文を見ていないLLMの想像が調査を歪めるため、
-   方向性は「実際に集まった論文」から立ち上げる設計にしている。
+   方向性は「実際に集まった論文」から立ち上げる。方向性の"数"も指定せず、プールの実態に委ねる
+   (少数=興味が絞れている/分野が狭い, 多数=分野が多様、という情報になる)。数ではなく質を
+   自己批評ループ(過分割・混在・取りこぼしを潰す)で担保する。
 
 文献マップ⇄チェック は Reflexion に対応:
     Actor      = 文献マップ生成 (map_literature, 実論文に接地)
@@ -23,6 +25,7 @@ from .schemas import (
     ResearchState,
     StudentProfile,
     PaperCluster,
+    DirectionClusters,
     Paper,
     DirectionResult,
     DirectionSignals,
@@ -92,6 +95,31 @@ def _resolve_papers(cluster: PaperCluster, pool: list[Paper]) -> list[Paper]:
     return out
 
 
+def refine_clusters(
+    profile: StudentProfile,
+    pool: list[Paper],
+    report: Reporter = _noop,
+) -> tuple[DirectionClusters, int]:
+    """クラスタリング⇄品質チェック の Reflexion ループ。数は検査せず、質(過分割・混在・
+    取りこぼし)だけを門番として直す。合格するか上限で確定する。
+    戻り値: (確定したクラスタ, 束ね直した回数=検査の発火回数)。"""
+    reflections: list[str] = []
+
+    clusters = agents.cluster_papers(profile, pool, reflections)
+    check = agents.check_clusters(clusters, pool)
+
+    while not check.ok and len(reflections) < settings.max_revisions:
+        report(
+            f"  ↳ クラスタ品質に問題 ({len(check.issues)}件: 過分割/混在/取りこぼし)。"
+            f"束ね直し [{len(reflections) + 1}/{settings.max_revisions}]"
+        )
+        reflections.append(check.critique)
+        clusters = agents.cluster_papers(profile, pool, reflections)
+        check = agents.check_clusters(clusters, pool)
+
+    return clusters, len(reflections)
+
+
 def refine_direction(
     profile: StudentProfile,
     cluster: PaperCluster,
@@ -158,10 +186,11 @@ def run(
         report("論文が集まらなかったため終了します。")
         return state
 
-    # ② クラスタリング: 実論文から方向性を立ち上げる
-    report(f"② クラスタリングエージェント: プールから方向性を立ち上げ中(目安{settings.num_directions}個)...")
-    clusters = agents.cluster_papers(state.profile, state.pool, settings.num_directions)
+    # ② クラスタリング⇄品質チェック: 実論文から方向性を立ち上げる(数は指定しない)
+    report("② クラスタリングエージェント: プールから方向性を立ち上げ中(数はプールに委ねる)...")
+    clusters, state.cluster_revisions = refine_clusters(state.profile, state.pool, report)
     state.overview = clusters.overview
+    report(f"→ {len(clusters.clusters)}個の方向性が立ち上がった(束ね直し{state.cluster_revisions}回)")
 
     # 各クラスタ: 文献マップ生成⇄忠実性チェック
     for i, cluster in enumerate(clusters.clusters, 1):

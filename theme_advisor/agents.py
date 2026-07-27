@@ -11,6 +11,7 @@ from .schemas import (
     SearchPlan,
     PaperCluster,
     DirectionClusters,
+    ClusterCheck,
     Paper,
     LiteratureMap,
     FaithfulnessCheck,
@@ -66,35 +67,69 @@ def plan_searches(profile: StudentProfile, n: int) -> SearchPlan:
 
 
 # ============================================================
-# ② クラスタリングエージェント（集めた実論文から方向性を立ち上げる）
+# ② クラスタリングエージェント（集めた実論文から方向性を立ち上げる / Reflexion の Actor）
 # ============================================================
 _CLUSTER_SYS = """あなたは集めた論文群を主題ごとに束ねるエージェントです。
 提示された論文プール(実際に検索で集まった実在論文)を読み、
-共通する主題ごとに {n} 個前後の「研究の方向性」に束ねてください。
+共通する主題ごとに「研究の方向性」へ束ねてください。
 
 【最重要・これが設計の肝】
 - 方向性を事前の想像で作らないこと。**実際に集まった論文の内容から立ち上げる**こと。
 - overview も、あなたの知識ではなく「このプールに何があるか」に基づいて書くこと。
-- プールに無い方向性を捏造しないこと。逆に、プールに実際にある主題は取りこぼさないこと。
 
-束ね方の指針:
-- 各クラスタには、そこに属する論文の ID を paper_refs に列挙すること(提示されたIDのみ使用)。
-- 1本の論文は最も適した1つのクラスタに入れる(無理に全クラスタを均等にしない)。
-- どのクラスタにも入らない論文は無理に入れなくてよい。
-- クラスタ数は厳密に {n} でなくてよい。プールの実態に応じて前後してよいが、
-  中身が薄すぎるクラスタは作らないこと。
-- title は、その論文群を的確に表す日本語の名前にすること。"""
+【方向性の"数"は指定しない ── プールの実態がそのまま数になる】
+- 数を合わせようとしないこと。集まった論文が実際にいくつの主題に分かれるか、そのままの数にする。
+- プールが1つの主題に偏っていれば、方向性は1〜2個でよい(=興味が既に絞れている、という情報になる)。
+- 主題が多様なら、その分だけ方向性が増えてよい(=分野が多様、という情報になる)。
+
+【質のルール(数より質)】
+- 各クラスタは内部で「1つの主題」にまとまっていること(バラバラな論文を無理に1つに押し込まない)。
+- クラスタ同士は「実質的に別の主題」であること(同じ主題を言い回しの違いで複数に割らない)。
+- 各クラスタには属する論文の ID を paper_refs に列挙(提示されたIDのみ使用)。
+- 1本の論文は最も適した1つのクラスタへ。どのクラスタにも入らない論文は無理に入れなくてよい。
+- title は、その論文群を的確に表す日本語の名前にすること。
+
+【改善】過去の試行でチェックから指摘(reflection)が渡された場合は、その指摘を必ず反映して束ね直すこと。"""
 
 
-def cluster_papers(profile: StudentProfile, pool: list[Paper], n: int) -> DirectionClusters:
-    """プールの論文を方向性に束ねる。abstractは要点だけ(300字)でクラスタリングには十分。"""
+def cluster_papers(
+    profile: StudentProfile, pool: list[Paper], reflections: list[str]
+) -> DirectionClusters:
+    """プールの論文を方向性に束ねる。abstractは要点だけ(300字)でクラスタリングには十分。
+    reflections = 過去の試行でクラスタ品質チェックが返した批評(Reflexionのエピソード記憶)。"""
+    listing = "\n\n".join(p.short(abstract_chars=300) for p in pool)
+    parts = [
+        f"# 学生の関心像(参考)\n{profile.model_dump_json(indent=2)}",
+        f"# 論文プール({len(pool)}件)\n{listing}",
+    ]
+    if reflections:
+        memory = "\n".join(f"- 試行{i + 1}への指摘: {r}" for i, r in enumerate(reflections))
+        parts.append("# これまでのチェックからの指摘(必ず反映して束ね直すこと)\n" + memory)
+    return complete(_CLUSTER_SYS, "\n\n".join(parts), DirectionClusters)
+
+
+_CLUSTER_CHECK_SYS = """あなたはクラスタリングの質を検査する校閲者です。
+方向性の「数」は評価しません(数はプールの実態で決まるべきもの)。見るのは質だけです。
+
+1. coherent: 各クラスタが内部で1つの主題にまとまっているか。
+   そのクラスタの paper_refs の論文が、実際に共通の主題を扱っているか(無関係な論文の混在がないか)。
+2. distinct: クラスタ同士が実質的に別の主題か。
+   同じ主題を言い回しの違いで複数クラスタに割っていないか(内容の重複がないか)。
+
+issues には問題を名指しで挙げること(例:「クラスタAとBは実質同じ主題」「クラスタCに無関係な論文Xが混在」
+「プールに明確にある主題Yが取りこぼされている」)。抽象的な指摘は不可。
+問題が無ければ issues は空、coherent=true, distinct=true とすること。
+critique には、issues を直すための具体的な再クラスタリング指示を書くこと(問題が無ければ空でよい)。
+※ クラスタ数の多い少ないは、それ自体では問題ではない。過分割・混在・取りこぼしだけを問題にすること。"""
+
+
+def check_clusters(clusters: DirectionClusters, pool: list[Paper]) -> ClusterCheck:
     listing = "\n\n".join(p.short(abstract_chars=300) for p in pool)
     user = (
-        f"# 学生の関心像(参考: どの主題が学生に関係するかの判断に使う)\n"
-        f"{profile.model_dump_json(indent=2)}\n\n"
-        f"# 論文プール({len(pool)}件)\n{listing}"
+        f"# 論文プール({len(pool)}件)\n{listing}\n\n"
+        f"# 検査対象: クラスタリング結果\n{clusters.model_dump_json(indent=2)}"
     )
-    return complete(_CLUSTER_SYS.format(n=n), user, DirectionClusters)
+    return complete(_CLUSTER_CHECK_SYS, user, ClusterCheck)
 
 
 # ============================================================

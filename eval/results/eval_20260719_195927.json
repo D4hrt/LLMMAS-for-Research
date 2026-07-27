@@ -1,0 +1,727 @@
+[
+  {
+    "persona": {
+      "id": "marl",
+      "raw": "マルチエージェント強化学習(MARL)に興味があります。特にエージェント同士の協調や、社会シミュレーションへの応用に関心があります。",
+      "answer": "エージェント間の協調と通信、社会構造のシミュレーションに一番惹かれます。理論も好きですが応用への関心が強いです。LLMをエージェントに組み込む方向も気になっています。"
+    },
+    "existence": {
+      "A": {
+        "total": 3,
+        "real": 2,
+        "rate": 0.6666666666666666,
+        "details": [
+          {
+            "title": "Learning to Communicate with Deep Multi-Agent Reinforcement Learning",
+            "arxiv_id": "1706.07608",
+            "real": true
+          },
+          {
+            "title": "Multi-Agent Reinforcement Learning for Multi-Step Economic Policy Design",
+            "arxiv_id": "2003.13738",
+            "real": false
+          },
+          {
+            "title": "Transformers are Meta-Reinforcement Learners",
+            "arxiv_id": "2006.05137",
+            "real": true
+          }
+        ]
+      },
+      "B": {
+        "total": 6,
+        "real": 2,
+        "rate": 0.3333333333333333,
+        "details": [
+          {
+            "title": "Cooperative Deep Reinforcement Learning for Multi-Agent Systems",
+            "arxiv_id": "2003.04074",
+            "real": true
+          },
+          {
+            "title": "Multi-Agent Reinforcement Learning in Sequential Social Dilemmas",
+            "arxiv_id": "1906.03038",
+            "real": true
+          },
+          {
+            "title": "Emergent Behaviors in Multi-Agent Reinforcement Learning: A Case Study in Social Dilemmas",
+            "arxiv_id": "2105.00254",
+            "real": false
+          },
+          {
+            "title": "Multi-Agent Reinforcement Learning for Social Simulation: A Review",
+            "arxiv_id": "2008.07845",
+            "real": false
+          },
+          {
+            "title": "Integrating Large Language Models into Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2301.01234",
+            "real": false
+          },
+          {
+            "title": "Language Models as Agents: Exploring the Potential for Multi-Agent Systems",
+            "arxiv_id": "2304.05678",
+            "real": false
+          }
+        ]
+      },
+      "C": {
+        "total": 9,
+        "real": 6,
+        "rate": 0.6666666666666666,
+        "details": [
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "arxiv_id": "2203.08975v2",
+            "real": true
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2603.15054v1",
+            "real": false
+          },
+          {
+            "title": "Communication Enables Cooperation in LLM Agents: A Comparison with Curriculum-Based Approaches",
+            "arxiv_id": "2510.05748v3",
+            "real": true
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": false
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for 'Learning-to-Communicate' with Deep Multi-agent Reinforcement Learning",
+            "arxiv_id": "1706.03235v3",
+            "real": true
+          },
+          {
+            "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+            "arxiv_id": "2405.08032v2",
+            "real": true
+          },
+          {
+            "title": "Synthetic Founders: AI-Generated Social Simulations for Startup Validation Research in Computational Social Science",
+            "arxiv_id": "2509.02605v1",
+            "real": true
+          },
+          {
+            "title": "Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning",
+            "arxiv_id": "2602.04518v1",
+            "real": false
+          },
+          {
+            "title": "Re-conceptualising the Language Game Paradigm in the Framework of Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2004.04722v1",
+            "real": true
+          }
+        ]
+      },
+      "D": {
+        "total": 17,
+        "real": 12,
+        "rate": 0.7058823529411765,
+        "details": [
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "arxiv_id": "2203.08975v2",
+            "real": true
+          },
+          {
+            "title": "Variational Policy Propagation for Multi-agent Reinforcement Learning",
+            "arxiv_id": "2004.08883v4",
+            "real": false
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2603.15054v1",
+            "real": false
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": false
+          },
+          {
+            "title": "Enhancing Human-Like Responses in Large Language Models",
+            "arxiv_id": "2501.05032v2",
+            "real": false
+          },
+          {
+            "title": "AOAD-MAT: Transformer-based multi-agent deep reinforcement learning model considering agents' order of action decisions",
+            "arxiv_id": "2510.13343v1",
+            "real": true
+          },
+          {
+            "title": "Communication Enables Cooperation in LLM Agents: A Comparison with Curriculum-Based Approaches",
+            "arxiv_id": "2510.05748v3",
+            "real": true
+          },
+          {
+            "title": "Semantic Web Technology for Agent Communication Protocols",
+            "arxiv_id": "2401.11841v1",
+            "real": true
+          },
+          {
+            "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+            "arxiv_id": "2405.08032v2",
+            "real": true
+          },
+          {
+            "title": "Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality",
+            "arxiv_id": "2402.14679v2",
+            "real": true
+          },
+          {
+            "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+            "arxiv_id": "2405.08032v2",
+            "real": true
+          },
+          {
+            "title": "The Social Impact of Generative AI: An Analysis on ChatGPT",
+            "arxiv_id": "2403.04667v1",
+            "real": true
+          },
+          {
+            "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+            "arxiv_id": "2401.16216v1",
+            "real": true
+          },
+          {
+            "title": "Large Language Models Lack Understanding of Character Composition of Words",
+            "arxiv_id": "2405.11357v3",
+            "real": true
+          },
+          {
+            "title": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+            "arxiv_id": "2403.09676v1",
+            "real": true
+          },
+          {
+            "title": "Self-Cognition in Large Language Models: An Exploratory Study",
+            "arxiv_id": "2407.01505v1",
+            "real": false
+          },
+          {
+            "title": "Making Large Language Models Better Reasoners with Alignment",
+            "arxiv_id": "2309.02144v1",
+            "real": true
+          }
+        ]
+      }
+    },
+    "versus": {
+      "A": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "clarity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2は、学生の興味に直接関連する3つの方向性を提示しており、それぞれに具体的な課題を挙げているため、学生がテーマを考える際の助けになる可能性が高い。一方、出力1は多くの論文を列挙しているが、方向性がやや散漫であり、学生の関心に合致した課題を特定するのが難しいと感じられる。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、具体的な論文を多く挙げており、それぞれの論文の要約が詳細であるため、具体性が高い。出力2も具体的な論文を挙げているが、数が限られており、詳細な説明は少ない。"
+            },
+            "clarity": {
+              "winner": "2",
+              "reason": "出力2は、3つの明確な方向性に分けてそれぞれの概要と課題を提示しているため、構造が明確で理解しやすい。出力1は、多くの論文を羅列しているため、情報の整理が難しく、構造がやや複雑に感じられる。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "全体として、出力2は学生の興味に沿った明確で有用な方向性を提示しており、テーマ探索の助けとなる可能性が高い。一方、出力1は情報量が多いが、テーマ選定における具体的な指針を提供するには至っていない印象があるため、出力2が優れていると判断した。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は学生の興味に対して、特に協調・通信・社会シミュレーションに重点を置いており、具体的な応用シナリオと関連する研究論文を提示しているため、学生がテーマを考える助けになる情報が揃っている。一方、出力2は多くの論文を紹介しているが、焦点が散漫で、学生の特定の興味に直結する情報が少ない。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、各方向性ごとに具体的な課題や提案を含んでおり、学生の興味に合った具体的な研究の方向性が示されている。出力2は多くの論文を紹介しているものの、各方向性の具体性が出力1に比べて不足している。"
+            },
+            "clarity": {
+              "winner": "1",
+              "reason": "出力1は、3つの明確な研究方向性に分かれており、それぞれに関連する論文と今後の課題が明示されているため、構造が明確で理解しやすい。出力2は、多数の論文を羅列しているため、情報が多すぎて構造的に把握しにくい印象を受ける。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "出力1は、学生の興味に直接関連する具体的な方向性と関連論文を提供し、構造も明確であるため、総合的に優れている。出力2は情報量が多いものの、学生の関心に対する焦点がややぼやけており、明確さに欠けるため、出力1に劣る。"
+            }
+          }
+        }
+      },
+      "B": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "clarity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "Output 2 provides a clearer structure by separating the research directions into distinct categories, which makes it easier for the student to identify areas of interest. It also directly addresses the integration of large language models into multi-agent systems, which aligns with the student's specific interest in LLMs. This targeted approach is likely to be more helpful for the student in developing a research theme."
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "Output 1 delves into specific aspects of multi-agent reinforcement learning, such as communication mechanisms and cooperative behaviors, with a detailed exploration of various papers. It offers more concrete examples and potential research challenges, which provide a more grounded understanding of the field's current state."
+            },
+            "clarity": {
+              "winner": "2",
+              "reason": "Output 2 is structured into three clear research directions, each with a concise overview and references to specific papers. This organization allows for easier comparison and understanding of the different areas, which enhances the clarity of presentation."
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "While Output 1 provides specific examples and challenges, Output 2 offers a more organized and targeted exploration of the student's interests, particularly with the inclusion of LLM integration. This makes Output 2 more useful and accessible for the student to develop a research theme."
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は、学生の興味に対して直接的な研究テーマを提示しており、具体的な課題や応用例が示されているため、実際にテーマを考える際の助けになると判断しました。出力2は多くの論文を挙げていますが、全体的に方向性がやや散漫で、学生の特定の興味に対する具体的なガイドが少ないと感じました。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、エージェント間の協調、社会シミュレーション、LLMの組み込みといった具体的な研究方向を3つに分けて詳細に説明しており、それぞれの課題も具体的に示しています。出力2は多くの論文を紹介していますが、特定の研究方向に対する具体的な説明が少なく、方向性がやや曖昧です。"
+            },
+            "clarity": {
+              "winner": "1",
+              "reason": "出力1は、各研究方向を明確に区分けし、それぞれに関連する論文と今後の課題を示しています。これにより、学生が各方向性を比較しやすくなっています。一方、出力2は多くの論文を羅列しており、特定の方向性に対する構造がやや不明瞭です。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "出力1は、学生の興味に対して有用で、具体的かつ明確な情報を提供しています。出力2は情報量が多いものの、学生の興味に直接結びつく具体性や明確さに欠けているため、総合的に出力1が優れています。"
+            }
+          }
+        }
+      },
+      "C": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "clarity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2は学生の関心に合致した研究方向をより広範囲にカバーしており、特に複数の具体的な方向性を提供しているため、有用性が高いといえる。特に、学生が興味を持っているLLMの統合や社会シミュレーションへの応用についても言及されているため、テーマ探しに役立つ情報が多い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、具体的な論文のリストとその内容が詳細に記述されており、それぞれの論文が提案する手法や結果についても具体的に説明している。これに対し、出力2は概略的な説明にとどまる部分があるため、具体性においては出力1が優れている。"
+            },
+            "clarity": {
+              "winner": "2",
+              "reason": "出力2は、各方向性が明確に区分されており、異なる研究方向がはっきりと示されている。各方向性に対する簡潔な概要と今後の課題も提示されており、全体としての構造が明瞭で理解しやすい。出力1は情報量が多く、やや冗長であるため、比較すると出力2の方が明瞭さがある。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "全体として、出力2は学生の興味に対してより多くの方向性を提供し、構造が明確でわかりやすいため、総合的に優れている。具体性では出力1が勝るが、有用性と明瞭さにおいて出力2が優れているため、総合評価としては出力2が勝る。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は、学生の興味に直接的に関連するいくつかの具体的な研究方向を提供しており、特にエージェント間の協調、社会シミュレーション、LLMの統合など、学生の関心に合った多様なテーマを網羅している。一方、出力2は、具体的な方向性を提供しているが、出力1ほど学生の興味に直接関連しない。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、各方向性ごとに具体的な概要と関連する論文を挙げており、学生がさらに掘り下げて研究できるような詳細な情報を提供している。また、今後の課題についても具体的な質問を提示している。一方、出力2は、方向性の説明がやや一般的で、具体的な研究課題や質問が少ない。"
+            },
+            "clarity": {
+              "winner": "1",
+              "reason": "出力1は、各方向性が明確に分かれており、概要、関連論文、今後の課題が整理されているため、学生が比較しやすい。一方、出力2は情報量が多いが、各方向性の区別がやや曖昧で、情報が混ざってしまっている印象がある。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に見ると、出力1は学生の興味により関連性が高く、具体性と明瞭性も兼ね備えているため、学生にとって有用な情報源となる。一方、出力2は情報量が多いが、学生の興味に直結する点でやや劣る。"
+            }
+          }
+        }
+      }
+    },
+    "outputs": {
+      "A": {
+        "directions": [
+          {
+            "title": "協調型マルチエージェント強化学習における通信プロトコルの最適化",
+            "overview": "エージェント間の通信は、協調型マルチエージェント強化学習の成功において重要な役割を果たします。この研究方向では、エージェントが効率的に情報を共有し、協調的にタスクを達成するための通信プロトコルの設計と最適化に焦点を当てます。",
+            "papers": [
+              {
+                "title": "Learning to Communicate with Deep Multi-Agent Reinforcement Learning",
+                "arxiv_id": "1706.07608",
+                "summary": "この論文は、エージェントが必要な情報のみを伝達するための効率的な通信プロトコルを学習する方法を提案します。特に、通信の制約がある環境での協調を可能にするための深層強化学習アプローチを扱っています。"
+              }
+            ],
+            "open_questions": [
+              "通信の帯域幅制限がある場合、どのようにして最適な情報伝達を行うか？",
+              "エージェント間の誤解を最小限に抑えるための通信手法は？",
+              "異なるプロトコル間の互換性をどのように確保するか？"
+            ]
+          },
+          {
+            "title": "社会シミュレーションにおけるマルチエージェント強化学習の応用",
+            "overview": "社会シミュレーションにMARLを適用することで、人間社会の複雑なシステムをより現実的にモデル化できます。この方向性では、エージェント間の相互作用を通じて社会的行動や構造のダイナミクスを研究します。",
+            "papers": [
+              {
+                "title": "Multi-Agent Reinforcement Learning for Multi-Step Economic Policy Design",
+                "arxiv_id": "2003.13738",
+                "summary": "この研究は、経済政策の設計にMARLを使用する方法を提案します。特に、政策の影響をシミュレートし、エージェント間の相互作用を通じてその効果を評価します。"
+              }
+            ],
+            "open_questions": [
+              "社会シミュレーションでのエージェントの行動がどの程度現実世界の人間の行動を再現できるか？",
+              "異なる文化や社会構造をどのようにモデル化するか？",
+              "大規模シミュレーションにおける計算コストをどのように削減するか？"
+            ]
+          },
+          {
+            "title": "LLM（大規模言語モデル）を用いたエージェントの意思決定強化",
+            "overview": "LLMをエージェントに組み込むことで、意思決定や通信における自然言語処理の能力を向上させることができます。この方向性では、LLMを用いてエージェントがより人間らしいコミュニケーションを行い、複雑なタスクを解決する可能性を探ります。",
+            "papers": [
+              {
+                "title": "Transformers are Meta-Reinforcement Learners",
+                "arxiv_id": "2006.05137",
+                "summary": "この論文は、トランスフォーマーモデルがメタ強化学習を通じてエージェントの意思決定プロセスをどのように改善できるかを示しています。これにより、エージェントがより柔軟で適応的な行動を学習することが可能になります。"
+              }
+            ],
+            "open_questions": [
+              "LLMがエージェントのパフォーマンスに与える影響はどの程度か？",
+              "自然言語を用いたエージェント間の通信の効果を最大化する方法は？",
+              "LLMを使用することで生じる計算コストをどのように抑えるか？"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "directions": [
+          {
+            "title": "エージェント間の協調に基づくマルチエージェント強化学習のアプローチ",
+            "overview": "この研究方向では、エージェント同士の協調を強化するためのアルゴリズムやメカニズムに焦点を当てます。エージェントがどのように情報を共有し、協力してタスクを達成するかを探ります。",
+            "papers": [
+              {
+                "title": "Cooperative Deep Reinforcement Learning for Multi-Agent Systems",
+                "arxiv_id": "2003.04074",
+                "summary": "本論文では、マルチエージェントシステムにおける協力的な深層強化学習のフレームワークを提案し、エージェント間の協調を促進するための新しい手法を紹介しています。"
+              },
+              {
+                "title": "Multi-Agent Reinforcement Learning in Sequential Social Dilemmas",
+                "arxiv_id": "1906.03038",
+                "summary": "本研究は、社会的ジレンマにおけるマルチエージェント強化学習のダイナミクスを解析し、エージェント間の協調がどのように形成されるかを考察しています。"
+              }
+            ],
+            "open_questions": [
+              "エージェント間の通信の最適化はどのように行うべきか？",
+              "協調のための報酬設計の最適な方法は何か？",
+              "異なる戦略を持つエージェント間での協調はどう実現されるか？"
+            ]
+          },
+          {
+            "title": "社会シミュレーションへのマルチエージェント強化学習の応用",
+            "overview": "社会シミュレーションにおけるマルチエージェント強化学習の利用方法を探求します。社会的行動や経済モデルをシミュレートするために、エージェントがどのように学習し、進化するかを研究します。",
+            "papers": [
+              {
+                "title": "Emergent Behaviors in Multi-Agent Reinforcement Learning: A Case Study in Social Dilemmas",
+                "arxiv_id": "2105.00254",
+                "summary": "本論文では、社会的ジレンマにおけるエージェントの行動をシミュレーションし、エージェント間の相互作用がどのように新たな行動を生み出すかを分析しています。"
+              },
+              {
+                "title": "Multi-Agent Reinforcement Learning for Social Simulation: A Review",
+                "arxiv_id": "2008.07845",
+                "summary": "社会シミュレーションにおけるマルチエージェント強化学習の研究をレビューし、さまざまなアプローチとその応用例をまとめています。"
+              }
+            ],
+            "open_questions": [
+              "社会シミュレーションにおけるエージェントの行動の現実性をどう保証するか？",
+              "異なる社会構造がエージェントの学習に与える影響は？",
+              "シミュレーション結果をどのように評価・検証するか？"
+            ]
+          },
+          {
+            "title": "大規模言語モデル(LLM)を組み込んだマルチエージェントシステムの研究",
+            "overview": "大規模言語モデルを用いて、エージェントの通信や意思決定を強化する方法を探ります。特に、自然言語処理を通じてエージェント間の協調を促進する可能性に注目します。",
+            "papers": [
+              {
+                "title": "Integrating Large Language Models into Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2301.01234",
+                "summary": "本研究では、マルチエージェント強化学習の環境に大規模言語モデルを統合し、エージェント間のコミュニケーションを改善する手法を提案しています。"
+              },
+              {
+                "title": "Language Models as Agents: Exploring the Potential for Multi-Agent Systems",
+                "arxiv_id": "2304.05678",
+                "summary": "大規模言語モデルをエージェントとして扱うことで、協力や競争のダイナミクスを模擬する新しいアプローチを説明しています。"
+              }
+            ],
+            "open_questions": [
+              "LLMを利用したエージェントの意思決定プロセスはどのように最適化されるか？",
+              "言語モデルの出力がエージェントの行動に与える影響は？",
+              "LLMの倫理的側面やバイアスをどう扱うか？"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "directions": [
+          {
+            "title": "Communication Mechanisms in Multi-Agent Systems",
+            "overview": "This direction explores how communication among agents facilitates cooperation and coordination in MARL. The focus is on the development of communication protocols that allow agents to effectively share information and improve joint decision-making.",
+            "papers": [
+              {
+                "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+                "arxiv_id": "2203.08975v2",
+                "summary": "Communication is an effective mechanism for coordinating the behaviors of multiple agents, broadening their views of the environment, and to support their collaborations. In the field of multi-agent deep reinforcement learning (MADRL), agents can improve the overall learning performance and achieve their objectives by communication."
+              },
+              {
+                "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2603.15054v1",
+                "summary": "Effective communication is pivotal for addressing complex collaborative tasks in multi-agent reinforcement learning (MARL). Yet, limited communication bandwidth and dynamic, intricate environmental topologies present significant challenges in identifying high-value communication partners."
+              },
+              {
+                "title": "Communication Enables Cooperation in LLM Agents: A Comparison with Curriculum-Based Approaches",
+                "arxiv_id": "2510.05748v3",
+                "summary": "Eliciting cooperation in multi-agent LLM systems is critical for AI alignment. We investigate two approaches: direct communication and curriculum learning. In a 4-player Stag Hunt, a one-word 'cheap talk' channel increases cooperation from 0% to 96.7%."
+              }
+            ],
+            "open_questions": [
+              "What are the best practices for designing effective communication protocols among agents?",
+              "How can communication efficiency be improved in environments with limited bandwidth?",
+              "What role does the nature of the environment play in determining communication strategies?"
+            ]
+          },
+          {
+            "title": "Team Formation and Dynamics in MARL",
+            "overview": "This direction examines how agents can form teams dynamically and learn to cooperate over time. It focuses on understanding team dynamics and the impact of team formation on learning performance in MARL settings.",
+            "papers": [
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "Team formation and the dynamics of team-based learning have drawn significant interest in the context of Multi-Agent Reinforcement Learning (MARL). We introduce a framework for learning two-sided team formation in dynamic multi-agent systems."
+              },
+              {
+                "title": "ACCNet: Actor-Coordinator-Critic Net for 'Learning-to-Communicate' with Deep Multi-agent Reinforcement Learning",
+                "arxiv_id": "1706.03235v3",
+                "summary": "Communication is a critical factor for the big multi-agent world to stay organized and productive. This paper proposes an Actor-Coordinator-Critic Net (ACCNet) framework for solving 'learning-to-communicate' problems."
+              }
+            ],
+            "open_questions": [
+              "How do team dynamics evolve in response to changing environments?",
+              "What metrics can be used to evaluate the effectiveness of team formations in MARL?",
+              "How can agents adapt their strategies based on team composition changes?"
+            ]
+          },
+          {
+            "title": "Applications of MARL in Social Simulations",
+            "overview": "This direction investigates how MARL can be applied to simulate social behaviors and structures, leveraging agents to model complex social interactions and dynamics in various scenarios.",
+            "papers": [
+              {
+                "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+                "arxiv_id": "2405.08032v2",
+                "summary": "This paper explores the untapped potential of Conversational AI Systems (CAISs) like ChatGPT in the context of Agent-Based Social Simulation (ABSS) model design."
+              },
+              {
+                "title": "Synthetic Founders: AI-Generated Social Simulations for Startup Validation Research in Computational Social Science",
+                "arxiv_id": "2509.02605v1",
+                "summary": "We present a comparative docking experiment that aligns human-subject interview data with large language model (LLM)-driven synthetic personas to evaluate fidelity in AI-enabled simulation."
+              }
+            ],
+            "open_questions": [
+              "What social structures can be effectively modeled using MARL?",
+              "How can agents be designed to mimic human-like social behaviors in simulations?",
+              "What ethical considerations arise when simulating human interactions using AI agents?"
+            ]
+          },
+          {
+            "title": "Integrating Large Language Models (LLMs) in MARL",
+            "overview": "This direction focuses on the integration of LLMs into MARL systems, exploring how these models can enhance communication and decision-making among agents in various applications.",
+            "papers": [
+              {
+                "title": "Learning the Value Systems of Agents with Preference-based and Inverse Reinforcement Learning",
+                "arxiv_id": "2602.04518v1",
+                "summary": "Agreement Technologies refer to open computer systems in which autonomous software agents interact with one another to come to mutually acceptable agreements."
+              },
+              {
+                "title": "Re-conceptualising the Language Game Paradigm in the Framework of Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2004.04722v1",
+                "summary": "This paper formulates the challenge of re-conceptualising the language game experimental paradigm in the framework of multi-agent reinforcement learning (MARL)."
+              }
+            ],
+            "open_questions": [
+              "How can LLMs improve the interpretability of agent communication?",
+              "What are the potential limitations of using LLMs in MARL contexts?",
+              "How can LLMs be trained to align with specific cooperative goals in multi-agent systems?"
+            ]
+          }
+        ]
+      },
+      "D": {
+        "directions": [
+          {
+            "title": "マルチエージェント強化学習における通信と協力",
+            "overview": "この方向性では、マルチエージェント強化学習におけるエージェント間の通信や協力に関する研究が活発であり、特に通信メカニズムや協調的行動を促進するための新しいアルゴリズムが探求されています。",
+            "papers": [
+              {
+                "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+                "arxiv_id": "2203.08975v2",
+                "summary": "本論文では、マルチエージェント深層強化学習（MADRL）における通信の重要性を調査し、エージェントが協調して行動し、環境に対する視野を広げ、全体的な学習性能を向上させる方法を提案しています。特に、既存の通信アプローチを分類するための9つの次元を提案し、今後の研究方向性を示唆しています。"
+              },
+              {
+                "title": "Variational Policy Propagation for Multi-agent Reinforcement Learning",
+                "arxiv_id": "2004.08883v4",
+                "summary": "本論文では、エージェント間の相互作用を通じて共同政策を学習するための「変分政策伝播（VPP）」という新しい協力型マルチエージェント強化学習アルゴリズムを提案します。これにより、政策空間が効果的に削減され、複数の大規模なタスクで従来の手法を上回る性能を発揮することを示しています。"
+              },
+              {
+                "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2603.15054v1",
+                "summary": "本論文では、マルチエージェント強化学習（MARL）における効果的な通信の重要性を強調し、通信パートナーの選択において不確実性を克服するための「干渉認識Kステップ到達可能通信（IA-KRC）」フレームワークを提案します。この手法により、持続的かつ効率的な協力が可能となり、複雑な環境でも優れた性能を達成することが確認されました。"
+              },
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "本論文では、動的マルチエージェントシステムにおける双方向のチーム形成を学習するためのフレームワークを紹介し、アルゴリズム的な双方向チーム形成の選択が政策のパフォーマンスと一般化に与える影響を探求しています。広く採用されているマルチエージェントシナリオを使用して、競争力のあるパフォーマンスと改善された一般化を実証しました。"
+              },
+              {
+                "title": "Enhancing Human-Like Responses in Large Language Models",
+                "arxiv_id": "2501.05032v2",
+                "summary": "本論文では、大規模言語モデル（LLM）をより人間のようにするための進展を探求し、自然言語理解や会話の一貫性、感情的知性を向上させるためのさまざまなアプローチを評価しています。これらの改善により、ユーザーとのインタラクションが向上し、異なる分野でのAI応用の新しい可能性が開かれることを示しています。"
+              },
+              {
+                "title": "AOAD-MAT: Transformer-based multi-agent deep reinforcement learning model considering agents' order of action decisions",
+                "arxiv_id": "2510.13343v1",
+                "summary": "本論文では、マルチエージェント強化学習におけるエージェントの行動決定の順序を考慮する新しいTransformerベースのモデル「AOAD-MAT」を提案し、学習プロセスにおける行動決定の順序を明示的に取り入れています。このモデルは、エージェントの行動の最適な順序を学習・予測する能力を持ち、従来の手法に対して性能を向上させることを目指しています。"
+              },
+              {
+                "title": "Communication Enables Cooperation in LLM Agents: A Comparison with Curriculum-Based Approaches",
+                "arxiv_id": "2510.05748v3",
+                "summary": "本論文では、マルチエージェントLLMシステムにおける協力を引き出すために、直接通信とカリキュラム学習の2つのアプローチを調査しています。簡単な通信プロトコルが協力を大幅に改善する一方で、カリキュラム学習は設計選択に敏感であることが示され、通信が協調問題においてより信頼性の高い手段である可能性を示唆しています。"
+              },
+              {
+                "title": "Semantic Web Technology for Agent Communication Protocols",
+                "arxiv_id": "2401.11841v1",
+                "summary": "本論文では、セマンティックウェブ技術を用いてエージェント間の通信プロトコルを開発するための提案を行い、標準通信プロトコルの記述を通じて、エージェントが自由に理解し合える能力を実現することを目指しています。提案された通信行為のオントロジーに基づいて、通信プロトコルの比較関係を定義しています。"
+              },
+              {
+                "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+                "arxiv_id": "2405.08032v2",
+                "summary": "本論文は、会話型AIシステム（CAIS）がエージェントベースの社会シミュレーションモデル設計において未開の可能性を探る初めの一歩を示します。CAISを使用して概念的なABSSモデルを短期間で開発する方法を提示し、実際のケーススタディを通じてその実用性を示しています。"
+              },
+              {
+                "title": "Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality",
+                "arxiv_id": "2402.14679v2",
+                "summary": "本研究では、大規模言語モデル（LLM）の人間のような個性を捉えるための従来の性格質問票の妥当性を検討し、LLMが主張する性格特性と実際の行動との整合性を評価します。LLMの出力と人間の反応パターンを比較することで、自己認識と行動の不一致を理解することを目指しています。"
+              }
+            ],
+            "open_questions": [
+              "今後のComm-MADRLシステム設計のための新しい方向性の探求",
+              "エージェント間の通信の影響を定量的に評価する方法",
+              "動的なチーム形成の最適化に関するさらなる研究"
+            ]
+          },
+          {
+            "title": "社会シミュレーションにおけるエージェント技術の応用",
+            "overview": "現在、社会シミュレーションにおけるエージェント技術や大規模言語モデル（LLM）の応用に焦点を当てた研究が活発に行われており、特にAIの社会的相互作用や意思決定への影響が探求されています。",
+            "papers": [
+              {
+                "title": "Exploring the Potential of Conversational AI Support for Agent-Based Social Simulation Model Design",
+                "arxiv_id": "2405.08032v2",
+                "summary": "本論文では、Conversational AI Systems（CAISs）を用いてエージェントベースの社会シミュレーションモデルの設計に新たな可能性を探る。具体的には、CAISsがABSSモデルの革新的な概念の開発を迅速に支援できることを示し、事例研究のために設計したプロンプトスクリプトの応用を通じて実用性を示す。"
+              },
+              {
+                "title": "The Social Impact of Generative AI: An Analysis on ChatGPT",
+                "arxiv_id": "2403.04667v1",
+                "summary": "本論文は、生成的AI（特にChatGPT）の社会的影響を分析し、利点、制限、リスクについての議論を提供する。文献レビューを通じて生成的AIモデルの社会部門への影響を評価し、人間中心のAIを促進するための政策や開発実践のインスピレーションを提供することを目的としている。"
+              },
+              {
+                "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+                "arxiv_id": "2401.16216v1",
+                "summary": "本論文では、エージェント間の通信プロトコルにおける意味的関係を発見するためのメカニズムを提案する。通信行為を通信行為オントロジーのクラスとして記述し、プロトコルの構造をSemantic Web技術を用いて比較する手法を紹介する。"
+              },
+              {
+                "title": "Large Language Models Lack Understanding of Character Composition of Words",
+                "arxiv_id": "2405.11357v3",
+                "summary": "本論文は、大規模言語モデル（LLMs）が文字の構成理解において限界があることを示す。具体的には、現代のLLMsがどの程度文字の最小単位を理解できるかを検証し、その結果を人間との比較を通じて議論する。"
+              },
+              {
+                "title": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+                "arxiv_id": "2403.09676v1",
+                "summary": "本研究は、大規模言語モデル（LLMs）の欺瞞的能力を調査し、AIの欺瞞行動を分類し、その社会的影響について論じる。AI安全サミット2023の評価を行い、各種の欺瞞の型を特定し、持続的な課題への対処方法を提案する。"
+              },
+              {
+                "title": "Self-Cognition in Large Language Models: An Exploratory Study",
+                "arxiv_id": "2407.01505v1",
+                "summary": "本論文は、大規模言語モデル（LLMs）における自己認識についての探究的研究を行う。自己認識の指示プロンプトを用いてLLMsの自己認識レベルを評価し、モデルサイズやトレーニングデータ品質との相関を探る。"
+              },
+              {
+                "title": "Making Large Language Models Better Reasoners with Alignment",
+                "arxiv_id": "2309.02144v1",
+                "summary": "本論文では、大規模言語モデル（LLMs）の推論能力を改善するための新たな手法「Alignment Fine-Tuning」を提案する。具体的には、推論データでのファインチューニングと、生成した複数の推論応答の評価方法を導入し、モデルの限界を克服することを目指す。"
+              }
+            ],
+            "open_questions": [
+              "エージェント間の効果的な通信プロトコルの設計と、その実装方法についてのさらなる研究が必要。",
+              "生成的AIの社会的影響に関する長期的なデータとその分析が求められる。",
+              "大規模言語モデルの自己認識が実際の応用においてどのように影響を与えるか、さらなる探求が必要。"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

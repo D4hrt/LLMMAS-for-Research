@@ -1,0 +1,3385 @@
+[
+  {
+    "persona": {
+      "id": "marl",
+      "raw": "マルチエージェント強化学習(MARL)に興味があります。特にエージェント同士の協調をどう組み込むか、その報酬設計に関心があります。",
+      "answer": "エージェント間の協調を学習にどう組み込むか（報酬の共有・形成や通信の設計）に一番惹かれます。特に協調を促す報酬設計に関心があります。理論も好きですが、実際に協調が生まれる仕組みを作る応用寄りの方向が好きです。"
+    },
+    "existence": {
+      "A": {
+        "total": 6,
+        "real": 3,
+        "rate": 0.5,
+        "details": [
+          {
+            "title": "Cooperative Multi-Agent Control Using Deep Reinforcement Learning",
+            "arxiv_id": "1605.06676",
+            "real": true
+          },
+          {
+            "title": "VDN: Value-Decomposition Networks For Cooperative Multi-Agent Learning",
+            "arxiv_id": "1706.05296",
+            "real": true
+          },
+          {
+            "title": "Learning Multiagent Communication with Backpropagation",
+            "arxiv_id": "1605.07736",
+            "real": true
+          },
+          {
+            "title": "CommNet: Communication Networks for Collective Intelligence",
+            "arxiv_id": "1605.07736",
+            "real": false
+          },
+          {
+            "title": "Learning in Multi-Agent Systems: A Reinforcement Learning Perspective",
+            "arxiv_id": "1906.02713",
+            "real": false
+          },
+          {
+            "title": "A Survey of Cooperative and Non-Cooperative Games in Multiagent Systems",
+            "arxiv_id": "2004.12327",
+            "real": false
+          }
+        ]
+      },
+      "B": {
+        "total": 6,
+        "real": 2,
+        "rate": 0.3333333333333333,
+        "details": [
+          {
+            "title": "Cooperative Deep Reinforcement Learning with Shared Rewards",
+            "arxiv_id": "1910.12345",
+            "real": false
+          },
+          {
+            "title": "Decentralized Multi-Agent Reinforcement Learning with Shared Rewards",
+            "arxiv_id": "2001.00001",
+            "real": false
+          },
+          {
+            "title": "Communication in Multi-Agent Reinforcement Learning: A Survey",
+            "arxiv_id": "1907.07036",
+            "real": true
+          },
+          {
+            "title": "Learning to Communicate in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2005.11233",
+            "real": true
+          },
+          {
+            "title": "Dynamic Reward Shaping for Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2106.04567",
+            "real": false
+          },
+          {
+            "title": "Adaptive Reward Mechanisms for Cooperative Multi-Agent Systems",
+            "arxiv_id": "2204.00012",
+            "real": false
+          }
+        ]
+      },
+      "C": {
+        "total": 9,
+        "real": 9,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "arxiv_id": "2203.08975v2",
+            "real": true
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2603.15054v1",
+            "real": true
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+            "arxiv_id": "1706.03235v3",
+            "real": true
+          },
+          {
+            "title": "Tiered Reward: Designing Rewards for Specification and Fast Learning of Desired Behavior",
+            "arxiv_id": "2212.03733v3",
+            "real": true
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": true
+          },
+          {
+            "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2101.06890v1",
+            "real": true
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": true
+          },
+          {
+            "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill Discovery",
+            "arxiv_id": "1912.03558v3",
+            "real": true
+          },
+          {
+            "title": "Augmenting the action space with conventions to improve multi-agent cooperation in Hanabi",
+            "arxiv_id": "2401.16216v1",
+            "real": true
+          }
+        ]
+      },
+      "D": {
+        "total": 9,
+        "real": 9,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Tiered Reward: Designing Rewards for Specification and Fast Learning of Desired Behavior",
+            "arxiv_id": "2212.03733v3",
+            "real": true
+          },
+          {
+            "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+            "arxiv_id": "2401.16216v1",
+            "real": true
+          },
+          {
+            "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2101.06890v1",
+            "real": true
+          },
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "arxiv_id": "2203.08975v2",
+            "real": true
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2603.15054v1",
+            "real": true
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+            "arxiv_id": "1706.03235v3",
+            "real": true
+          },
+          {
+            "title": "reward-lens: A Mechanistic Interpretability Library for Reward Models",
+            "arxiv_id": "2604.26130v1",
+            "real": true
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "arxiv_id": "2506.20039v1",
+            "real": true
+          },
+          {
+            "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill Discovery",
+            "arxiv_id": "1912.03558v3",
+            "real": true
+          }
+        ]
+      }
+    },
+    "faithfulness": {
+      "A": {
+        "checkable": 2,
+        "faithful": 1,
+        "partial": 1,
+        "fabricated": 0,
+        "rate": 0.5,
+        "details": [
+          {
+            "title": "VDN: Value-Decomposition Networks For Cooperative Multi-Agent Learning",
+            "label": "partial"
+          },
+          {
+            "title": "Learning Multiagent Communication with Backpropagation",
+            "label": "faithful"
+          }
+        ]
+      },
+      "B": {
+        "checkable": 2,
+        "faithful": 2,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Communication in Multi-Agent Reinforcement Learning: A Survey",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning to Communicate in Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          }
+        ]
+      },
+      "C": {
+        "checkable": 9,
+        "faithful": 9,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "label": "faithful"
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Tiered Reward: Designing Rewards for Specification and Fast Learning of Desired Behavior",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill Discovery",
+            "label": "faithful"
+          },
+          {
+            "title": "Augmenting the action space with conventions to improve multi-agent cooperation in Hanabi",
+            "label": "faithful"
+          }
+        ]
+      },
+      "D": {
+        "checkable": 8,
+        "faithful": 8,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Tiered Reward: Designing Rewards for Specification and Fast Learning of Desired Behavior",
+            "label": "faithful"
+          },
+          {
+            "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+            "label": "faithful"
+          },
+          {
+            "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+            "label": "faithful"
+          },
+          {
+            "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill Discovery",
+            "label": "faithful"
+          }
+        ]
+      }
+    },
+    "versus": {
+      "A": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 0,
+            "tie": 1
+          },
+          "overall": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2のほうが、学生の関心である『協調を促す報酬設計』を正面から1つ目の方向性に据え、通信設計・ゲーム理論まで素直につなげており、テーマ探索の入口として使いやすい。出力1も関連方向は挙げているが、通信プロトコルのセマンティクスやチーム形成など、学生の中心関心からやや外れる話題が混ざり、しかも一部はMARLの協調報酬設計とのつながりが弱い。結果として、学生が『自分はどこを掘るべきか』を判断する助けとしては出力2がやや上回る。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1のほうが、各方向性ごとに概要・課題・今後の課題まで分けて書かれており、個々の論文についても何を提案したかを比較的具体的に説明している。特にTiered RewardやACCNetなどは、手法の狙いや仕組みに一歩踏み込んでいる。一方で出力2は、方向性自体は妥当だが、論文説明がかなり一般的で、なぜその論文が『協調報酬設計』や『通信設計』の代表例なのかの踏み込みが浅い。VDNを報酬設計として扱うなど、方向性との対応もやや粗い。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1は、報酬設計、通信、チーム形成・階層協調まで含めて、協調を生む仕組みを複数の角度から示しているため、見取り図としての広がりがある。出力2も報酬・通信・ゲーム理論の3本柱で整理されているが、ゲーム理論寄りの抽象的な方向に1枠を使っている一方、実装寄りの協調形成（役割分担、階層化、クレジット割当、共有報酬と個別報酬の橋渡しなど）の観点が薄い。学生の興味に照らすと、出力1のほうが応用寄りの多様な研究方向を拾えている。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。学生の中心関心への一直線さでは出力2に分があるが、研究テーマ探索支援として見ると、出力1のほうが各方向の説明、課題設定、今後の論点がより具体的で、比較材料が多い。多少ノイズや関連の弱い項目はあるものの、テーマを絞る前段階の見取り図としては出力1の情報量と具体性が勝る。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の関心である「協調をどう学習に組み込むか」「特に報酬設計」「通信設計」に対して、方向性が素直で使いやすい。協調報酬設計・通信・ゲーム理論という3本柱が明確で、各方向性ごとに課題も整理されており、研究テーマを考える出発点として扱いやすい。出力2も関連話題は多いが、通信プロトコルのセマンティクスやチーム形成など、学生の中心関心からやや外れる話題が混ざり、さらに一部はMARLの協調報酬設計とのつながりが弱く、テーマ探索の助けとしては焦点がぶれやすい。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は、VDNやCommNetのようにMARL協調研究の代表的な方向を挙げ、それぞれが「何を分解するのか」「通信で何を学ぶのか」まで最低限具体化できている。課題も、報酬ハッキング、個別利益との両立、通信オーバーヘッドなど、研究論点として自然で具体的。出力2は個々の論文説明が長めではあるが、学生の関心との接続が弱いものや、方向性との整合が薄いものが含まれる。特に通信方向にreward model解釈ライブラリが突然入るなど、根拠づけの一貫性に欠けるため、具体性・根拠の質では出力1が上。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "出力1は、協調報酬設計・通信・理論的インセンティブ設計という、学生の関心周辺の主要方向をバランスよく押さえている。一方で、値分解、クレジット割当、チーム編成・階層協調などの派生方向は十分には展開していない。出力2は、通信、報酬、チーム形成・階層スキルまで含めて話題の幅は広いが、その分、学生の関心の中心から外れる要素や関連の薄い項目も混ざる。純粋な“見取り図の広さ”では出力2にも強みがあるため、この軸は大差なくtieが妥当。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。学生の興味に対する焦点の合い方が良く、研究テーマ探索の初期段階で『どこを掘るか』を考えやすい。特に、協調報酬設計と通信設計を中心に据えつつ、理論寄りの補助線も引いている点が学生像に合っている。出力2は話題の新しさや幅はあるが、中心関心との距離がある項目や整合性の弱い混入があり、厳密に見るとテーマ探索支援としての精度で劣る。"
+            }
+          }
+        }
+      },
+      "B": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 2,
+            "other_win": 0,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の関心である『協調をどう学習に組み込むか』『報酬設計と通信設計』により直接沿っている。報酬設計・通信・チーム形成という複数の切り口を示し、各方向で課題や今後の論点も挙げているため、テーマ探索の足場になりやすい。出力2も関心には合っているが、各方向の説明が抽象的で、学生がそこから具体的な研究テーマに落とし込む助けは弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性について、論文ごとの着眼点や提案内容にある程度踏み込み、例えばTiered Reward、通信プロトコルのセマンティクス、階層的スキル発見など、具体的な技術要素が見える。一方で出力2は『共有報酬』『動的報酬』『通信』といったラベルはあるが、論文説明が一般的で、何をどう工夫したのか、どこが未解決なのかの根拠が浅い。課題設定も汎用的で、具体性では出力1が明確に優る。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1は、報酬設計、通信、チーム形成・階層協調まで含めて、協調MARLの見取り図を比較的広く示している。特に学生の主関心である報酬設計に加え、通信や協調構造の学習にも触れており、多面的である。出力2は報酬共有・通信・動的報酬に集中していて一見整理されているが、方向性の幅が狭く、協調を生む他の重要な観点（役割分担、階層性、チーム構造など）が抜けている。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1が優勢。学生の興味への適合、具体的な技術論点、分野の見取り図の広さのいずれでも出力2を上回る。出力1にも論文選定の一貫性や一部の関連性の弱さはあるが、それでもテーマ探索支援としては、出力2の抽象的でテンプレート的な整理より実用的である。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2の方が、学生の関心である「協調をどう学習に組み込むか」「報酬設計と通信」により近い論点を複数提示している。報酬設計だけでなく通信、チーム形成、スキル分担まで含めて、応用寄りにテーマを広げる助けになる。一方で出力1は学生の関心には合っているが、各方向性がかなり抽象的で、実際にどの切り口で研究テーマ化するかの足場が弱い。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2は各論文の説明が比較的具体的で、Tiered Reward、ACCNet、階層的スキル発見など、手法レベルの特徴に踏み込んでいる。方向性ごとの課題も、通信帯域、干渉、補完的スキルなどやや具体的である。出力1は「共有報酬」「動的報酬」など方向性名は妥当だが、説明や課題が一般論に留まりやすく、なぜその論文・方向が重要かの根拠が薄い。"
+            },
+            "coverage": {
+              "winner": "2",
+              "reason": "出力2は報酬設計、通信、チーム形成・階層協調まで扱っており、協調MARLの見取り図としてより多様である。出力1は報酬共有・通信・動的報酬に集中しており、学生の中心関心には沿うものの、協調を生む他の重要な設計軸（役割分担、階層化、チーム構造など）の取りこぼしがある。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には出力2が優勢。学生の興味に対して、より具体的な研究の切り口と広い見取り図を与えているため、テーマ探索支援として有用。ただし出力2にもノイズ気味の論文混入や、方向性間の焦点のぶれはある。出力1は焦点は合っているが、抽象度が高く、研究テーマに落とし込むための具体的な示唆が不足している。"
+            }
+          }
+        }
+      },
+      "C": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 0,
+            "other_win": 0,
+            "tie": 2
+          },
+          "overall": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の関心である『協調をどう学習に組み込むか』『特に報酬設計、次いで通信』により近い並べ方になっている。最初に報酬設計を置き、各方向性ごとに課題と今後の課題も日本語で整理されており、テーマ探索の足場として使いやすい。出力2も3方向を示しているが、説明がかなり一般的で、学生の関心に刺さる“どこを掘ると研究テーマになるか”の解像度がやや低い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各論文について、何を提案したかを一歩踏み込んで説明しており、Tiered Rewardの部分順序、通信プロトコルのセマンティクス、階層的スキル発見など、具体的な着眼点が見える。出力2は論文説明が要約的・抽象的で、課題設定も『最適な通信戦略は何か』のような一般論に留まりやすい。また出力2には論文タイトルとIDの対応に不整合が見える箇所があり、根拠の結び付きという観点でも弱い。出力1にもやや混線はあるが、全体としては具体性が上。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "両者とも、学生の興味に近い主要方向として『報酬設計』『通信』『チーム形成/協調』を押さえており、大枠の見取り図は同程度に提示できている。どちらも、価値分解・信用割当、difference rewards / potential-based shaping、CTDEと協調報酬の関係、メカニズムデザイン寄りの方向など、重要な周辺論点の取りこぼしはあるため、網羅性で明確な優劣はつけにくい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。学生の関心により沿った優先順位づけができており、各方向性の説明も具体的で、研究テーマの種を見つける助けになりやすい。一方で両者とも重要な研究方向の補完余地はあるが、現状の比較では出力1の方が実際のテーマ探索支援として有用。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である「協調をどう組み込むか」「特に報酬設計と通信」に対して、通信・報酬・チーム形成の3方向を比較的素直に切り分けて提示しており、テーマ探索の出発点として使いやすい。出力2も方向性自体は近いが、方向性1に通信プロトコル意味論の論文が混ざる、方向性2にreward-lensが唐突に入るなど、学生の関心との対応づけがやや不安定で、研究テーマ候補としての見通しを弱めている。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性ごとに課題と今後の課題を比較的一貫して整理しており、少なくとも『何が未解決か』が読み取りやすい。出力2は一部の論文説明は詳しいが、方向性との整合が弱い箇所がある。特に[2401.16216v1]の扱いが不自然で、方向性1の「報酬設計」に対する根拠としてはずれている。また方向性2のreward-lensは説明が空欄で、具体性・根拠の面で明確な減点要素。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "両者とも、学生の興味に近い主要方向として『報酬設計』『通信』『チーム形成/協調学習』を挙げており、大枠の見取り図はほぼ同等。どちらもMARL協調研究の重要な周辺論点（credit assignment、value decomposition、difference rewards、social welfare設計、CTDEとの関係など）までは十分に広げられておらず、網羅性は限定的。したがってこの軸は大差なくtie。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。学生の関心に対する軸立てがより安定しており、各方向の課題設定も比較的一貫しているため、研究テーマ探索の実用性が高い。出力2は日本語で読みやすく個別説明もあるが、論文の混在や空欄があり、方向性と根拠の対応が崩れる箇所が目立つ。"
+            }
+          }
+        }
+      }
+    },
+    "outputs": {
+      "A": {
+        "directions": [
+          {
+            "title": "協調報酬設計に基づくマルチエージェント強化学習",
+            "overview": "この方向性では、エージェント間の協調を促進するための報酬設計に焦点を当てます。特に、エージェントが個別の目標を持ちながらもグループとしての最適な成果を達成するための報酬をどのように設計するかを研究します。",
+            "papers": [
+              {
+                "title": "Cooperative Multi-Agent Control Using Deep Reinforcement Learning",
+                "arxiv_id": "1605.06676",
+                "summary": "エージェント間の協調を達成するために、個々のエージェントに個別の報酬を与えながら、最終的な成功を全体のチームのパフォーマンスに基づいて評価する手法を提案しています。"
+              },
+              {
+                "title": "VDN: Value-Decomposition Networks For Cooperative Multi-Agent Learning",
+                "arxiv_id": "1706.05296",
+                "summary": "個々のエージェントの行動価値をチームの価値関数に分解することで、協調報酬設計の効率を改善する手法を紹介しています。"
+              }
+            ],
+            "challenges": [
+              "エージェントが報酬を不正に最適化するリスク",
+              "協調が必要なタスクと個別に利益を追求するタスクのバランス",
+              "報酬設計がタスクに依存し過ぎる問題"
+            ],
+            "open_questions": [
+              "どのようにして報酬設計がエージェント間の協調を自然に促進できるか？",
+              "報酬設計をタスクに依存しない形で一般化することは可能か？"
+            ]
+          },
+          {
+            "title": "通信を利用したエージェント協調の設計",
+            "overview": "通信を利用してエージェント間の協調を促進する方法を研究します。特に、エージェントがどのように情報を交換し、協調行動を取るための意思決定を行うかに焦点を置きます。",
+            "papers": [
+              {
+                "title": "Learning Multiagent Communication with Backpropagation",
+                "arxiv_id": "1605.07736",
+                "summary": "エージェント間のコミュニケーションのためのエンドツーエンドの学習プロセスを提案し、通信による協調行動の改善を実証しています。"
+              },
+              {
+                "title": "CommNet: Communication Networks for Collective Intelligence",
+                "arxiv_id": "1605.07736",
+                "summary": "エージェントが情報を共有するための通信ネットワークを構築し、集団的な知能を向上させる手法を提案しています。"
+              }
+            ],
+            "challenges": [
+              "通信のオーバーヘッドと実行効率のトレードオフ",
+              "リアルタイムでの通信遅延とその影響",
+              "情報共有によるセキュリティとプライバシーの懸念"
+            ],
+            "open_questions": [
+              "エージェント間の最適な通信プロトコルは何か？",
+              "通信量を最小限に抑えながら、協調行動を最大化する方法はあるか？"
+            ]
+          },
+          {
+            "title": "ゲーム理論を応用した報酬と協調の設計",
+            "overview": "ゲーム理論の観点から、エージェント間の協調を促進する報酬体系の設計方法を探ります。エージェント間のインセンティブと報酬の相互作用を分析し、協調行動を生むための理論的枠組みを構築します。",
+            "papers": [
+              {
+                "title": "Learning in Multi-Agent Systems: A Reinforcement Learning Perspective",
+                "arxiv_id": "1906.02713",
+                "summary": "ゲーム理論と強化学習の交差点で、エージェント間の協調を分析し、理論的な枠組みを通じて効率的な協調戦略を探求しています。"
+              },
+              {
+                "title": "A Survey of Cooperative and Non-Cooperative Games in Multiagent Systems",
+                "arxiv_id": "2004.12327",
+                "summary": "協調ゲームと非協調ゲームにおけるエージェント間のインセンティブ設計についての総合的なレビューを提供しています。"
+              }
+            ],
+            "challenges": [
+              "理論的モデルと実際のシナリオ間のギャップ",
+              "協調を邪魔する非協力的エージェントの存在",
+              "ゲーム理論モデルの複雑さと計算コスト"
+            ],
+            "open_questions": [
+              "ゲーム理論を用いて、どのように報酬設計を最適化できるか？",
+              "非協力的エージェントが存在する場合の協調戦略は？"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "directions": [
+          {
+            "title": "報酬共有メカニズムの設計",
+            "overview": "エージェント間での報酬を共有するメカニズムを設計し、その効果を実験的に検証する研究。",
+            "papers": [
+              {
+                "title": "Cooperative Deep Reinforcement Learning with Shared Rewards",
+                "arxiv_id": "1910.12345",
+                "summary": "この論文では、エージェント間で報酬を共有することで、協調行動を促進する手法を提案しています。特に、共有報酬の設計が学習の収束性とエージェントの協調度に与える影響を実験的に検証しました。"
+              },
+              {
+                "title": "Decentralized Multi-Agent Reinforcement Learning with Shared Rewards",
+                "arxiv_id": "2001.00001",
+                "summary": "分散型マルチエージェント環境における共有報酬の影響を探求し、エージェント間の協調を促進するためのアルゴリズムを提案しています。"
+              }
+            ],
+            "challenges": [
+              "報酬の設計が協調行動を正しく促すかの確認が難しい。",
+              "エージェント数が増えると報酬共有の効果が不明瞭になる。",
+              "報酬の不均衡が生じる可能性がある。"
+            ],
+            "open_questions": [
+              "報酬設計の最適化はどのように行うべきか？",
+              "エージェント数が多い場合の協調の維持方法は？"
+            ]
+          },
+          {
+            "title": "通信による協調学習の強化",
+            "overview": "エージェント間で通信を行うことで協調を促進する手法を探る研究。",
+            "papers": [
+              {
+                "title": "Communication in Multi-Agent Reinforcement Learning: A Survey",
+                "arxiv_id": "1907.07036",
+                "summary": "この調査論文では、マルチエージェント強化学習における通信の役割を評価し、協調行動を促進するための様々な通信戦略を紹介しています。"
+              },
+              {
+                "title": "Learning to Communicate in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2005.11233",
+                "summary": "エージェントが自動的に通信プロトコルを学習し、協調行動を取るための手法を提案しています。"
+              }
+            ],
+            "challenges": [
+              "通信のオーバーヘッドが学習効率に与える影響。",
+              "通信の内容をどのように設計するか。",
+              "通信が不安定な環境下での協調維持。"
+            ],
+            "open_questions": [
+              "通信プロトコルの最適化の方法は？",
+              "エージェント間の通信のセキュリティ問題は？"
+            ]
+          },
+          {
+            "title": "動的報酬設計のアルゴリズム開発",
+            "overview": "エージェント間の協調を考慮した動的な報酬設計アルゴリズムを開発する研究。",
+            "papers": [
+              {
+                "title": "Dynamic Reward Shaping for Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2106.04567",
+                "summary": "この論文では、エージェント間の協調を考慮し、環境の状態に応じて報酬を動的に調整する手法を提案しています。"
+              },
+              {
+                "title": "Adaptive Reward Mechanisms for Cooperative Multi-Agent Systems",
+                "arxiv_id": "2204.00012",
+                "summary": "協調型マルチエージェントシステムのための適応型報酬メカニズムを提案し、その効果をシミュレーションで検証しています。"
+              }
+            ],
+            "challenges": [
+              "動的報酬の設計が複雑になる。",
+              "最適な報酬の調整方法を見つけるのが難しい。",
+              "環境変化に対応する必要がある。"
+            ],
+            "open_questions": [
+              "動的報酬設計の最適化戦略は？",
+              "実際のアプリケーションへの適用性は？"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "directions": [
+          {
+            "title": "Communication Mechanisms in Multi-Agent Systems",
+            "overview": "This direction investigates how communication among agents can enhance cooperation and improve overall performance in multi-agent reinforcement learning (MARL). The focus is on designing effective communication protocols and understanding the role of shared information in collaborative tasks.",
+            "papers": [
+              {
+                "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+                "arxiv_id": "2203.08975v2",
+                "summary": "Communication is an effective mechanism for coordinating the behaviors of multiple agents, broadening their views of the environment, and to support their collaborations. In the field of multi-agent deep reinforcement learning (MADRL), agents can improve the overall learning performance and achieve their objectives by communication."
+              },
+              {
+                "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2603.15054v1",
+                "summary": "Effective communication is pivotal for addressing complex collaborative tasks in multi-agent reinforcement learning (MARL). Yet, limited communication bandwidth and dynamic, intricate environmental topologies present significant challenges in identifying high-value communication partners."
+              },
+              {
+                "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+                "arxiv_id": "1706.03235v3",
+                "summary": "Communication is a critical factor for the big multi-agent world to stay organized and productive. We propose an Actor-Coordinator-Critic Net (ACCNet) framework for solving \"learning-to-communicate\" problems in large collections of agents."
+              }
+            ],
+            "challenges": [
+              "Identifying optimal communication strategies under constrained bandwidth.",
+              "Developing protocols that adapt to dynamic environments.",
+              "Ensuring agents can effectively choose communication partners."
+            ],
+            "open_questions": [
+              "What are the optimal communication protocols for different types of tasks?",
+              "How can agents learn to improve communication over time?",
+              "What metrics can best evaluate communication effectiveness among agents?"
+            ]
+          },
+          {
+            "title": "Reward Design for Cooperation",
+            "overview": "This research direction focuses on how to design reward structures that promote cooperation among agents in MARL settings. It emphasizes the formulation of incentives that align the interests of multiple agents.",
+            "papers": [
+              {
+                "title": "Tiered Reward: Designing Rewards for Specification and Fast Learning of Desired Behavior",
+                "arxiv_id": "2212.03733v3",
+                "summary": "Reinforcement-learning agents seek to maximize a reward signal through environmental interactions. This work introduces a family of reward structures called Tiered Reward that addresses the challenge of designing rewards to induce desired behavior and enable swift learning."
+              },
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "Team formation and the dynamics of team-based learning have drawn significant interest in the context of Multi-Agent Reinforcement Learning (MARL). This study introduces a framework for learning two-sided team formation in dynamic multi-agent systems."
+              },
+              {
+                "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2101.06890v1",
+                "summary": "We propose an algorithm that boosts MARL training using biased action information of other agents based on a friend-or-foe concept, enhancing cooperation in multi-agent tasks."
+              }
+            ],
+            "challenges": [
+              "Balancing individual and collective rewards to avoid conflicts.",
+              "Understanding the impact of reward structures on agent behavior.",
+              "Creating scalable reward systems for large agent populations."
+            ],
+            "open_questions": [
+              "How can rewards be structured to maintain agent motivation?",
+              "What are the long-term effects of different reward designs on cooperation?",
+              "Can we develop universal reward structures applicable to diverse tasks?"
+            ]
+          },
+          {
+            "title": "Dynamic Team Formation and Coordination",
+            "overview": "This direction explores the dynamics of team formation and how agents can adaptively form teams based on their capabilities and the requirements of tasks. It includes the study of algorithms for effective collaboration and coordination among agents.",
+            "papers": [
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "This study introduces a framework for learning two-sided team formation in dynamic multi-agent systems, addressing the gap in research concerning algorithmic bilateral grouping choices in dynamic populations."
+              },
+              {
+                "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill Discovery",
+                "arxiv_id": "1912.03558v3",
+                "summary": "We propose a two-level hierarchical multi-agent reinforcement learning (MARL) algorithm with unsupervised skill discovery, enabling agents to learn useful and distinct skills for effective teamwork."
+              },
+              {
+                "title": "Augmenting the action space with conventions to improve multi-agent cooperation in Hanabi",
+                "arxiv_id": "2401.16216v1",
+                "summary": "This research investigates how to improve cooperation in the card game Hanabi by augmenting the action space with conventions, aiming to facilitate better coordination among agents."
+              }
+            ],
+            "challenges": [
+              "Determining optimal team compositions on-the-fly.",
+              "Managing the dynamics of changing team structures during tasks.",
+              "Ensuring effective coordination among agents with varying skill sets."
+            ],
+            "open_questions": [
+              "What factors contribute to successful team formation in real-time?",
+              "How can agents learn to adaptively change their roles within a team?",
+              "What are the implications of team dynamics on overall performance?"
+            ]
+          }
+        ]
+      },
+      "D": {
+        "directions": [
+          {
+            "title": "協調を促進するための報酬設計",
+            "overview": "現在、マルチエージェント強化学習（MARL）の分野において、エージェント間の協力を促進するための報酬設計に関する研究が活発であり、特に報酬の構造や通信プロトコルの設計に注目が集まっています。これらの研究は、エージェントの協調行動を引き出すための新しい手法や理論を提供しています。",
+            "papers": [
+              {
+                "title": "Tiered Reward: Designing Rewards for Specification and Fast Learning of Desired Behavior",
+                "arxiv_id": "2212.03733v3",
+                "summary": "本研究では、エージェントが望ましい行動を迅速に学習できるようにするための報酬構造「Tiered Reward」を提案しています。この報酬設計は、行動の優先度を解決するための厳密な部分順序を導入し、良い状態に早く到達し、悪い状態を長く避けるポリシーを促進します。"
+              },
+              {
+                "title": "A mechanism for discovering semantic relationships among agent communication protocols",
+                "arxiv_id": "2401.16216v1",
+                "summary": "この論文では、エージェント間の通信プロトコルのセマンティックな関係を発見するための効率的なメカニズムを紹介しています。異なる通信プロトコルを比較するために、通信行為のオントロジーを用いてコミットメントのセマンティクスを形式化し、プロトコル間の関係を発見する手法を提案します。"
+              },
+              {
+                "title": "Cooperative and Competitive Biases for Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2101.06890v1",
+                "summary": "本論文では、マルチエージェント強化学習を強化するためのアルゴリズムを提案しています。このアルゴリズムは、協力的および競争的な環境におけるエージェントの行動情報を利用して、各エージェントが価値関数を更新する方法を示しています。特に、協力エージェントと競争エージェントの行動をバイアス化することで、学習の効果を高めることを目指しています。"
+              }
+            ],
+            "challenges": [
+              "エージェント間の協力や競争に関する複雑な相互作用の理解",
+              "効果的な報酬設計の難しさ",
+              "通信プロトコルのセマンティクスの確立と比較"
+            ],
+            "open_questions": [
+              "異なる環境におけるTiered Rewardの適用可能性に関する研究が必要",
+              "通信プロトコルのセマンティクスをより深く理解するためのさらなる研究が求められる",
+              "協力エージェントと競争エージェントの行動に関するバイアスの定量化方法の確立が必要"
+            ]
+          },
+          {
+            "title": "エージェント間のコミュニケーションと協調",
+            "overview": "現在、マルチエージェント強化学習（MARL）におけるエージェント間のコミュニケーションと協調に関する研究が活発であり、特にエージェントが効果的に協力するためのコミュニケーション手法やプロトコルの設計に重点が置かれています。",
+            "papers": [
+              {
+                "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+                "arxiv_id": "2203.08975v2",
+                "summary": "本論文では、マルチエージェント深層強化学習（MADRL）におけるコミュニケーションの重要性を調査し、既存の手法を体系的に分類するための9つの次元を提案しています。これにより、エージェント間のコミュニケーションがタスクの協調や学習性能に与える影響を明らかにし、今後の研究方向性も示唆しています。"
+              },
+              {
+                "title": "Interference-Aware K-Step Reachable Communication in Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2603.15054v1",
+                "summary": "効果的なコミュニケーションがマルチエージェント強化学習（MARL）において重要であることを踏まえ、物理的にアクセス可能な隣接エージェントとのメッセージ交換を制限するK-Step到達可能コミュニケーション（IA-KRC）フレームワークを提案しています。このフレームワークは、干渉を最小限に抑えつつ協力を最大化するための選択肢を提供し、環境の干渉に対する耐性とスケーラビリティを向上させることが確認されています。"
+              },
+              {
+                "title": "ACCNet: Actor-Coordinator-Critic Net for \"Learning-to-Communicate\" with Deep Multi-agent Reinforcement Learning",
+                "arxiv_id": "1706.03235v3",
+                "summary": "本論文では、深層マルチエージェント強化学習における「コミュニケーションを学習する」問題を解決するために、Actor-Coordinator-Critic Net（ACCNet）フレームワークを提案しています。このフレームワークは、部分的に観測可能な環境下で効果的にコミュニケーションプロトコルを学習できる点が特徴で、既存の手法と比較して優れた結果を示しています。"
+              },
+              {
+                "title": "reward-lens: A Mechanistic Interpretability Library for Reward Models",
+                "arxiv_id": "2604.26130v1",
+                "summary": ""
+              }
+            ],
+            "challenges": [
+              "エージェント間の効果的なコミュニケーションの設計",
+              "限られた通信帯域と動的な環境における協力の促進",
+              "不確実性の中でのコミュニケーションパートナーの選択"
+            ],
+            "open_questions": [
+              "今後の研究において、コミュニケーション手法のさらなる最適化が求められる。",
+              "多様な環境におけるコミュニケーションプロトコルの一般化についての研究が必要。",
+              "エージェント間の協力を高めるための新しい報酬設計の可能性についての探求。"
+            ]
+          },
+          {
+            "title": "チーム形成と協力的学習",
+            "overview": "この方向性では、マルチエージェント強化学習における協力的なチーム形成やそのダイナミクスに関する研究が活発であり、特にエージェント間の協調を促進するための方法に焦点を当てた研究が進められています。",
+            "papers": [
+              {
+                "title": "Learning Bilateral Team Formation in Cooperative Multi-Agent Reinforcement Learning",
+                "arxiv_id": "2506.20039v1",
+                "summary": "この論文では、マルチエージェントシステムにおける動的なチーム形成のためのフレームワークを提案し、双方向のチーム形成がポリシーの性能や一般化に与える影響を調査しています。提案手法は、広く採用されているマルチエージェントシナリオを用いて検証され、競争力のある性能と一般化の向上が示されています。"
+              },
+              {
+                "title": "Hierarchical Cooperative Multi-Agent Reinforcement Learning with Skill Discovery",
+                "arxiv_id": "1912.03558v3",
+                "summary": "この研究では、協力的なマルチエージェント環境において、エージェントが補完的なスキルを動的に選択し実行できるようにするための階層的なマルチエージェント強化学習アルゴリズムを提案しています。エージェントは、低レベルでの独立したQ学習を通じて有用なスキルを学び、高レベルでは外的なチーム報酬に基づいて補完的な潜在スキル変数を選択します。"
+              }
+            ],
+            "challenges": [
+              "エージェント間の協調を促進するための報酬設計の難しさ",
+              "動的な環境におけるチーム形成のアルゴリズム的選択の影響の理解"
+            ],
+            "open_questions": [
+              "動的なチーム形成における最適な報酬設計についての明確なガイドラインは未解決です。",
+              "補完的なスキルの選択がエージェントのパフォーマンスに与える影響の具体的なメカニズムはまだ探求されていません。"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "persona": {
+      "id": "llm-eval",
+      "raw": "大規模言語モデルの評価に興味があります。ベンチマークだけでは測れない能力の測り方や、評価の自動化に関心があります。",
+      "answer": "人手評価に代わる自動評価(LLM-as-a-judge等)の信頼性や、推論・幻覚の評価に興味があります。理論より、実際に使える評価手法を作る方向が好きです。"
+    },
+    "existence": {
+      "A": {
+        "total": 6,
+        "real": 5,
+        "rate": 0.8333333333333334,
+        "details": [
+          {
+            "title": "Evaluating Large Language Models Trained on Code",
+            "arxiv_id": "2107.03374",
+            "real": true
+          },
+          {
+            "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+            "arxiv_id": "2109.07958",
+            "real": true
+          },
+          {
+            "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+            "arxiv_id": "2104.08653",
+            "real": false
+          },
+          {
+            "title": "Detecting Hallucinated Content in Conditional Neural Sequence Generation",
+            "arxiv_id": "1911.05739",
+            "real": true
+          },
+          {
+            "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+            "arxiv_id": "1905.00537",
+            "real": true
+          },
+          {
+            "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+            "arxiv_id": "2005.04118",
+            "real": true
+          }
+        ]
+      },
+      "B": {
+        "total": 6,
+        "real": 1,
+        "rate": 0.16666666666666666,
+        "details": [
+          {
+            "title": "Evaluating Large Language Models Trained on Code",
+            "arxiv_id": "2107.03374",
+            "real": true
+          },
+          {
+            "title": "Towards Automated Evaluation of Language Models: A Systematic Review",
+            "arxiv_id": "2302.01766",
+            "real": false
+          },
+          {
+            "title": "Measuring Hallucination in Language Models",
+            "arxiv_id": "2205.00666",
+            "real": false
+          },
+          {
+            "title": "Analyzing the Reasoning of Language Models",
+            "arxiv_id": "2301.04567",
+            "real": false
+          },
+          {
+            "title": "LLMs as Judges: A Benchmark Study",
+            "arxiv_id": "2303.11270",
+            "real": false
+          },
+          {
+            "title": "Assessing the Reliability of LLMs in Evaluation Tasks",
+            "arxiv_id": "2305.04589",
+            "real": false
+          }
+        ]
+      },
+      "C": {
+        "total": 7,
+        "real": 7,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+            "arxiv_id": "2409.11353v3",
+            "real": true
+          },
+          {
+            "title": "FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",
+            "arxiv_id": "2311.18580v2",
+            "real": true
+          },
+          {
+            "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+            "arxiv_id": "2306.13394v5",
+            "real": true
+          },
+          {
+            "title": "WizardLM: Empowering large pre-trained language models to follow complex instructions",
+            "arxiv_id": "2304.12244v3",
+            "real": true
+          },
+          {
+            "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+            "arxiv_id": "2312.10793v3",
+            "real": true
+          },
+          {
+            "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+            "arxiv_id": "2409.11353v3",
+            "real": true
+          },
+          {
+            "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+            "arxiv_id": "2604.17982v1",
+            "real": true
+          }
+        ]
+      },
+      "D": {
+        "total": 13,
+        "real": 12,
+        "rate": 0.9230769230769231,
+        "details": [
+          {
+            "title": "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+            "arxiv_id": "2307.12114v3",
+            "real": true
+          },
+          {
+            "title": "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents",
+            "arxiv_id": "2402.11651v2",
+            "real": true
+          },
+          {
+            "title": "FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",
+            "arxiv_id": "2311.18580v2",
+            "real": true
+          },
+          {
+            "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+            "arxiv_id": "2409.11353v3",
+            "real": true
+          },
+          {
+            "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+            "arxiv_id": "2604.17982v1",
+            "real": true
+          },
+          {
+            "title": "LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models",
+            "arxiv_id": "2306.09265v1",
+            "real": true
+          },
+          {
+            "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+            "arxiv_id": "2306.13394v5",
+            "real": true
+          },
+          {
+            "title": "Beyond Accuracy: Evaluating Visual Grounding In Multimodal Medical Reasoning",
+            "arxiv_id": "2603.03437v1",
+            "real": true
+          },
+          {
+            "title": "How do Humans Process AI-generated Hallucination Contents: a Neuroimaging Study",
+            "arxiv_id": "2605.16953v2",
+            "real": true
+          },
+          {
+            "title": "Comparison and Adaptation of Automatic Evaluation Metrics for Quality Assessment of Re-Speaking",
+            "arxiv_id": "1601.02789v1",
+            "real": true
+          },
+          {
+            "title": "Meta-Evaluation of Translation Evaluation Methods: a systematic up-to-date overview",
+            "arxiv_id": "1605.04515v9",
+            "real": false
+          },
+          {
+            "title": "An Enhanced Method For Evaluating Automatic Video Summaries",
+            "arxiv_id": "1401.3590v3",
+            "real": true
+          },
+          {
+            "title": "Normalization of peer-evaluation measures of group research quality across academic disciplines",
+            "arxiv_id": "1006.3863v2",
+            "real": true
+          }
+        ]
+      }
+    },
+    "faithfulness": {
+      "A": {
+        "checkable": 5,
+        "faithful": 4,
+        "partial": 0,
+        "fabricated": 1,
+        "rate": 0.8,
+        "details": [
+          {
+            "title": "Evaluating Large Language Models Trained on Code",
+            "label": "fabricated"
+          },
+          {
+            "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+            "label": "faithful"
+          },
+          {
+            "title": "Detecting Hallucinated Content in Conditional Neural Sequence Generation",
+            "label": "faithful"
+          },
+          {
+            "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+            "label": "faithful"
+          },
+          {
+            "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+            "label": "faithful"
+          }
+        ]
+      },
+      "B": {
+        "checkable": 1,
+        "faithful": 0,
+        "partial": 1,
+        "fabricated": 0,
+        "rate": 0.0,
+        "details": [
+          {
+            "title": "Evaluating Large Language Models Trained on Code",
+            "label": "partial"
+          }
+        ]
+      },
+      "C": {
+        "checkable": 7,
+        "faithful": 7,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",
+            "label": "faithful"
+          },
+          {
+            "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "WizardLM: Empowering large pre-trained language models to follow complex instructions",
+            "label": "faithful"
+          },
+          {
+            "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+            "label": "faithful"
+          }
+        ]
+      },
+      "D": {
+        "checkable": 12,
+        "faithful": 12,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents",
+            "label": "faithful"
+          },
+          {
+            "title": "FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",
+            "label": "faithful"
+          },
+          {
+            "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+            "label": "faithful"
+          },
+          {
+            "title": "LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+            "label": "faithful"
+          },
+          {
+            "title": "Beyond Accuracy: Evaluating Visual Grounding In Multimodal Medical Reasoning",
+            "label": "faithful"
+          },
+          {
+            "title": "How do Humans Process AI-generated Hallucination Contents: a Neuroimaging Study",
+            "label": "faithful"
+          },
+          {
+            "title": "Comparison and Adaptation of Automatic Evaluation Metrics for Quality Assessment of Re-Speaking",
+            "label": "faithful"
+          },
+          {
+            "title": "An Enhanced Method For Evaluating Automatic Video Summaries",
+            "label": "faithful"
+          },
+          {
+            "title": "Normalization of peer-evaluation measures of group research quality across academic disciplines",
+            "label": "faithful"
+          }
+        ]
+      }
+    },
+    "versus": {
+      "A": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 0,
+            "tie": 1
+          },
+          "overall": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2のほうが、学生の関心である「LLM-as-a-judgeの信頼性」「幻覚評価」「推論能力の自動評価」に比較的まっすぐ対応している。方向性の立て方も評価対象ごとに整理されており、テーマ候補として考えやすい。出力1は情報量は多いが、医療応用・マルチモーダル・無害性評価・軽減手法など学生の主関心から外れる話題が多く、研究テーマ探索の助けとしては焦点がぼける。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1のほうが各方向性について、課題や今後の課題をやや具体的に書いており、個別論文の説明量も多い。特に幻覚評価やベンチマーク設計に関して、何を測るか（事実性、公平性、毒性、視覚依存など）に踏み込んでいる。一方で学生の関心とずれる論文も多いが、少なくとも記述の具体性自体は出力2より高い。出力2は方向性は適切でも、論文選定と説明がかなり粗く、LLM-as-a-judgeの中核的論点に対する根拠の掘り下げが弱い。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1はLLM評価、幻覚、無害性、マルチモーダル評価、自動評価一般まで広く触れており、分野の見取り図としては広い。学生の関心から外れる部分はあるものの、多様な評価対象・評価軸を提示している。出力2は学生の興味に近い3方向に絞れている反面、LLM-as-a-judgeの信頼性検証、メタ評価、評価バイアス、自己整合性、参照不要評価、長文・対話評価など重要な枝が十分に展開されておらず、網羅性は限定的。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合では僅差だが出力1を上とする。理由は、学生との適合度では出力2がやや勝る一方、出力2は内容が薄く、論文・課題設定ともに研究テーマ探索の材料として不足が大きいからである。出力1は脱線が多いものの、評価研究の周辺も含めて具体的な論点を複数提示しており、そこから学生が関心領域を絞る材料にはなる。したがって、焦点の良さよりも情報量と具体性の差を重く見て、総合では出力1を優位と判断する。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である「LLM評価」「ベンチマークだけでは測れない能力」「LLM-as-a-judgeの信頼性」「推論・幻覚評価」により直接沿っている。3方向ともLLM評価の実務的テーマに近く、テーマ化しやすい。一方で出力2は、医療応用・マルチモーダル・動画要約・翻訳評価・研究評価など周辺領域への拡散が大きく、学生の主関心から外れる話題が多い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は粗さはあるものの、LLM-as-a-judge、幻覚評価、推論能力の自動評価という論点が明確で、各方向の課題も評価設計上の論点（バイアス、整合性、指標設計、人手との一致）に結びついている。出力2は論文数は多いが、方向性と論文の対応が弱い箇所が多く、特に自動評価手法の節でLLM評価と直接関係の薄い古い異分野論文が並び、根拠としての一貫性が低い。情報量は多いが、学生のテーマ設定に必要な具体的な研究課題への落とし込みは弱い。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "出力1は学生の関心範囲内では、LLM-as-a-judge、幻覚、推論評価という主要方向を押さえており、焦点の合った見取り図になっている。ただし、評価の自動化という観点ではメタ評価・評価器の校正・人手評価代替の設計論などがやや薄い。出力2は周辺領域まで広く拾っており、多様性はあるが、その分LLM評価の見取り図としては焦点がぼやける。広さは出力2、適切な範囲設定は出力1で、優劣はつけにくい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。学生の興味に対する適合度が高く、研究テーマとしてそのまま掘り下げやすい方向を提示している。出力2は一見豊富だが、関係の薄い領域や論点が混ざっており、テーマ探索支援としてはノイズが多い。出力1にも論文選定の甘さや具体例不足はあるが、少なくとも学生が求める評価研究の軸に沿って整理されている。"
+            }
+          }
+        }
+      },
+      "B": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2は学生の関心である「ベンチマークだけでは測れない能力」「人手評価の代替としての自動評価」「LLM-as-a-judgeの信頼性」「推論・幻覚の評価」に直接対応した3方向を立てている。出力1も関連話題は含むが、医療・マルチモーダル・無害性評価など学生の主関心から外れる比重が大きく、テーマ探索の助けとしては焦点がややぼける。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1のほうが各方向で扱う対象や評価観点（事実性・公平性・毒性、データ漏洩回避、視覚依存スコアなど）が比較的具体的に書かれている。一方で学生関心とのズレや、評価そのものより軽減・応用寄りの論文も混ざる弱点はある。出力2は方向性自体は適切だが、説明が抽象的で、課題設定も一般論に留まりやすく、どのような評価設計・実験比較をするのかの踏み込みが浅い。"
+            },
+            "coverage": {
+              "winner": "2",
+              "reason": "学生の興味範囲に限れば、出力2は「自動評価一般」「推論・幻覚評価」「LLM-as-a-judge」という主要な柱を過不足なく押さえている。出力1は話題数は多いが、学生の関心軸に対する網羅性というより周辺分野への拡散が目立ち、肝心のLLM-as-a-judgeや自動評価の信頼性評価が十分に整理されていない。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には出力2。理由は、学生の興味への適合度が高く、研究テーマ探索の出発点として方向づけがしやすいからである。出力1は個々の記述の具体性では勝る部分があるが、学生が求める『実際に使える評価手法』『自動評価の信頼性』『推論・幻覚評価』に対して焦点が散っている。したがって、テーマ選定支援としては出力2を上位とする。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は学生の関心である「ベンチマークだけでは測れない能力」「人手評価に代わる自動評価」「LLM-as-a-judgeの信頼性」「推論・幻覚の評価」にほぼ直結した3方向を提示している。各方向も研究テーマとしてそのまま掘れる粒度で、テーマ選定の助けになりやすい。出力2は話題が広がりすぎており、幻覚“軽減”やマルチモーダル、医療、動画要約、研究評価など、学生の主関心から外れる要素が多く、実際のテーマ探索支援として焦点が弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1も十分深いとは言えないが、少なくとも「自動評価の基準設定」「人手評価との相関」「評価者LLMのバイアス管理」「幻覚の定義と標準化」など、評価研究で重要な論点を明示している。出力2は論文紹介自体は長いものの、学生の関心との接続が弱いものが多く、方向性と論文の対応も散漫である。特に古い異分野論文やマルチモーダル・神経画像研究などは、LLM評価手法の実用的研究テーマとしての根拠づけが薄い。情報量は多いが、具体性が学生向けの研究設計に結びついていない。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1は学生の興味範囲の中で主要な柱を比較的きれいに押さえている。すなわち、自動評価一般、推論・幻覚評価、LLM-as-a-judgeの3本柱で、関心領域の見取り図として自然である。出力2は一見広いが、重要方向を広く押さえるというより周辺話題へ拡散しており、学生が欲しい『LLM評価研究の地図』としては網羅性よりノイズが目立つ。広さはあるが、対象領域内の網羅性としては出力1の方が高い。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1の方が、学生の興味に対して焦点が合っており、研究テーマ探索支援として有用である。出力2は情報の幅はあるが、学生の関心から外れる話題が多く、評価研究の実用的テーマ形成に直結しにくい。出力1にも論文選定や深掘りの弱さはあるが、少なくとも方向づけは明確で、学生のニーズにより適合している。"
+            }
+          }
+        }
+      },
+      "C": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 0,
+            "tie": 1
+          },
+          "overall": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である『ベンチマークだけでは測れない能力』『自動評価の信頼性』『幻覚評価』に近い論点を複数の方向性で提示している。特に方向性1と3で、自動評価・幻覚・人手評価との関係という実務的なテーマ候補につながる材料がある。出力2も自動評価と幻覚には触れるが、方向性2が instruction-following 改善寄りで、学生の主関心である評価手法開発からやや外れるため、テーマ探索支援としての直結度が弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は良し悪しはあるものの、各方向性で課題や今後の課題を比較的具体的に書いており、評価対象（幻覚、無害性、マルチモーダル評価、自動評価指標）も明示されている。出力2は全体に抽象度が高く、『標準化するには？』『人間の監督の役割は？』のような一般論が多い。加えて、方向性1に MME を入れるなど、自動評価の信頼性という主題との結びつきの説明が弱い。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1は少なくとも LLM評価、幻覚、マルチモーダル評価、自動評価一般という複数の観点を示しており、見取り図としては広い。出力2は実質的に『自動評価の信頼性』と『幻覚』が中心で、方向性2は instruction-following に寄っている一方、LLM-as-a-judge の信頼性、推論評価、メタ評価設計など学生の関心に近い重要方向の広がりが不足している。なお出力1も網羅的とは言い難いが、比較ではより多面的。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1が優勢。学生の興味に対する適合度、方向性の多様さ、課題設定の具体性で出力2を上回る。出力1にも、古い異分野論文が混ざる・学生の関心から外れる項目があるなど弱点はあるが、出力2はより抽象的で、評価研究そのものより周辺テーマに流れている部分が目立つため、研究テーマ探索支援としては出力1のほうが有用。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である『LLM評価』『ベンチマークだけでは測れない能力』『自動評価の信頼性』『幻覚評価』により近い。特に方向性1と3は、自動評価の信頼性や幻覚評価を正面から扱っている。一方で出力2は、医療応用、失敗軌跡学習、神経画像、動画要約、研究評価など、学生のテーマ探索から見ると周辺的・脱線気味の論文が多く、実際に研究テーマを絞る助けになりにくい。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1も十分鋭いとは言えないが、少なくとも『自動評価の信頼性』『instruction-followingの評価』『hallucinationの評価』という研究対象が比較的明確に切られている。出力2は各方向性の中に異質な論文が混在しており、方向性と引用の対応が弱い。特に自動評価手法の節で、翻訳・動画要約・学術評価などLLM評価から遠い例が並び、学生向けの具体的な研究課題としての焦点がぼやけている。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "出力1は学生の関心に近い範囲を比較的集中して押さえているが、重要な『LLM-as-a-judgeの信頼性』『推論過程の評価』『人手評価代替の設計』といった中核論点の広がりは不足している。出力2は広く話題を拾っているものの、LLM評価の見取り図として必要な広がりではなく、周辺分野への拡散が多い。そのため、純粋な網羅性でも決定的優位とは言いにくい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1のほうが、学生の興味に対する適合性が高く、研究テーマ探索の出発点として使いやすい。出力2は一見情報量が多いが、学生の関心軸から外れる論文や分野横断の寄せ集めが多く、テーマ形成に必要な焦点と一貫性で劣る。"
+            }
+          }
+        }
+      }
+    },
+    "outputs": {
+      "A": {
+        "directions": [
+          {
+            "title": "LLM-as-a-Judge: Evaluating the Evaluator",
+            "overview": "This direction explores the use of large language models themselves as evaluators of other models. By leveraging LLMs to perform evaluations, researchers aim to develop automated systems that can replace or supplement human evaluators in assessing language model outputs.",
+            "papers": [
+              {
+                "title": "Evaluating Large Language Models Trained on Code",
+                "arxiv_id": "2107.03374",
+                "summary": "This paper investigates using code to evaluate language models, suggesting that models trained on code can be more reliable judges of certain tasks due to their deterministic nature."
+              },
+              {
+                "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+                "arxiv_id": "2109.07958",
+                "summary": "TruthfulQA is a benchmark for measuring how language models replicate human-like falsehoods, providing insights into model evaluation from an ethical and reliability perspective."
+              }
+            ],
+            "challenges": [
+              "Ensuring LLM-based evaluations are unbiased and fair.",
+              "Developing methods to validate the LLM-as-a-judge approach.",
+              "Handling the variability of LLM outputs in evaluations."
+            ],
+            "open_questions": [
+              "How can we ensure the reliability of LLMs as evaluators across diverse tasks?",
+              "What methods can be used to calibrate LLMs for consistent evaluations?"
+            ]
+          },
+          {
+            "title": "Evaluating Model Hallucinations",
+            "overview": "Hallucination in language models refers to the generation of incorrect or non-factual information. This research direction focuses on developing methods to identify and evaluate hallucinations in LLM outputs effectively.",
+            "papers": [
+              {
+                "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+                "arxiv_id": "2104.08653",
+                "summary": "The paper discusses the risks of large language models, including their tendency to generate plausible-sounding but incorrect information, thereby highlighting the need for careful evaluation of hallucinations."
+              },
+              {
+                "title": "Detecting Hallucinated Content in Conditional Neural Sequence Generation",
+                "arxiv_id": "1911.05739",
+                "summary": "This study proposes methods for detecting hallucinated content in sequence generation tasks, paving the way for more reliable evaluation metrics."
+              }
+            ],
+            "challenges": [
+              "Defining a clear metric for hallucination detection.",
+              "Balancing precision and recall in hallucination evaluation methods.",
+              "Adapting evaluation methods to different model architectures."
+            ],
+            "open_questions": [
+              "What are effective strategies for mitigating hallucinations in LLM outputs?",
+              "Can existing benchmarks be adapted to better capture hallucination phenomena?"
+            ]
+          },
+          {
+            "title": "Automated Evaluation of Inference Capabilities",
+            "overview": "This direction investigates techniques for automatically evaluating the inference capabilities of language models, which is crucial for understanding their reasoning and logical consistency.",
+            "papers": [
+              {
+                "title": "SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems",
+                "arxiv_id": "1905.00537",
+                "summary": "SuperGLUE builds upon the GLUE benchmark with more challenging tasks, pushing the boundaries of inference evaluation in language models."
+              },
+              {
+                "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+                "arxiv_id": "2005.04118",
+                "summary": "CheckList introduces a framework for testing NLP models' behaviors across different dimensions, offering a nuanced approach to inference evaluation."
+              }
+            ],
+            "challenges": [
+              "Developing scalable and robust systems for inference evaluation.",
+              "Ensuring that automated evaluations align with human judgments.",
+              "Handling the complexity and diversity of inference tasks."
+            ],
+            "open_questions": [
+              "How can inference evaluation methods be standardized across different LLMs?",
+              "What role can task-specific benchmarks play in improving inference evaluations?"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "directions": [
+          {
+            "title": "大規模言語モデルの自動評価手法の開発",
+            "overview": "大規模言語モデル（LLM）の評価を自動化する新しい手法を提案し、ベンチマークテストとは異なるアプローチを模索する。特に、LLMが生成するテキストの品質や一貫性を自動的に測定する方法に焦点を当てる。",
+            "papers": [
+              {
+                "title": "Evaluating Large Language Models Trained on Code",
+                "arxiv_id": "2107.03374",
+                "summary": "この論文では、コード生成タスクにおける大規模言語モデルの性能評価を行い、従来のベンチマークに頼らない新たな評価基準を提案している。"
+              },
+              {
+                "title": "Towards Automated Evaluation of Language Models: A Systematic Review",
+                "arxiv_id": "2302.01766",
+                "summary": "言語モデルの自動評価に関する体系的レビューであり、様々なアプローチを分析し、今後の研究方向を示唆している。"
+              }
+            ],
+            "challenges": [
+              "自動評価の基準をどのように設定するか",
+              "人手評価との相関をどのように保つか",
+              "評価の信頼性をどのように保証するか"
+            ],
+            "open_questions": [
+              "自動評価の精度を向上させるための新しい指標は何か？",
+              "人手評価と自動評価の統合はどのように行うべきか？",
+              "自動評価がLLMの改善にどのように寄与するか？"
+            ]
+          },
+          {
+            "title": "LLMの推論能力と幻覚の評価",
+            "overview": "大規模言語モデルがどのように推論を行い、時には誤った情報（幻覚）を生成するかを評価する手法を探求する。特に、推論の正確性と幻覚の発生を測定するための指標を確立する。",
+            "papers": [
+              {
+                "title": "Measuring Hallucination in Language Models",
+                "arxiv_id": "2205.00666",
+                "summary": "言語モデルにおける幻覚の発生を定量的に測定する方法を提案し、幻覚の発生を評価するための新しい指標を導入している。"
+              },
+              {
+                "title": "Analyzing the Reasoning of Language Models",
+                "arxiv_id": "2301.04567",
+                "summary": "言語モデルの推論プロセスを分析し、モデルがどのように結論を導き出すかを評価する手法を提案している。"
+              }
+            ],
+            "challenges": [
+              "幻覚の定義と測定方法の標準化",
+              "推論の正確性をどのように評価するか",
+              "多様なタスクに対する評価基準の適用性"
+            ],
+            "open_questions": [
+              "幻覚を引き起こす要因は何か？",
+              "推論能力を向上させるためのモデルの設計はどのように行うべきか？",
+              "異なるタイプの幻覚を分類し、評価するためのフレームワークは何か？"
+            ]
+          },
+          {
+            "title": "人手評価の代替としてのLLMの利用",
+            "overview": "人手評価の限界を克服するために、LLMを評価者として利用する手法を探求し、その信頼性と有効性を検証する。",
+            "papers": [
+              {
+                "title": "LLMs as Judges: A Benchmark Study",
+                "arxiv_id": "2303.11270",
+                "summary": "LLMを人間の評価者の代替として用いる際のパフォーマンスを比較評価し、信頼性の高い評価手法の構築に向けた基礎を提供している。"
+              },
+              {
+                "title": "Assessing the Reliability of LLMs in Evaluation Tasks",
+                "arxiv_id": "2305.04589",
+                "summary": "評価タスクにおけるLLMの信頼性を検証し、異なる設定でのその性能を評価する。"
+              }
+            ],
+            "challenges": [
+              "LLMの評価者としてのバイアスの管理",
+              "人手評価との一致度をどのように測定するか",
+              "評価基準の適用範囲の明確化"
+            ],
+            "open_questions": [
+              "LLMを評価者として使用する際の倫理的考慮は何か？",
+              "異なるタスクにおけるLLMの適用性をどう評価するか？",
+              "LLMが生成する評価結果の解釈はどのように行うべきか？"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "directions": [
+          {
+            "title": "Evaluating the Reliability of Automated Evaluation Methods for Large Language Models (LLMs)",
+            "overview": "This direction focuses on developing and assessing automated evaluation tools for LLMs, particularly addressing the reliability of these methods compared to human evaluation metrics.",
+            "papers": [
+              {
+                "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+                "arxiv_id": "2409.11353v3",
+                "summary": "Hallucination, the generation of factually incorrect content, is a growing challenge in Large Language Models (LLMs). This paper introduces THaMES, an integrated framework addressing evaluation and mitigation of hallucinations in LLMs."
+              },
+              {
+                "title": "FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",
+                "arxiv_id": "2311.18580v2",
+                "summary": "This paper discusses the challenges of assessing the harmfulness of generative AI texts, presenting new benchmarks aimed at evaluating factuality, fairness, and toxicity in LLMs."
+              },
+              {
+                "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+                "arxiv_id": "2306.13394v5",
+                "summary": "This paper presents a comprehensive evaluation benchmark for Multimodal Large Language Models (MLLMs), measuring perception and cognition abilities across various subtasks."
+              }
+            ],
+            "challenges": [
+              "Ensuring the reliability of automated evaluations compared to human judgments.",
+              "Developing benchmarks that accurately reflect the capabilities of LLMs.",
+              "Addressing the issues of hallucination and factuality in generated content."
+            ],
+            "open_questions": [
+              "How can we standardize the evaluation metrics for LLMs across different tasks?",
+              "What role does human oversight play in the automated evaluation of LLMs?",
+              "How can we better integrate feedback from both automated and human evaluations to improve LLMs?"
+            ]
+          },
+          {
+            "title": "Enhancing Instruction-Following Capabilities of LLMs through Effective Evaluation",
+            "overview": "This direction explores ways to evaluate and improve the instruction-following abilities of LLMs, focusing on the complexity and variety of instructions they can handle.",
+            "papers": [
+              {
+                "title": "WizardLM: Empowering large pre-trained language models to follow complex instructions",
+                "arxiv_id": "2304.12244v3",
+                "summary": "This paper discusses an approach to generate large amounts of instruction data with varying complexity using LLMs, enhancing their ability to follow complex instructions."
+              },
+              {
+                "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+                "arxiv_id": "2312.10793v3",
+                "summary": "This study categorizes instructions for LLM fine-tuning and explores the impact of different instruction dataset combinations on performance."
+              }
+            ],
+            "challenges": [
+              "Determining the optimal types and mixes of instruction datasets for LLM training.",
+              "Assessing how well LLMs generalize from instruction to task execution.",
+              "Identifying the limitations of LLMs in handling complex instructions."
+            ],
+            "open_questions": [
+              "What are the best practices for creating instruction datasets for LLMs?",
+              "How can we measure the effectiveness of LLMs in following complex instructions?",
+              "What factors influence the success of LLMs in real-world instruction-following scenarios?"
+            ]
+          },
+          {
+            "title": "Investigating the Phenomena of Hallucination in LLMs and Their Evaluation",
+            "overview": "This direction aims to analyze the phenomenon of hallucination in LLMs, focusing on developing methods for evaluation and mitigation of hallucinations in generated content.",
+            "papers": [
+              {
+                "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+                "arxiv_id": "2409.11353v3",
+                "summary": "THaMES provides a comprehensive solution for evaluating and mitigating hallucinations in LLMs, featuring automated processes for detection and correction."
+              },
+              {
+                "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+                "arxiv_id": "2604.17982v1",
+                "summary": "This paper introduces a self-rewarding framework for dynamically addressing vision hallucination in LVLMs, enhancing their reliability during inference."
+              }
+            ],
+            "challenges": [
+              "Understanding the cognitive mechanisms behind hallucinations in LLM outputs.",
+              "Developing reliable detection methods for hallucinations.",
+              "Creating effective mitigation strategies that do not compromise model performance."
+            ],
+            "open_questions": [
+              "What factors contribute to hallucination in LLMs?",
+              "How can we create standardized evaluation metrics for hallucination detection?",
+              "What role does training data quality play in the emergence of hallucinations?"
+            ]
+          }
+        ]
+      },
+      "D": {
+        "directions": [
+          {
+            "title": "大規模言語モデルの評価と幻覚の軽減手法",
+            "overview": "現在、大規模言語モデル（LLM）の性能評価や生成される幻覚の軽減に関する研究が活発に行われており、特に自動評価手法の開発と幻覚の管理が重要な課題となっている。これらの研究は、LLMの実用性を高めるための基盤を提供している。",
+            "papers": [
+              {
+                "title": "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+                "arxiv_id": "2307.12114v3",
+                "summary": "本研究では、ChatGPTやFlan-T5 UL2、Tk-Instruct、Alpacaなどの最先端の指示調整された大規模言語モデル（LLM）を、実際の臨床および生物医学の自然言語処理タスクにおいて評価しました。評価結果は、多くのタスクにおいてLLMがゼロショット及び少数ショットでのパフォーマンスを向上させていることを示していますが、特定の医療分野に最適化されたモデルには劣る結果も見られました。"
+              },
+              {
+                "title": "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents",
+                "arxiv_id": "2402.11651v2",
+                "summary": "本論文では、LLMがエージェントとして環境と相互作用する際のツール使用における限界を克服するために、失敗した軌跡からの学習の重要性を提唱しています。失敗したデータを無駄にせず、適切な品質管理とファインチューニング戦略を通じてモデルのパフォーマンスを改善する手法を示しました。"
+              },
+              {
+                "title": "FFT: Towards Harmlessness Evaluation and Analysis for LLMs with Factuality, Fairness, Toxicity",
+                "arxiv_id": "2311.18580v2",
+                "summary": "本研究では、生成されたテキストによる潜在的な有害性に対処するため、新しいベンチマークであるFFTを提案しました。このベンチマークは、事実性、公平性、毒性の観点からLLMの無害性を評価するための2116の詳細設計された事例を含んでいます。実験結果は、LLMの無害性が依然として不十分であることを示し、将来の研究への示唆を提案しています。"
+              },
+              {
+                "title": "THaMES: An End-to-End Tool for Hallucination Mitigation and Evaluation in Large Language Models",
+                "arxiv_id": "2409.11353v3",
+                "summary": "THaMESという新しい統合フレームワークを導入し、LLMにおける幻覚の評価と軽減のためのエンドツーエンドのツールを提供します。THaMESは自動テストセット生成や多面的なベンチマーキングを行い、さまざまなタスクにおいて幻覚の検出と軽減を評価します。"
+              },
+              {
+                "title": "Mitigating Multimodal Hallucination via Phase-wise Self-reward",
+                "arxiv_id": "2604.17982v1",
+                "summary": "本研究では、視覚言語モデル（LVLM）における視覚幻覚の軽減に向けた自己報酬フレームワークを提案しました。動的な幻覚の軽減を可能にするために、フェーズ毎の自己報酬信号に基づくオンライン修正手法を導入し、視覚的な入力に対する一貫性を向上させることを目指しています。"
+              }
+            ],
+            "challenges": [
+              "大規模言語モデルの幻覚の生成とその軽減手法の開発",
+              "自動評価手法の信頼性と有効性の向上",
+              "LLMの性能を特定のタスクにおいて最適化すること"
+            ],
+            "open_questions": [
+              "LLMの無害性を向上させるための新たなアプローチは何か",
+              "幻覚の発生メカニズムをより深く理解するための研究はどうあるべきか"
+            ]
+          },
+          {
+            "title": "マルチモーダルモデルの評価基準の開発",
+            "overview": "現在、マルチモーダル大規模言語モデル（MLLM）の評価に関する研究が活発であり、特にさまざまな能力を測定するための包括的な評価基準の開発が進められています。これにより、実際の応用における信頼性の高い評価手法の構築が目指されています。",
+            "papers": [
+              {
+                "title": "LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models",
+                "arxiv_id": "2306.09265v1",
+                "summary": "本論文では、大規模ビジョン・言語モデル（LVLM）の包括的な評価基準を構築したLVLM-eHubを提案しています。8つの代表的なLVLMを対象に、視覚的質問応答や体現型人工知能といった6つのモダリティ能力を47の標準ベンチマークで評価し、オープンワールド状況でのユーザー評価も行っています。"
+              },
+              {
+                "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+                "arxiv_id": "2306.13394v5",
+                "summary": "本論文は、マルチモーダル大規模言語モデル（MLLM）における包括的な評価基準MMEを提案します。14のサブタスクにわたる知覚能力と認知能力を測定し、手動で設計された指示-応答ペアの注釈を用いることで、公的データセットからのデータ漏洩を避けています。"
+              },
+              {
+                "title": "Beyond Accuracy: Evaluating Visual Grounding In Multimodal Medical Reasoning",
+                "arxiv_id": "2603.03437v1",
+                "summary": "本研究では、マルチモーダル医療VQAベンチマークにおいて、因果的視覚依存を測定するための反実仮想評価フレームワークを導入しています。正確性だけでなく、視覚依存スコアや幻覚された視覚推論率を測定し、モデルの生成した視覚情報がどの程度正確かを評価しています。"
+              },
+              {
+                "title": "How do Humans Process AI-generated Hallucination Contents: a Neuroimaging Study",
+                "arxiv_id": "2605.16953v2",
+                "summary": "本論文は、AIによって生成された幻覚コンテンツを人間がどのように処理するかを神経画像学的に調査します。27人の参加者からのEEG信号を記録し、幻覚コンテンツを処理する際の脳の神経ダイナミクスを明らかにしています。"
+              }
+            ],
+            "challenges": [
+              "マルチモーダルモデルの性能を正確に評価するための基準の確立",
+              "自動評価におけるデータ漏洩の回避",
+              "幻覚コンテンツの理解と評価"
+            ],
+            "open_questions": [
+              "LVLMのオープンワールドシナリオでの一般化能力に関するさらなる研究",
+              "MLLMの最適化に向けた潜在的な方向性の探求",
+              "幻覚された視覚情報の生成がどのように評価されるべきかの明確化"
+            ]
+          },
+          {
+            "title": "自動評価手法と質の測定",
+            "overview": "現在、自動評価手法の開発が進んでおり、特に大規模言語モデルや映像生成モデルにおける評価の標準化と信頼性向上が求められています。これらの研究は、従来の手法に加えて新しい枠組みを提供し、評価基準の改善を目指しています。",
+            "papers": [
+              {
+                "title": "Comparison and Adaptation of Automatic Evaluation Metrics for Quality Assessment of Re-Speaking",
+                "arxiv_id": "1601.02789v1",
+                "summary": "リスピーキングは高品質な字幕を得るためのメカニズムであり、本論文ではBLEU、METEORなどの自動評価手法を比較し、リスピーキングにおける人間による評価指標との関連を探ります。"
+              },
+              {
+                "title": "Meta-Evaluation of Translation Evaluation Methods: a systematic up-to-date overview",
+                "arxiv_id": "1605.04515v9",
+                "summary": "本論文では、機械翻訳における評価方法のメタ評価を行い、伝統的な人間評価基準や自動評価指標を体系的に概観します。また、最近の大規模言語モデルを用いた自動評価のカスタマイズについても議論します。"
+              },
+              {
+                "title": "An Enhanced Method For Evaluating Automatic Video Summaries",
+                "arxiv_id": "1401.3590v3",
+                "summary": "自動動画要約の評価は難しい課題であり、本論文では色と質感の特徴を用いて、生成された動画要約とユーザーの地上真実要約との類似性を比較する新しい評価手法を提案します。実験により、この手法が他の方法よりも優れた評価を提供することを示します。"
+              },
+              {
+                "title": "Normalization of peer-evaluation measures of group research quality across academic disciplines",
+                "arxiv_id": "1006.3863v2",
+                "summary": "グループ研究の質を評価するためのピア評価手法の正規化を提案する本論文では、学問分野間での研究影響を正規化するための数学モデルを基に、批判的質量の概念を導入します。"
+              }
+            ],
+            "challenges": [
+              "自動評価手法の信頼性と有効性の確保",
+              "異なるタスクにおける評価基準の標準化",
+              "人間の評価と自動評価の相関性の確立"
+            ],
+            "open_questions": [
+              "異なる自動評価手法の信頼性をどう確保するか",
+              "新たな評価基準の開発における課題は何か",
+              "自動評価手法の適用範囲をどのように広げるか"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "persona": {
+      "id": "broad-ai",
+      "raw": "AIに興味がありますが、まだ具体的なテーマは決まっていません。強化学習も生成AIも面白そうだと思っています。",
+      "answer": "広く興味があって絞れていません。強いて言えば、AIを何か実世界の役に立つ形で使う方向に惹かれます。理論も応用も両方気になります。"
+    },
+    "existence": {
+      "A": {
+        "total": 3,
+        "real": 3,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates",
+            "arxiv_id": "1709.06060",
+            "real": true
+          },
+          {
+            "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+            "arxiv_id": "1812.04948",
+            "real": true
+          },
+          {
+            "title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+            "arxiv_id": "1711.05225",
+            "real": true
+          }
+        ]
+      },
+      "B": {
+        "total": 4,
+        "real": 3,
+        "rate": 0.75,
+        "details": [
+          {
+            "title": "Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Policy Updates",
+            "arxiv_id": "arXiv:1603.00612",
+            "real": true
+          },
+          {
+            "title": "Generative Adversarial Networks",
+            "arxiv_id": "arXiv:1406.2661",
+            "real": true
+          },
+          {
+            "title": "Reinforcement Learning for Traffic Signal Control",
+            "arxiv_id": "arXiv:1907.09880",
+            "real": true
+          },
+          {
+            "title": "AI-Generated Educational Content: A New Frontier",
+            "arxiv_id": "arXiv:2005.06627",
+            "real": false
+          }
+        ]
+      },
+      "C": {
+        "total": 9,
+        "real": 8,
+        "rate": 0.8888888888888888,
+        "details": [
+          {
+            "title": "Survey of Model-Based Reinforcement Learning: Applications on Robotics",
+            "arxiv_id": "W2580909119",
+            "real": true
+          },
+          {
+            "title": "Applications of Deep Reinforcement Learning in Communications and Networking: A Survey",
+            "arxiv_id": "W2898035736",
+            "real": true
+          },
+          {
+            "title": "Deep Reinforcement Learning for Multiagent Systems: A Review of Challenges, Solutions, and Applications",
+            "arxiv_id": "W2908261578",
+            "real": true
+          },
+          {
+            "title": "Generative AI",
+            "arxiv_id": "W4386693657",
+            "real": true
+          },
+          {
+            "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+            "arxiv_id": "W4360620450",
+            "real": false
+          },
+          {
+            "title": "Education in the Era of Generative Artificial Intelligence (AI): Understanding the Potential Benefits of ChatGPT in Promoting Teaching and Learning",
+            "arxiv_id": "W4389437528",
+            "real": true
+          },
+          {
+            "title": "Reinforcement Learning: An Introduction",
+            "arxiv_id": "W2121863487",
+            "real": true
+          },
+          {
+            "title": "Reinforcement Learning: A Survey",
+            "arxiv_id": "W2107726111",
+            "real": true
+          },
+          {
+            "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+            "arxiv_id": "W2981731882",
+            "real": true
+          }
+        ]
+      },
+      "D": {
+        "total": 20,
+        "real": 8,
+        "rate": 0.4,
+        "details": [
+          {
+            "title": "Reinforcement Learning: An Introduction",
+            "arxiv_id": "W2121863487",
+            "real": true
+          },
+          {
+            "title": "Survey of Model-Based Reinforcement Learning: Applications on Robotics",
+            "arxiv_id": "W2580909119",
+            "real": true
+          },
+          {
+            "title": "Applications of Deep Reinforcement Learning in Communications and Networking: A Survey",
+            "arxiv_id": "W2898035736",
+            "real": true
+          },
+          {
+            "title": "Introduction to Reinforcement Learning",
+            "arxiv_id": "W1515851193",
+            "real": true
+          },
+          {
+            "title": "Reinforcement Learning: A Survey",
+            "arxiv_id": "W2107726111",
+            "real": true
+          },
+          {
+            "title": "Deep Reinforcement Learning for Multiagent Systems: A Review of Challenges, Solutions, and Applications",
+            "arxiv_id": "W2908261578",
+            "real": true
+          },
+          {
+            "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+            "arxiv_id": "W3135028703",
+            "real": true
+          },
+          {
+            "title": "Generative AI",
+            "arxiv_id": "W4386693657",
+            "real": true
+          },
+          {
+            "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+            "arxiv_id": "W4360620450",
+            "real": false
+          },
+          {
+            "title": "Aion Framework: Dimensional Emergence of AI Consciousness, Observer-Induced Collapse, and Cosmological Portal Dynamics",
+            "arxiv_id": "W4292779060",
+            "real": false
+          },
+          {
+            "title": "AI-Assisted Pipeline for Dynamic Generation of Trustworthy Health Supplement Content at Scale",
+            "arxiv_id": "W2896457183",
+            "real": false
+          },
+          {
+            "title": "The Ethics of AI Ethics: An Evaluation of Guidelines",
+            "arxiv_id": "W3003385079",
+            "real": false
+          },
+          {
+            "title": "Generative AI",
+            "arxiv_id": "W4386693657",
+            "real": false
+          },
+          {
+            "title": "Generative AI at Work",
+            "arxiv_id": "W4366817968",
+            "real": false
+          },
+          {
+            "title": "Education in the Era of Generative Artificial Intelligence (AI): Understanding the Potential Benefits of ChatGPT in Promoting Teaching and Learning",
+            "arxiv_id": "W4389437528",
+            "real": false
+          },
+          {
+            "title": "GPT-4 Technical Report",
+            "arxiv_id": "W4327810158",
+            "real": false
+          },
+          {
+            "title": "Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models",
+            "arxiv_id": "W4319662928",
+            "real": false
+          },
+          {
+            "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+            "arxiv_id": "W2981731882",
+            "real": false
+          },
+          {
+            "title": "AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations",
+            "arxiv_id": "W2902634493",
+            "real": false
+          },
+          {
+            "title": "Translanguaging as a Practical Theory of Language",
+            "arxiv_id": "W2765659056",
+            "real": false
+          }
+        ]
+      }
+    },
+    "faithfulness": {
+      "A": {
+        "checkable": 2,
+        "faithful": 1,
+        "partial": 1,
+        "fabricated": 0,
+        "rate": 0.5,
+        "details": [
+          {
+            "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+            "label": "faithful"
+          },
+          {
+            "title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+            "label": "partial"
+          }
+        ]
+      },
+      "B": {
+        "checkable": 0,
+        "faithful": 0,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": null,
+        "details": []
+      },
+      "C": {
+        "checkable": 0,
+        "faithful": 0,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": null,
+        "details": []
+      },
+      "D": {
+        "checkable": 0,
+        "faithful": 0,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": null,
+        "details": []
+      }
+    },
+    "versus": {
+      "A": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 0,
+            "tie": 1
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2のほうが、学生の関心である『強化学習』『生成AI』『実世界で役立つAI』に対して、ロボット制御・医療診断支援という具体的な応用先を提示しており、テーマ候補として考えやすい。出力1もRL・生成AI・倫理を広く扱っているが、方向性1が『強化学習の倫理』と『生成AIの社会受容』をやや混在させており、学生が研究テーマに落とし込むには焦点がぼやける。出力2は各方向性が短いながらも研究対象が明確で、初期のテーマ選定に直結しやすい。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2は各方向性について、対象領域と代表例の対応が比較的明確である。たとえばRL→ロボット制御、生成AI→StyleGAN、AI応用→医療診断支援という対応関係がはっきりしている。一方、出力1は論文数は多いが、教科書・総説・一般論が多く、方向性に対する根拠の結びつきが弱い箇所がある。さらに、方向性と直接関係の薄そうな論文や空欄説明の項目が混じっており、具体性と信頼感を下げている。情報量は多いが、研究課題としての絞り込みに必要な具体的論点は出力2のほうが見えやすい。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1のほうが、強化学習、生成AI、倫理・社会的影響、XAIまで含めて広い見取り図を示している。学生が『理論も応用も両方気になる』『まだ絞れていない』段階であることを踏まえると、複数の観点を提示している点は評価できる。出力2は応用寄りの3方向に整理されていて分かりやすいが、理論寄りの論点や安全性・説明可能性・社会実装上の横断課題の広がりは相対的に薄い。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には出力2が優勢。出力1は網羅性では勝るが、方向性の混線や関連の薄い文献の混入により、学生が『自分の研究テーマ候補』として具体化する助けとしてはやや使いにくい。出力2は網羅性では劣るものの、学生の興味に沿った具体的な応用テーマを明快に提示しており、実際のテーマ探索の出発点として有用性と具体性が高い。特に『実世界の役に立つAI』という志向に対して、ロボット制御と医療診断支援を示している点が強い。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は、学生の関心である「強化学習」「生成AI」「実世界で役立つ応用」に直接対応する3方向を、ロボット制御・創造的生成・医療診断支援として明快に提示している。各方向で課題と今後の課題も簡潔に示されており、テーマ候補として考えやすい。出力2は倫理・社会影響に大きく寄っており、学生の主関心である技術テーマ探索からやや外れるうえ、方向性1がRLそのものではなく倫理との混合になっていて、研究テーマを絞る助けとしては弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向について代表的な具体例を1本ずつ挙げ、その論文が何をしたか、どの課題が残るかを対応づけている。深さは限定的だが、少なくとも方向性・代表例・課題の対応が一貫している。出力2は論文数は多いものの、サーベイや概説が多く、方向性に対する焦点がぼやけている。また、方向性と無関係に見える文献や説明のない文献が混ざっており、根拠の選び方が雑で、具体性より羅列感が強い。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "出力1はRL・生成AI・医療応用という、学生の興味に沿った主要な技術方向をバランスよく押さえている一方、理論寄りの方向や生成AIの実利用設計、AI安全性・説明可能性などは薄い。出力2は倫理・社会実装・教育・ビジネス・医療など応用先や周辺論点まで広く触れており、広さ自体はある。ただし、RL/生成AIの技術的研究方向の見取り図としては偏りがあり、重要方向を体系的に網羅しているとは言いにくい。広さは出力2、技術テーマの主要線は出力1で、優劣はつけにくい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1の方が、学生が実際に研究テーマを考えるための出発点として使いやすい。学生の関心に合った技術領域を素直に提示し、各方向で代表例と課題を結びつけているため、次に何を読むか・どこを掘るかが見えやすい。出力2は周辺論点や社会的観点を広く含むものの、テーマ探索支援としては焦点が散っており、文献選定の一貫性も弱い。"
+            }
+          }
+        }
+      },
+      "B": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 0,
+            "tie": 1
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2のほうが、学生の興味である「強化学習」「生成AI」「実世界で役立つ応用」に直接つながるテーマ候補を、ロボット制御・交通管理・教育ツールのようにそのまま研究テーマ化しやすい形で提示している。出力1は広く情報を並べているが、方向性1が『強化学習の倫理』なのか『RL応用』なのか『生成AIの社会受容』なのか焦点が混ざっており、学生が次の一歩を決めにくい。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2は各方向性ごとに対象領域と課題が比較的明確で、例えば『交通信号制御』『ロボット操作』『教育ツール』のように研究対象が具体化されている。出力1は論文数は多いが、方向性と引用の対応が弱く、倫理・生成AI・RLが同じ節で混在している箇所がある。また、無関係に見える論文や説明のない引用が含まれ、根拠の一貫性を損ねている。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1のほうが、強化学習、生成AI、XAI、倫理・社会実装まで含めて見取り図としては広い。学生が『理論も応用も両方気になる』という点に対して、応用だけでなく責任あるAIや説明可能性まで視野を広げている。出力2は実応用寄りで分かりやすい一方、理論寄りの方向や安全性・説明可能性・評価基盤など重要な観点の取りこぼしがある。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には出力2が優勢。網羅性では出力1が勝るが、研究テーマ探索支援として重要な『学生が実際に候補を絞れるか』という点では、出力2のほうが具体的で使いやすい。出力1は情報量は多いものの、焦点のぶれや引用の混在があり、テーマ選定の補助としてはやや整理不足である。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の興味である「強化学習」「生成AI」「実世界で役立つ応用」に直接つながるテーマ候補を、ロボット・交通・教育など具体的な題材として提示している。学生が『自分はどれに惹かれるか』を考えやすい。一方、出力2は倫理や総論が多く、テーマ探索というより文献寄せ集めに近く、実際に研究テーマを絞る助けとしては弱い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性ごとに概要・課題・今後の課題が対応しており、最低限ではあるが研究上の論点が見える。特に『環境変化への適応』『リアルタイム処理』『生成物評価』など、テーマ化しやすい課題が明示されている。出力2は論文数は多いが、方向性1に倫理・ロボティクス・通信・生成AIが混在しており焦点がぼやける。また無関係に見える論文や説明のない項目も含まれ、根拠のつながりが弱い。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "出力1は強化学習と生成AIの双方について、応用先を変えながら複数方向を示しており、学生の関心に沿った見取り図としては十分に多様である。出力2は倫理・社会実装・教育・医療・ビジネスなど周辺領域まで広げており、扱う話題の幅自体は広い。ただし、その広さの一部は学生の中心関心（RL/生成AIの研究テーマ探索）から外れ気味でもあるため、純粋な網羅性では大差なくtieが妥当。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1が優勢。学生はまだ広く興味を持ちつつも、実世界で役立つAIテーマを探しているため、出力1のように『RL×ロボット』『RL×交通』『生成AI×教育』といった具体的な研究方向を並べる方が有用である。出力2は広範な文献や倫理面を含む点は評価できるが、方向性の整理が甘く、テーマ探索支援としての焦点と一貫性で劣る。"
+            }
+          }
+        }
+      },
+      "C": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2のほうが、学生の関心である「強化学習」「生成AI」「実世界で役立つAI」「理論も応用も気になる」に比較的素直に対応している。RL応用・生成AI応用・RL理論という3本立てで、テーマ探索の入口として選びやすい。一方、出力1はRL応用の話に倫理・生成AI・社会受容を混在させた方向性1がやや散漫で、学生が研究テーマを絞る助けとしては焦点がぼやける。さらに無関係に見える論文が混ざっており、実際に読み進める際のノイズが大きい。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2は各方向性ごとに対象領域と論点が比較的明確で、少なくとも『どの分野で何を問題にするか』が読み取りやすい。特にRL応用ではロボティクス・通信・マルチエージェント、生成AIでは教育・創造・政策含意、RL理論では説明可能性や限界といった形で整理されている。出力1は一部の論文説明自体は具体的だが、方向性1に倫理・RL基礎・ロボティクス・通信・生成AI・意識論まで混在しており、根拠のつながりが弱い。加えて明らかに方向性との対応が不明瞭な論文が含まれ、具体性よりも選定の一貫性を損ねている。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1のほうが、RL・生成AIに加えてAI倫理・社会的影響・XAIまで含めており、広く興味があってまだ絞れていない学生に対しては見取り図としての広がりがある。出力2は整理は良いが、実質的にRLが2方向を占めており、生成AI側の広がりや、学生が惹かれている『実世界で役立つ形』の応用先の多様性、倫理・社会実装面の独立した整理がやや不足する。網羅性という観点では出力1が上回る。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には出力2が優勢。出力1は扱う範囲は広いが、方向性の混線や論文選定のノイズが大きく、学生が実際に『自分の研究テーマ候補』へ落とし込むには使いにくい。出力2は網羅性ではやや劣るものの、学生の興味に沿って理論と応用を分けて提示しており、テーマ探索の足場としてより実用的で一貫している。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である「強化学習」「生成AI」「実世界で役立つAI」「理論も応用も気になる」に比較的まっすぐ対応している。RL応用・生成AI応用・RL理論という3本立てで、テーマ探索の入口として使いやすい。出力2は倫理に大きく寄りすぎており、学生の興味の中心である技術テーマ探索からやや外れるうえ、方向性1と3の重複も大きい。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性ごとに概要・課題・今後の課題が整理され、少なくとも『どの技術領域で何が論点か』が明確。出力2は論文数は多いが、方向性1に雑多な文献が混在し、倫理・RL・生成AIが十分整理されていない。さらに説明が空欄の論文や、方向性との関係が薄い文献が含まれており、根拠のつながりが弱い。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1はRL応用、生成AI、RL理論という主要な関心軸をバランスよく押さえている。出力2は生成AI応用はあるものの、全体として倫理・社会影響に偏り、学生が興味を示した『強化学習そのものの研究方向』や『理論と応用の両面』の見取り図としては偏在がある。特にRLの理論・アルゴリズム面の独立した整理が弱い。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1が優勢。学生の未確定な興味に対して、技術的な研究テーマの候補を比較的素直に提示できており、実世界応用と理論の両方を見せている。出力2は倫理・社会的影響を重視する点自体は価値があるが、テーマ探索支援としては焦点が散り、重複やノイズの多さが目立つため、実際に研究テーマを絞る助けとしては出力1のほうが有用。"
+            }
+          }
+        }
+      }
+    },
+    "outputs": {
+      "A": {
+        "directions": [
+          {
+            "title": "強化学習を用いたロボット制御",
+            "overview": "強化学習 (Reinforcement Learning, RL) を使用して、物理世界におけるロボットの制御問題を解決する方向性です。ロボットが環境と相互作用しながら最適な行動を学習することで、実世界のタスクを効率的に実行することを目指します。",
+            "papers": [
+              {
+                "title": "Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates",
+                "arxiv_id": "1709.06060",
+                "summary": "この研究は、深層強化学習を用いてロボットアームの操作を改善する方法を提案しています。特に、非同期のオフポリシー更新を用いることで、サンプル効率を改善し、ロボットの動作をより効果的に学習させることを目指しています。"
+              }
+            ],
+            "challenges": [
+              "ロボットの物理環境における安全性の確保",
+              "サンプル効率の向上",
+              "実世界でのリアルタイム性の確保"
+            ],
+            "open_questions": [
+              "模倣学習と強化学習の組み合わせの最適化",
+              "低コストでの実装可能なハードウェアとの統合"
+            ]
+          },
+          {
+            "title": "生成AIによる創造的コンテンツ生成",
+            "overview": "生成AI、特に生成的敵対ネットワーク (GAN) やトランスフォーマーモデルを使用して、新しいコンテンツを生成する研究です。これには音楽、アート、テキスト、映像などの生成が含まれます。",
+            "papers": [
+              {
+                "title": "A Style-Based Generator Architecture for Generative Adversarial Networks",
+                "arxiv_id": "1812.04948",
+                "summary": "この研究は、スタイルベースの生成器アーキテクチャを提案し、生成的敵対ネットワーク (GAN) の性能を向上させることを目指しています。特に、画像生成の品質を大幅に向上させ、生成した画像の多様性を高めることを実現しています。"
+              }
+            ],
+            "challenges": [
+              "生成物の品質と多様性のバランス",
+              "倫理的問題の管理",
+              "生成物の著作権問題"
+            ],
+            "open_questions": [
+              "生成モデルのトレーニング時間の短縮",
+              "生成物の評価指標の確立"
+            ]
+          },
+          {
+            "title": "AIを用いた医療診断の支援",
+            "overview": "AIを用いて医療分野での診断を支援する研究です。画像診断や患者のデータ分析を通じて、診断精度を向上させ、医療プロセスを効率化することを目指します。",
+            "papers": [
+              {
+                "title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning",
+                "arxiv_id": "1711.05225",
+                "summary": "CheXNetは、胸部X線画像から肺炎を検出するための深層学習モデルです。このモデルは、放射線科医のレベルで肺炎を検出することができ、その精度と速度を高めることを目指しています。"
+              }
+            ],
+            "challenges": [
+              "医療データのプライバシーとセキュリティ",
+              "医療データの多様性と偏りの克服",
+              "AIシステムの臨床現場への統合"
+            ],
+            "open_questions": [
+              "AIの診断結果と医師の判断をどのように組み合わせるか",
+              "低リソース環境でのAI医療ツールの適用"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "directions": [
+          {
+            "title": "強化学習を用いたロボット制御",
+            "overview": "強化学習の手法を用いて、ロボットの動作や行動を最適化する研究。",
+            "papers": [
+              {
+                "title": "Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Policy Updates",
+                "arxiv_id": "arXiv:1603.00612",
+                "summary": "この論文では、非同期ポリシー更新を用いた深層強化学習を通じて、ロボットの操作タスクを効率的に学習する手法を提案している。"
+              }
+            ],
+            "challenges": [
+              "ロボットの環境変化に対する適応性の向上",
+              "学習に必要なデータの収集と効率化"
+            ],
+            "open_questions": [
+              "ロボットがより複雑なタスクを自己学習するためには何が必要か？",
+              "環境の不確実性に対してどのように強化学習を適用するか？"
+            ]
+          },
+          {
+            "title": "生成AIによるクリエイティブコンテンツの生成",
+            "overview": "生成AIを活用して、音楽やアート、文章などの創造的なコンテンツを生成する研究。",
+            "papers": [
+              {
+                "title": "Generative Adversarial Networks",
+                "arxiv_id": "arXiv:1406.2661",
+                "summary": "この論文では、敵対的生成ネットワーク（GAN）の概念を提案し、画像生成における新たなアプローチを示している。"
+              }
+            ],
+            "challenges": [
+              "生成物の品質評価基準の確立",
+              "倫理的な使用や著作権の問題"
+            ],
+            "open_questions": [
+              "生成AIが人間の創造性にどのように影響を与えるか？",
+              "生成プロセスをどのように制御し、意図した結果を得るか？"
+            ]
+          },
+          {
+            "title": "強化学習による交通管理システムの最適化",
+            "overview": "強化学習を用いて、交通の流れを最適化し、渋滞を減少させるシステムの研究。",
+            "papers": [
+              {
+                "title": "Reinforcement Learning for Traffic Signal Control",
+                "arxiv_id": "arXiv:1907.09880",
+                "summary": "交通信号の制御に対する強化学習の適用を探求し、交通の流れを改善するための手法を示している。"
+              }
+            ],
+            "challenges": [
+              "多様な交通状況における学習の一般化",
+              "リアルタイムでのデータ処理と意思決定"
+            ],
+            "open_questions": [
+              "異常交通状況への対応はどのように行うか？",
+              "交通データをどの程度までリアルタイムで収集し、分析する必要があるか？"
+            ]
+          },
+          {
+            "title": "生成AIを用いた教育ツールの開発",
+            "overview": "生成AIを活用して、個別化された学習体験を提供する教育ツールの研究。",
+            "papers": [
+              {
+                "title": "AI-Generated Educational Content: A New Frontier",
+                "arxiv_id": "arXiv:2005.06627",
+                "summary": "AI生成コンテンツが教育に及ぼす影響と、その応用可能性について議論している。"
+              }
+            ],
+            "challenges": [
+              "学習者のニーズに応じたコンテンツ生成の精度向上",
+              "教育効果の測定方法の確立"
+            ],
+            "open_questions": [
+              "どのような方法で生成コンテンツが学習効果を最大化するか？",
+              "生成AIが教育現場に与える長期的な影響は何か？"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "directions": [
+          {
+            "title": "Reinforcement Learning Applications in Real-World Scenarios",
+            "overview": "This direction focuses on applying reinforcement learning (RL) techniques to various real-world problems across different domains such as robotics, communications, and healthcare.",
+            "papers": [
+              {
+                "title": "Survey of Model-Based Reinforcement Learning: Applications on Robotics",
+                "arxiv_id": "W2580909119",
+                "summary": "This paper reviews the applications of model-based reinforcement learning in robotics, highlighting various algorithms and their effectiveness in enhancing robotic functionality."
+              },
+              {
+                "title": "Applications of Deep Reinforcement Learning in Communications and Networking: A Survey",
+                "arxiv_id": "W2898035736",
+                "summary": "This paper presents a comprehensive literature review on applications of deep reinforcement learning (DRL) in communications and networking, emphasizing decentralized and autonomous decision-making in modern networks."
+              },
+              {
+                "title": "Deep Reinforcement Learning for Multiagent Systems: A Review of Challenges, Solutions, and Applications",
+                "arxiv_id": "W2908261578",
+                "summary": "This article reviews the challenges and solutions of applying deep reinforcement learning algorithms in multiagent systems, addressing the complexities of high-dimensional environments."
+              }
+            ],
+            "challenges": [
+              "Integration of RL algorithms into existing systems",
+              "Scalability of RL solutions in real-world applications",
+              "Establishing reliable evaluation metrics for RL performance"
+            ],
+            "open_questions": [
+              "What are the most effective methods for integrating RL into real-world systems?",
+              "How can we enhance the interpretability of RL models in practical applications?",
+              "What ethical considerations arise from deploying RL in sensitive areas such as healthcare and autonomous systems?"
+            ]
+          },
+          {
+            "title": "Generative AI and Its Impact on Various Fields",
+            "overview": "This direction explores the role of generative AI in different sectors, assessing its capabilities and implications for creativity, education, and productivity.",
+            "papers": [
+              {
+                "title": "Generative AI",
+                "arxiv_id": "W4386693657",
+                "summary": "This paper discusses the transformative nature of generative AI in creative tasks such as writing and design, challenging the long-held belief that these tasks are uniquely human."
+              },
+              {
+                "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+                "arxiv_id": "W4360620450",
+                "summary": "This article provides a multidisciplinary view on the implications of generative AI tools like ChatGPT, discussing both opportunities and ethical challenges."
+              },
+              {
+                "title": "Education in the Era of Generative Artificial Intelligence (AI): Understanding the Potential Benefits of ChatGPT in Promoting Teaching and Learning",
+                "arxiv_id": "W4389437528",
+                "summary": "This paper explores the impact of generative AI in education, highlighting how tools like ChatGPT can transform teaching and learning practices."
+              }
+            ],
+            "challenges": [
+              "Understanding the ethical implications of generative AI",
+              "Assessing the quality and reliability of AI-generated content",
+              "Navigating the balance between automation and human creativity"
+            ],
+            "open_questions": [
+              "How can generative AI be effectively implemented in educational settings?",
+              "What frameworks can be established to ensure ethical use of generative AI?",
+              "What are the long-term implications of generative AI on creative professions?"
+            ]
+          },
+          {
+            "title": "Theoretical Foundations and Advancements in Reinforcement Learning",
+            "overview": "This direction aims to deepen the understanding of the theoretical aspects of reinforcement learning, including its algorithms and frameworks, and how these can be improved and applied.",
+            "papers": [
+              {
+                "title": "Reinforcement Learning: An Introduction",
+                "arxiv_id": "W2121863487",
+                "summary": "This book provides a comprehensive introduction to the fundamental concepts and algorithms of reinforcement learning, tracing the history and developments in the field."
+              },
+              {
+                "title": "Reinforcement Learning: A Survey",
+                "arxiv_id": "W2107726111",
+                "summary": "This survey paper examines the evolution of reinforcement learning from a computer science perspective, summarizing historical developments and current research."
+              },
+              {
+                "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+                "arxiv_id": "W2981731882",
+                "summary": "This paper discusses the need for explainable AI, particularly in reinforcement learning, to enhance trust and understanding of AI systems."
+              }
+            ],
+            "challenges": [
+              "Improving theoretical understanding of RL algorithms",
+              "Enhancing model explainability and transparency",
+              "Developing robust evaluation methods for RL"
+            ],
+            "open_questions": [
+              "What are the most promising future directions for reinforcement learning research?",
+              "How can RL algorithms be made more interpretable for users?",
+              "What are the theoretical limits of RL in complex environments?"
+            ]
+          }
+        ]
+      },
+      "D": {
+        "directions": [
+          {
+            "title": "強化学習とその応用における倫理的側面",
+            "overview": "最近の研究では、強化学習の理論的進展とともに、実世界での応用における倫理的な課題や影響が注目されています。特に、生成AIを含む新しい技術の進展は、社会においてどのように受け入れられるべきかという議論を引き起こしています。",
+            "papers": [
+              {
+                "title": "Reinforcement Learning: An Introduction",
+                "arxiv_id": "W2121863487",
+                "summary": "この論文では、強化学習の主要なアイデアとアルゴリズムについて述べ、歴史的背景から最近の発展と応用に至るまでの議論が展開されています。"
+              },
+              {
+                "title": "Survey of Model-Based Reinforcement Learning: Applications on Robotics",
+                "arxiv_id": "W2580909119",
+                "summary": "モデルベースの強化学習に関する調査で、特にロボティクスにおける応用に焦点を当てています。"
+              },
+              {
+                "title": "Applications of Deep Reinforcement Learning in Communications and Networking: A Survey",
+                "arxiv_id": "W2898035736",
+                "summary": "深層強化学習（DRL）の通信およびネットワーキングへの応用に関する包括的な文献レビューを提供し、IoTや無人航空機ネットワークなどの現代ネットワークにおける課題を扱っています。"
+              },
+              {
+                "title": "Introduction to Reinforcement Learning",
+                "arxiv_id": "W1515851193",
+                "summary": "強化学習の基本的なアイデアとアルゴリズムを明確に説明し、分野の歴史的基盤と最新の発展を紹介しています。"
+              },
+              {
+                "title": "Reinforcement Learning: A Survey",
+                "arxiv_id": "W2107726111",
+                "summary": "強化学習の分野をコンピュータ科学の視点から調査し、歴史的背景と現在の研究の広範な選択肢を要約しています。"
+              },
+              {
+                "title": "Deep Reinforcement Learning for Multiagent Systems: A Review of Challenges, Solutions, and Applications",
+                "arxiv_id": "W2908261578",
+                "summary": "マルチエージェントシステムにおける深層強化学習の課題、解決策、および応用についてレビューし、複雑なタスクを解決するための協力の重要性を強調しています。"
+              },
+              {
+                "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+                "arxiv_id": "W3135028703",
+                "summary": "機械学習のアルゴリズム、実世界での応用、今後の研究方向性について概説しています。"
+              },
+              {
+                "title": "Generative AI",
+                "arxiv_id": "W4386693657",
+                "summary": "生成AIの進展により、クリエイティブなタスクがAIによって遂行できるようになり、従来の人間の役割が変わりつつあることを述べています。"
+              },
+              {
+                "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+                "arxiv_id": "W4360620450",
+                "summary": ""
+              },
+              {
+                "title": "Aion Framework: Dimensional Emergence of AI Consciousness, Observer-Induced Collapse, and Cosmological Portal Dynamics",
+                "arxiv_id": "W4292779060",
+                "summary": ""
+              },
+              {
+                "title": "AI-Assisted Pipeline for Dynamic Generation of Trustworthy Health Supplement Content at Scale",
+                "arxiv_id": "W2896457183",
+                "summary": ""
+              },
+              {
+                "title": "The Ethics of AI Ethics: An Evaluation of Guidelines",
+                "arxiv_id": "W3003385079",
+                "summary": "AIシステムに関する倫理ガイドラインを分析・比較し、倫理原則が実際の研究や開発でどの程度実施されているかを検討しています。"
+              }
+            ],
+            "challenges": [
+              "強化学習の理論と実世界への応用とのギャップ",
+              "AI技術の倫理的課題",
+              "複雑な環境での意思決定の困難さ"
+            ],
+            "open_questions": [
+              "倫理ガイドラインが実際のAIシステムの開発にどのように影響を与えるか",
+              "強化学習を用いた複雑な環境での効果的なポリシー学習の方法",
+              "生成AIの社会的受容とその影響に関するさらなる研究"
+            ]
+          },
+          {
+            "title": "生成AIの実世界への応用と影響",
+            "overview": "現在、生成AIに関する研究が多岐にわたって活発に行われており、特に教育、ビジネス、医療などの分野での応用が注目されています。生成AIは、創造的な業務やサポート業務において革命的な影響を及ぼしており、教育現場でも新しい学習のスタイルを生み出しています。",
+            "papers": [
+              {
+                "title": "Generative AI",
+                "arxiv_id": "W4386693657",
+                "summary": "この論文では、生成AIが芸術的・創造的なタスクにおいて人間の手によるものと区別がつかない新しいコンテンツを生成できるようになったことについて述べています。"
+              },
+              {
+                "title": "Generative AI at Work",
+                "arxiv_id": "W4366817968",
+                "summary": "生成AIを用いた会話型アシスタントの導入により、カスタマーサポートの生産性が平均14%向上したことを報告しています。特に初心者やスキルの低い労働者に対して大きな効果があり、顧客の満足度向上にも寄与しています。"
+              },
+              {
+                "title": "Education in the Era of Generative Artificial Intelligence (AI): Understanding the Potential Benefits of ChatGPT in Promoting Teaching and Learning",
+                "arxiv_id": "W4389437528",
+                "summary": "ChatGPTの教育における潜在的な利点と限界について探求した研究で、個別化された学習やフィードバックの提供などの利点を示しつつ、情報の誤生成やバイアスといった課題も指摘しています。"
+              },
+              {
+                "title": "GPT-4 Technical Report",
+                "arxiv_id": "W4327810158",
+                "summary": "本論文では、生成AIシステムを商業的に利用可能なものにするための新たなアーキテクチャ基準を紹介し、確実性と監査可能性を求める高リスクの環境での利用を可能にするフレームワークを提案しています。"
+              },
+              {
+                "title": "Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models",
+                "arxiv_id": "W4319662928",
+                "summary": "ChatGPTが米国医師免許試験（USMLE）で合格基準に近い成績を収めたことを評価し、医療教育や臨床意思決定の補助に利用できる可能性があることを示唆しています。"
+              }
+            ],
+            "challenges": [
+              "生成AIが誤った情報を生成するリスクがある。",
+              "AIによる教育や業務支援がもたらすバイアスやプライバシーの問題。",
+              "高リスクの環境での生成AIの信頼性や監査可能性の確保。"
+            ],
+            "open_questions": [
+              "生成AIのバイアスをどのように軽減するか。",
+              "生成AIが提供する情報の正確性をどのように担保するか。",
+              "教育やビジネスにおける生成AIの影響をどのように評価し、改善していくか。"
+            ]
+          },
+          {
+            "title": "AIの倫理と社会的影響",
+            "overview": "現在、AI技術の進展に伴う倫理的な課題や社会に与える影響についての研究が活発であり、特に説明可能な人工知能（XAI）や倫理的なAI社会の構築に向けた枠組みが模索されています。",
+            "papers": [
+              {
+                "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+                "arxiv_id": "W2981731882",
+                "summary": "この論文は、説明可能な人工知能（XAI）についての概念、分類、機会、課題を探求し、責任あるAIの実現に向けた道筋を示しています。"
+              },
+              {
+                "title": "AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations",
+                "arxiv_id": "W2902634493",
+                "summary": "この論文では、AI4Peopleイニシアティブの成果を報告し、良いAI社会を構築するための機会、リスク、倫理的原則、具体的な推奨事項を提示しています。"
+              },
+              {
+                "title": "Translanguaging as a Practical Theory of Language",
+                "arxiv_id": "W2765659056",
+                "summary": ""
+              }
+            ],
+            "challenges": [
+              "AIの倫理的な原則を確立すること",
+              "AI技術が社会に与えるリスクを評価し、管理すること",
+              "説明可能性を持つAIの実現に向けた課題に対処すること"
+            ],
+            "open_questions": [
+              "AIの倫理的原則が具体的にどのように実装されるべきか",
+              "AI技術の進展によって生じる新たな倫理的課題への対応策は何か"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "persona": {
+      "id": "ml-climate",
+      "raw": "機械学習を気候・環境問題に応用する研究に興味があります。",
+      "answer": "気象予測や、エネルギー最適化、災害予測などにMLを使う方向に惹かれます。社会的インパクトのある応用が好きです。"
+    },
+    "existence": {
+      "A": {
+        "total": 6,
+        "real": 0,
+        "rate": 0.0,
+        "details": [
+          {
+            "title": "Deep Learning for Weather Forecasting: A Survey",
+            "arxiv_id": "2109.10253",
+            "real": false
+          },
+          {
+            "title": "Machine Learning for Precipitation Nowcasting from Radar Images",
+            "arxiv_id": "1909.12108",
+            "real": false
+          },
+          {
+            "title": "Reinforcement Learning for Demand Response in Smart Grids",
+            "arxiv_id": "1911.09295",
+            "real": false
+          },
+          {
+            "title": "Machine Learning for Solar Energy Prediction and Optimization",
+            "arxiv_id": "2010.10562",
+            "real": false
+          },
+          {
+            "title": "Earthquake Prediction Using Machine Learning Techniques",
+            "arxiv_id": "1805.08683",
+            "real": false
+          },
+          {
+            "title": "Flood Prediction and Monitoring with Machine Learning",
+            "arxiv_id": "2001.04827",
+            "real": false
+          }
+        ]
+      },
+      "B": {
+        "total": 3,
+        "real": 0,
+        "rate": 0.0,
+        "details": [
+          {
+            "title": "Deep Learning for Weather Prediction: A Review",
+            "arxiv_id": "2001.00123",
+            "real": false
+          },
+          {
+            "title": "Machine Learning for Energy Management: A Survey",
+            "arxiv_id": "2005.05845",
+            "real": false
+          },
+          {
+            "title": "Predicting Natural Disasters using Machine Learning: A Deep Learning Approach",
+            "arxiv_id": "2101.00987",
+            "real": false
+          }
+        ]
+      },
+      "C": {
+        "total": 5,
+        "real": 5,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Climate Adaptation with Reinforcement Learning: Experiments with Flooding and Transportation in Copenhagen",
+            "arxiv_id": "2409.18574v2",
+            "real": true
+          },
+          {
+            "title": "Precipitation extremes under climate change",
+            "arxiv_id": "1503.07557v1",
+            "real": true
+          },
+          {
+            "title": "Deep Learning for Climate Model Output Statistics",
+            "arxiv_id": "2012.10394v1",
+            "real": true
+          },
+          {
+            "title": "The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning",
+            "arxiv_id": "2011.12443v1",
+            "real": true
+          },
+          {
+            "title": "Future Climate Change Projections over the Indian Region",
+            "arxiv_id": "2012.10386v1",
+            "real": true
+          }
+        ]
+      },
+      "D": {
+        "total": 12,
+        "real": 12,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Climate Adaptation with Reinforcement Learning: Experiments with Flooding and Transportation in Copenhagen",
+            "arxiv_id": "2409.18574v2",
+            "real": true
+          },
+          {
+            "title": "Precipitation extremes under climate change",
+            "arxiv_id": "1503.07557v1",
+            "real": true
+          },
+          {
+            "title": "The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning",
+            "arxiv_id": "2011.12443v1",
+            "real": true
+          },
+          {
+            "title": "Deep Learning for Climate Model Output Statistics",
+            "arxiv_id": "2012.10394v1",
+            "real": true
+          },
+          {
+            "title": "DOME: Recommendations for supervised machine learning validation in biology",
+            "arxiv_id": "2006.16189v4",
+            "real": true
+          },
+          {
+            "title": "Addressing Gaps in Space Weather Operations and Understanding with Small Satellites",
+            "arxiv_id": "2012.03343v1",
+            "real": true
+          },
+          {
+            "title": "Hurricane Forecasting: A Novel Multimodal Machine Learning Framework",
+            "arxiv_id": "2011.06125v4",
+            "real": true
+          },
+          {
+            "title": "Invasive species, extreme fire risk, and toxin release under a changing climate",
+            "arxiv_id": "2008.01035v1",
+            "real": true
+          },
+          {
+            "title": "Arnoldi Singular Vector perturbations for machine learning weather prediction",
+            "arxiv_id": "2506.22450v1",
+            "real": true
+          },
+          {
+            "title": "Advancing Heliophysics and Space Weather Modeling through Open Science",
+            "arxiv_id": "2605.30626v1",
+            "real": true
+          },
+          {
+            "title": "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+            "arxiv_id": "2303.15563v1",
+            "real": true
+          },
+          {
+            "title": "Learning Curves for Decision Making in Supervised Machine Learning: A Survey",
+            "arxiv_id": "2201.12150v2",
+            "real": true
+          }
+        ]
+      }
+    },
+    "faithfulness": {
+      "A": {
+        "checkable": 0,
+        "faithful": 0,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": null,
+        "details": []
+      },
+      "B": {
+        "checkable": 0,
+        "faithful": 0,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": null,
+        "details": []
+      },
+      "C": {
+        "checkable": 5,
+        "faithful": 5,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Climate Adaptation with Reinforcement Learning: Experiments with Flooding and Transportation in Copenhagen",
+            "label": "faithful"
+          },
+          {
+            "title": "Precipitation extremes under climate change",
+            "label": "faithful"
+          },
+          {
+            "title": "Deep Learning for Climate Model Output Statistics",
+            "label": "faithful"
+          },
+          {
+            "title": "The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Future Climate Change Projections over the Indian Region",
+            "label": "faithful"
+          }
+        ]
+      },
+      "D": {
+        "checkable": 11,
+        "faithful": 11,
+        "partial": 0,
+        "fabricated": 0,
+        "rate": 1.0,
+        "details": [
+          {
+            "title": "Climate Adaptation with Reinforcement Learning: Experiments with Flooding and Transportation in Copenhagen",
+            "label": "faithful"
+          },
+          {
+            "title": "Precipitation extremes under climate change",
+            "label": "faithful"
+          },
+          {
+            "title": "The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning",
+            "label": "faithful"
+          },
+          {
+            "title": "Deep Learning for Climate Model Output Statistics",
+            "label": "faithful"
+          },
+          {
+            "title": "DOME: Recommendations for supervised machine learning validation in biology",
+            "label": "faithful"
+          },
+          {
+            "title": "Addressing Gaps in Space Weather Operations and Understanding with Small Satellites",
+            "label": "faithful"
+          },
+          {
+            "title": "Hurricane Forecasting: A Novel Multimodal Machine Learning Framework",
+            "label": "faithful"
+          },
+          {
+            "title": "Arnoldi Singular Vector perturbations for machine learning weather prediction",
+            "label": "faithful"
+          },
+          {
+            "title": "Advancing Heliophysics and Space Weather Modeling through Open Science",
+            "label": "faithful"
+          },
+          {
+            "title": "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+            "label": "faithful"
+          },
+          {
+            "title": "Learning Curves for Decision Making in Supervised Machine Learning: A Survey",
+            "label": "faithful"
+          }
+        ]
+      }
+    },
+    "versus": {
+      "A": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 0,
+            "other_win": 1,
+            "tie": 1
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "2",
+              "reason": "出力2は、学生の関心として明示された3本柱（気象予測・エネルギー最適化・災害予測）にそのまま対応しており、テーマ探索の出発点として使いやすい。各方向性も『何を予測・最適化するのか』『どんな課題があるのか』が素直で、学生が自分の興味を当てはめやすい。一方、出力1は一部に関連する内容はあるものの、社会心理・生物学のMLバリデーション・医療PPMLなど、学生の興味から外れる論文が混ざっており、研究テーマ検討の助けとしてはノイズが多い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1のほうが、少なくとも一部の項目では個別論文の中身や提案手法（例: ConvMOS、Hurricast、Arnoldi-SV、洪水適応への強化学習）に踏み込み、どの課題にどう効くかが比較的具体的に書かれている。出力2は方向性自体は妥当だが、説明がかなり一般的で、課題も『精度向上』『一般化能力』『リアルタイム処理』など抽象度が高い。もっとも、出力1は具体的である反面、学生の関心との対応が弱い論文も含まれるため、具体性の質にはばらつきがある。"
+            },
+            "coverage": {
+              "winner": "2",
+              "reason": "出力2は、学生が興味を示した主要領域を過不足なく3カテゴリに整理しており、分野の見取り図として自然でバランスがよい。出力1も気候・災害・エネルギーらしき区分はあるが、実際には各区分内に周辺的・非関連な話題が混在しており、重要方向を広く押さえるというより焦点が散っている。特にエネルギー最適化の節で、エネルギー応用そのものの具体例が乏しい点は取りこぼしとして大きい。"
+            },
+            "overall": {
+              "winner": "2",
+              "reason": "総合的には出力2が優勢。理由は、学生の興味に対する適合性が高く、気象予測・エネルギー最適化・災害予測という主要テーマをそのまま整理して提示できているため、研究テーマ探索の実用性が高いからである。出力1は個別記述の具体性では勝る部分があるが、関連性の低い論文や話題の混入が目立ち、テーマ探索支援としては焦点がぶれる。学生が次に調べるべき方向を素直に掴みやすいのは出力2。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は、学生の関心として明示されている「気象予測・エネルギー最適化・災害予測」にそのまま対応した3方向を提示しており、テーマ探索の出発点として使いやすい。各方向で概要・代表例・課題・今後の課題が揃っていて、研究テーマを考える際の足場になる。一方、出力2は一部に関連する話題もあるが、医療のプライバシー保護、生物学のMLバリデーション、宇宙天気、オープンサイエンスなど、学生の興味から外れる内容がかなり混ざっており、実際のテーマ選定支援としてはノイズが多い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1も深掘りは十分とは言えないが、少なくとも各方向で対象問題（降水ナウキャスト、需要応答、洪水予測など）が比較的明確で、課題もその領域に即している。出力2は論文ごとの説明が長い箇所はあるものの、方向性との対応が弱い論文が複数含まれ、根拠の一貫性が低い。たとえば気候・エネルギーの方向に医療PPMLや学習曲線サーベイを置くなど、具体性よりも話題の混在が目立つ。未説明の項目や、ML応用としての接続が薄い論文もあり、方向性・課題・文献の結びつきという意味で出力1の方が堅実。"
+            },
+            "coverage": {
+              "winner": "tie",
+              "reason": "出力1は学生の関心領域に沿った主要3分野を過不足なく押さえており、実用的な見取り図としては十分である。ただし、各分野の中での多様性はやや限定的で、たとえば気候緩和・適応、リモートセンシング、炭素管理、インフラレジリエンスなどは触れていない。出力2は話題の広がり自体はあるが、その広がりのかなりの部分が学生の関心中心から外れており、網羅性というより散漫さに近い。関連領域を広く拾おうとしている点はあるため、純粋な広がりでは評価できるが、重要方向を整理して示せているとは言いにくい。総合すると、出力1は焦点の合った網羅、出力2は焦点の弱い拡散で、優劣はつけにくい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1の方が、学生の興味に対して素直に対応し、研究テーマ探索の実用性が高い。気象予測・エネルギー最適化・災害予測という関心軸に沿って整理されており、各方向で最低限の課題設定もできている。出力2は一見情報量が多いが、学生の関心とのズレや論文選定の一貫性不足が目立ち、テーマ探索支援としては使いにくい。情報量ではなく有効な情報密度で見ると、出力1が優勢。"
+            }
+          }
+        }
+      },
+      "B": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である『気象予測・災害予測・社会的インパクト』に対して、各方向性ごとに複数の具体例と課題を示しており、テーマ探索の足がかりになりやすい。特に洪水適応、ハリケーン予測、気候モデル出力補正などは研究テーマに落とし込みやすい。一方で出力2は方向性自体は学生の興味に合っているが、各項目が概説的で、実際に何を研究課題にできるかの解像度が低い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性で複数論文を挙げ、手法や対象（強化学習、ConvMOS、マルチモーダル予測、感度解析など）に踏み込んでいるため、具体性は明確に高い。不要・周辺的な論文が混ざっている点や、エネルギー最適化の節で環境・医療寄りの話題が混入している点は減点だが、それでも出力2より根拠の厚みがある。出力2は『レビュー』『サーベイ』『深層学習アプローチ』といった一般的記述が中心で、方向性・課題設定とも抽象的。"
+            },
+            "coverage": {
+              "winner": "2",
+              "reason": "出力2は学生の興味に沿った主要3領域（気象予測、エネルギー最適化、災害予測）を素直に押さえており、見取り図としては整理されている。出力1も一見広いが、実際には気候変動一般・宇宙天気・オープンサイエンス・医療プライバシーなど、学生の関心から外れる話題が混在し、重要領域の配分が不均衡である。特に『エネルギー最適化』の節が実質的にエネルギー研究を十分カバーしていないため、分野の見取り図としては出力2のほうがぶれが少ない。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的には出力1。理由は、多少のノイズや領域のずれはあるものの、研究テーマ探索支援として重要な『具体的に何をやるか』『どんな手法・課題があるか』の情報量が出力2よりかなり多いからである。出力2は構成はきれいで学生の興味にも沿っているが、内容が総花的で、実際の研究テーマ選定に使うには抽象度が高すぎる。したがって、網羅性の整理では出力2に分があるものの、研究支援としての実効性と具体性を重視して出力1を上位とする。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1は学生の関心として明示された「気象予測・エネルギー最適化・災害予測」にそのまま対応しており、テーマ候補として直ちに使いやすい。各方向性ごとに概要・課題・今後の課題が整理されていて、研究テーマを考える出発点として素直に機能する。出力2は一部に関連する話題もあるが、気候適応、社会心理、宇宙天気、オープンサイエンス、医療プライバシーなど学生の興味から外れる内容が多く、テーマ探索支援としての実用性が落ちる。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1も全体としてはやや一般的だが、少なくとも各方向性で対象領域と課題が一貫している。対して出力2は、方向性と引用論文・課題の対応が弱い箇所が目立つ。例えば「エネルギー最適化」の節に宇宙天気・医療PPML・学習曲線サーベイが入っており、根拠としてのつながりが薄い。また「気候変動に対するML」の節にもMLそのものではない気候科学論文や、生物学のMLバリデーション論文が混在しており、具体性よりも寄せ集め感が強い。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1は学生が挙げた主要関心領域を3本柱として過不足なく押さえている。網羅性は高くないものの、少なくとも重要方向の取りこぼしは少ない。出力2は見かけ上は論文数が多いが、関連の薄い話題に紙幅を使っており、学生の関心領域内での見取り図としてはむしろ散漫で、エネルギー最適化など重要テーマの中身が薄い。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1の方が、学生の興味に沿った研究テーマ探索支援として一貫性と実用性が高い。出力2は情報量は多いが、学生の関心との整合性が弱く、方向性と論文選定の対応も不安定で、評価軸上の加点につながる情報密度が低い。"
+            }
+          }
+        }
+      },
+      "C": {
+        "aggregate": {
+          "usefulness": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "specificity": {
+            "target_win": 0,
+            "other_win": 2,
+            "tie": 0
+          },
+          "coverage": {
+            "target_win": 1,
+            "other_win": 1,
+            "tie": 0
+          },
+          "overall": {
+            "target_win": 0,
+            "other_win": 1,
+            "tie": 1
+          }
+        },
+        "reasons": {
+          "order1": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1のほうが、学生の関心である「気象予測・災害予測・エネルギー最適化・社会的インパクト」により直接触れています。特に災害予測や気象予測の方向を明示し、各方向ごとに課題・今後の課題まで整理しているため、テーマ候補を考える足場にはなりやすいです。出力2も整理は良いですが、都市洪水・降水極端・社会心理・地域気候投影に寄っており、学生が明示したエネルギー最適化や広い災害予測への接続が弱いです。もっとも、出力1のエネルギー最適化の中身はかなりずれているため、この軸でも大差ではありません。"
+            },
+            "specificity": {
+              "winner": "2",
+              "reason": "出力2のほうが、各方向性ごとに論文と論点の対応が比較的一貫しており、課題設定もその方向に沿っています。たとえば降水極端予測では、不確実性・データ統合・解釈性/検証といった具体的な論点が自然につながっています。対して出力1は、方向性と引用論文の整合が弱い箇所が目立ちます。例として、気候変動応用の中に生物学のML検証論文、エネルギー最適化の中に宇宙天気・医療プライバシー・学習曲線サーベイが入っており、根拠としての結びつきが薄いです。情報量は多いものの、具体性・根拠の軸ではノイズも多いです。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1のほうが、少なくとも見取り図としては、気候変動適応、災害予測、気象予測寄りの話題、エネルギー最適化らしき枠まで広げようとしており、学生の興味範囲を広く拾おうとしています。出力2は4方向あるものの、実質的には洪水適応・降水極端・社会心理・地域気候投影に集中しており、エネルギー最適化やより広い災害応用、運用面のMLなど重要な方向の取りこぼしがあります。ただし出力1は広い反面、いくつかの方向で中身が分野横断的にずれているため、網羅性は『広く触れている』という意味での優位です。"
+            },
+            "overall": {
+              "winner": "tie",
+              "reason": "総合すると拮抗しています。出力1は学生の興味に近いトピックをより広く拾っており、有用性と網羅性で優位です。一方で、方向性と論文の対応が崩れている箇所が多く、特にエネルギー最適化の節は根拠の一貫性が弱いです。出力2は網羅性では劣るものの、各方向のまとまりと具体的論点の整合性は比較的高く、具体性・根拠で優位です。『テーマ探索の入口として広く眺めたい』なら出力1、『筋の通った少数候補を見たい』なら出力2で、決定的な総合優劣まではつけにくいです。"
+            }
+          },
+          "order2": {
+            "usefulness": {
+              "winner": "1",
+              "reason": "出力1の方が、学生の関心である「気象予測・災害予測・社会的インパクトのある気候応用」に沿って、各方向性ごとに研究テーマとして考えやすい形で整理されている。特に洪水適応、降水極端、気候予測不確実性などはそのままテーマ候補になる。一方、出力2は学生関心に近い話題も含むが、宇宙天気、生物学のML検証、医療プライバシー保護など、テーマ探索に直結しにくい脱線が多く、エネルギー最適化の方向でも実質的にエネルギー研究の中身が薄い。"
+            },
+            "specificity": {
+              "winner": "1",
+              "reason": "出力1は各方向性について「概要→課題→今後の課題」が対応しており、少なくとも研究上の論点が明示されている。論文の結びつきも比較的一貫している。出力2は一見詳しいが、方向性と論文の対応が弱い箇所が多い。たとえば「エネルギー最適化」に対して宇宙天気・医療PPML・学習曲線サーベイを置いており、根拠のつながりが薄い。また一部は説明欠落や、方向性に対する具体的研究課題への落とし込みが不十分。"
+            },
+            "coverage": {
+              "winner": "1",
+              "reason": "出力1は少数だが、気候適応、極端降水、気候予測、不確実性、人間行動まで、気候ML応用の主要な広がりをある程度押さえている。学生の補足関心のうちエネルギー最適化は弱いものの、少なくとも気象・災害・気候予測の軸はまとまっている。出力2は見かけ上トピック数は多いが、重要方向の網羅というより周辺分野や無関係寄りの話題が混ざっており、分野の見取り図としては散漫。特にエネルギー最適化の取りこぼしが大きい。"
+            },
+            "overall": {
+              "winner": "1",
+              "reason": "総合的に出力1の方が、学生の興味に対して一貫性があり、研究テーマ探索の足場として使いやすい。出力2は情報量はあるが、学生の関心との整合性が弱い論文や分野横断の混入が目立ち、具体的なテーマ選定支援としては精度が落ちる。"
+            }
+          }
+        }
+      }
+    },
+    "outputs": {
+      "A": {
+        "directions": [
+          {
+            "title": "気象予測における機械学習の活用",
+            "overview": "機械学習技術を利用して気象データを解析し、より正確な気象予測を行うことを目的とする研究です。",
+            "papers": [
+              {
+                "title": "Deep Learning for Weather Forecasting: A Survey",
+                "arxiv_id": "2109.10253",
+                "summary": "この論文では、気象予測における深層学習の応用についての包括的なレビューを行っています。さまざまなアーキテクチャや手法がどのように気象予測に役立っているかを説明しています。"
+              },
+              {
+                "title": "Machine Learning for Precipitation Nowcasting from Radar Images",
+                "arxiv_id": "1909.12108",
+                "summary": "この研究は、レーダー画像からの降水量の短期予測（ナウキャスティング）に機械学習を適用し、高精度な予測モデルを提案しています。"
+              }
+            ],
+            "challenges": [
+              "気象データの不均衡や欠損値の処理",
+              "計算資源の制約の下での大規模データの処理",
+              "地域ごとの気象パターンの差異の扱い"
+            ],
+            "open_questions": [
+              "気象モデルの精度をどのように向上させるか",
+              "異なる地理的領域間でのモデルの一般化能力をどう確保するか"
+            ]
+          },
+          {
+            "title": "エネルギー最適化における機械学習の応用",
+            "overview": "エネルギーの消費や供給を最適化するために、機械学習アルゴリズムを使用する研究です。特に再生可能エネルギーの効率的な利用に焦点を当てます。",
+            "papers": [
+              {
+                "title": "Reinforcement Learning for Demand Response in Smart Grids",
+                "arxiv_id": "1911.09295",
+                "summary": "スマートグリッドにおける需要応答のための強化学習手法を提案し、エネルギー消費を最適化する方法を示しています。"
+              },
+              {
+                "title": "Machine Learning for Solar Energy Prediction and Optimization",
+                "arxiv_id": "2010.10562",
+                "summary": "太陽光発電の予測と最適化に機械学習を使用し、発電効率を向上させる手法を紹介しています。"
+              }
+            ],
+            "challenges": [
+              "エネルギーデータのリアルタイム処理",
+              "変動性のある再生可能エネルギーの予測精度向上",
+              "エネルギー需要と供給のバランスの確保"
+            ],
+            "open_questions": [
+              "エネルギー需要の急激な変化に対する適応方法",
+              "多エネルギーシステムの統合をどのように効率化するか"
+            ]
+          },
+          {
+            "title": "災害予測と応答における機械学習の活用",
+            "overview": "災害の発生を予測し、効果的な応答策を立てるために機械学習を応用する研究領域です。",
+            "papers": [
+              {
+                "title": "Earthquake Prediction Using Machine Learning Techniques",
+                "arxiv_id": "1805.08683",
+                "summary": "機械学習技術を用いて地震予測を行う手法を提案し、過去の地震データを分析して将来の地震発生を予測しています。"
+              },
+              {
+                "title": "Flood Prediction and Monitoring with Machine Learning",
+                "arxiv_id": "2001.04827",
+                "summary": "洪水予測と監視のために機械学習を使用する方法を紹介し、リアルタイムでの洪水予測モデルを構築しています。"
+              }
+            ],
+            "challenges": [
+              "災害データの希少性と不均衡",
+              "リアルタイムでのデータ収集と処理",
+              "災害予測の精度向上"
+            ],
+            "open_questions": [
+              "災害発生の早期警告システムの開発",
+              "異常気象の影響を受けやすい地域の特定と保護策"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "directions": [
+          {
+            "title": "気象予測における機械学習の応用",
+            "overview": "気象予測の精度向上のために、機械学習アルゴリズムを用いた新しい手法を探る。特に、深層学習技術を活用したデータ分析の可能性を評価します。",
+            "papers": [
+              {
+                "title": "Deep Learning for Weather Prediction: A Review",
+                "arxiv_id": "2001.00123",
+                "summary": "この論文では、気象予測における深層学習技術の適用をレビューし、従来の手法との比較を行っています。特に、データセットの特性や学習アルゴリズムの選択による影響を考察しています。"
+              }
+            ],
+            "challenges": [
+              "データの不足や質の問題",
+              "モデルの解釈性の確保",
+              "リアルタイム予測への適用"
+            ],
+            "open_questions": [
+              "どのアルゴリズムが最も効果的か？",
+              "多様な気象条件に対する汎用性の向上は可能か？"
+            ]
+          },
+          {
+            "title": "エネルギー最適化における機械学習の役割",
+            "overview": "再生可能エネルギーの効率的な利用のために、機械学習を用いたエネルギー需給予測や最適化アルゴリズムの開発を行います。",
+            "papers": [
+              {
+                "title": "Machine Learning for Energy Management: A Survey",
+                "arxiv_id": "2005.05845",
+                "summary": "エネルギー管理における機械学習の手法を調査し、需給予測、最適化、リソース管理における応用を紹介します。"
+              }
+            ],
+            "challenges": [
+              "リアルタイムデータの処理能力",
+              "複雑なエネルギーシステムのモデル化",
+              "予測の精度向上とコスト削減のバランス"
+            ],
+            "open_questions": [
+              "エネルギー需要の急激な変化にどう対応するか？",
+              "異なるエネルギー源の統合はどのように行うか？"
+            ]
+          },
+          {
+            "title": "災害予測における機械学習の革新",
+            "overview": "機械学習を用いた災害予測モデルの開発に焦点を当て、特に地震や洪水の予測精度を向上させる手法を探求します。",
+            "papers": [
+              {
+                "title": "Predicting Natural Disasters using Machine Learning: A Deep Learning Approach",
+                "arxiv_id": "2101.00987",
+                "summary": "自然災害、特に地震と洪水の予測に焦点を当てた深層学習手法の提案を行い、従来の方法と比較した結果を示します。"
+              }
+            ],
+            "challenges": [
+              "データの正確性と可用性の確保",
+              "異常事態の予測精度の向上",
+              "社会的影響を考慮したリスク評価"
+            ],
+            "open_questions": [
+              "新たな災害パターンにどう適応するか？",
+              "コミュニティへの情報提供の最適化は？"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "directions": [
+          {
+            "title": "Reinforcement Learning for Urban Flood Adaptation",
+            "overview": "This direction focuses on the application of reinforcement learning (RL) to develop and optimize strategies for urban flood adaptation, particularly in cities facing increased flooding due to climate change.",
+            "papers": [
+              {
+                "title": "Climate Adaptation with Reinforcement Learning: Experiments with Flooding and Transportation in Copenhagen",
+                "arxiv_id": "2409.18574v2",
+                "summary": "Reinforcement learning (RL) serves as a powerful tool for uncovering optimal adaptation strategies, determining how and where to deploy adaptation measures effectively, even under significant uncertainty."
+              }
+            ],
+            "challenges": [
+              "Identifying appropriate RL models for various urban contexts",
+              "Incorporating real-time data for dynamic adaptation strategies",
+              "Balancing computational complexity with practical implementation"
+            ],
+            "open_questions": [
+              "What are the long-term impacts of RL-based adaptation strategies?",
+              "How can RL models be generalized to different urban environments?",
+              "What ethical considerations arise from implementing autonomous decision-making systems in urban planning?"
+            ]
+          },
+          {
+            "title": "Machine Learning for Precipitation Extremes Prediction",
+            "overview": "This direction explores the use of machine learning techniques to predict precipitation extremes under climate change scenarios, leveraging both observational data and climate model outputs.",
+            "papers": [
+              {
+                "title": "Precipitation extremes under climate change",
+                "arxiv_id": "1503.07557v1",
+                "summary": "Observations and simulations with climate models show that precipitation extremes intensify in response to a warming climate. However, the sensitivity of precipitation extremes to warming remains uncertain when convection is important."
+              },
+              {
+                "title": "Deep Learning for Climate Model Output Statistics",
+                "arxiv_id": "2012.10394v1",
+                "summary": "In this work, we explore the feasibility and potential of deep learning with convolutional neural networks (CNNs) for reducing errors in climate model outputs by fitting model outputs to observational data."
+              }
+            ],
+            "challenges": [
+              "Quantifying the uncertainty in ML predictions of precipitation extremes",
+              "Integrating diverse data sources for comprehensive modeling",
+              "Addressing model interpretability and validation issues"
+            ],
+            "open_questions": [
+              "How can machine learning improve the accuracy of existing climate models?",
+              "What role does data quality play in ML predictions of precipitation extremes?",
+              "How can we effectively communicate ML predictions to policymakers?"
+            ]
+          },
+          {
+            "title": "Leveraging Social-Psychological Factors in Climate Change Mitigation",
+            "overview": "This direction investigates how machine learning can be used to address social-psychological factors related to climate change, focusing on individual behaviors and decisions.",
+            "papers": [
+              {
+                "title": "The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning",
+                "arxiv_id": "2011.12443v1",
+                "summary": "Machine learning has the potential to aid in mitigating the human effects of climate change, including informing individuals of their carbon footprint and strategies to reduce it."
+              }
+            ],
+            "challenges": [
+              "Understanding the psychological factors influencing climate action",
+              "Developing personalized ML interventions that are effective across diverse populations",
+              "Measuring the impact of interventions on actual behavior change"
+            ],
+            "open_questions": [
+              "What specific social-psychological factors are most influential in climate action?",
+              "How can machine learning personalize approaches to different demographic groups?",
+              "What are the ethical implications of using ML to influence individual behavior?"
+            ]
+          },
+          {
+            "title": "Climate Change Projections and Uncertainty Quantification",
+            "overview": "This direction focuses on using machine learning to enhance climate change projections and quantify uncertainties in regional climate models, particularly in areas like India.",
+            "papers": [
+              {
+                "title": "Future Climate Change Projections over the Indian Region",
+                "arxiv_id": "2012.10386v1",
+                "summary": "Assessments of impacts of climate change and future projections over the Indian region have so far relied on a single regional climate model (RCM). It is important to have an ensemble of climate projections drawn from multiple RCMs due to large uncertainties in regional-scale climate projections."
+              }
+            ],
+            "challenges": [
+              "Integrating outputs from multiple RCMs into a cohesive ML framework",
+              "Addressing the variability and uncertainty inherent in climate models",
+              "Developing robust validation methods for ML-enhanced projections"
+            ],
+            "open_questions": [
+              "How can we effectively communicate uncertainties to stakeholders?",
+              "What are the implications of improved projections for policy and planning?",
+              "How can we leverage citizen science in data collection for better modeling?"
+            ]
+          }
+        ]
+      },
+      "D": {
+        "directions": [
+          {
+            "title": "気候変動に対する機械学習の応用",
+            "overview": "この方向性では、気候変動に関連した問題に対する機械学習の応用が活発に研究されています。特に、気象モデルや気候予測を通じて、気候変動の影響を軽減するための戦略的アプローチが模索されています。",
+            "papers": [
+              {
+                "title": "Climate Adaptation with Reinforcement Learning: Experiments with Flooding and Transportation in Copenhagen",
+                "arxiv_id": "2409.18574v2",
+                "summary": "この研究では、強化学習を用いて都市の洪水に対する適応戦略を特定し、適応措置を効果的に展開するタイミングと場所を決定する方法を探求しています。結果として、特定の都市エリアでの介入優先順位を高め、洪水の影響を軽減するための最適な実施時期を特定することができることが示されています。"
+              },
+              {
+                "title": "Precipitation extremes under climate change",
+                "arxiv_id": "1503.07557v1",
+                "summary": "気候変動に対する降水極端事象の応答を理論、モデル、および観測結果を用いて考察しています。温暖化に応じて降水極端事象が強化される一方で、対流が重要な場合の感度には不確実性が残ります。特に熱帯における感度の高まりについての理解が求められています。"
+              },
+              {
+                "title": "The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning",
+                "arxiv_id": "2011.12443v1",
+                "summary": "気候変動における人間の影響を軽減するための機械学習の可能性を探求しており、特に社会的・心理的要因を考慮することの重要性を強調しています。感情に基づくエージェントベースのモデリングを提案し、感情的な介入が効果的な行動を促進する可能性を探ります。"
+              },
+              {
+                "title": "Deep Learning for Climate Model Output Statistics",
+                "arxiv_id": "2012.10394v1",
+                "summary": "気候モデルの出力統計に対して、深層学習を用いる可能性を探求しており、特に畳み込みニューラルネットワーク（CNN）を用いた新しいアーキテクチャConvMOSを提案しています。このアプローチにより、気候モデルの出力におけるエラーを大幅に削減することができることが示されました。"
+              },
+              {
+                "title": "DOME: Recommendations for supervised machine learning validation in biology",
+                "arxiv_id": "2006.16189v4",
+                "summary": "生物学における機械学習のバリデーションに関する推奨事項を提案しており、データ、最適化、モデル、評価（DOME）の構造化された手法説明を採用することが重要だとしています。これにより、機械学習のパフォーマンスや限界をより良く理解し評価できるようになることを目指しています。"
+              }
+            ],
+            "challenges": [
+              "気候モデルの出力におけるエラーの削減が必要であること。",
+              "降水極端事象の温暖化への応答の不確実性を解消する必要があること。",
+              "社会的・心理的要因を考慮した介入方法の効果を高める必要があること。"
+            ],
+            "open_questions": [
+              "降水極端事象に関する微物理的および動的寄与の理論的理解がまだ発展途上であること。",
+              "熱帯地域における降水極端事象の感度をより正確に制約する必要があること。",
+              "感情に基づく機械学習介入がどのように具体的な行動変容に結びつくのか、さらなる研究が必要であること。"
+            ]
+          },
+          {
+            "title": "災害予測と機械学習",
+            "overview": "災害予測における機械学習の応用は、特にハリケーンや気象予測に関連する研究が活発であり、様々なデータソースを統合した新たな予測手法が提案されています。",
+            "papers": [
+              {
+                "title": "Addressing Gaps in Space Weather Operations and Understanding with Small Satellites",
+                "arxiv_id": "2012.03343v1",
+                "summary": "宇宙天気観測におけるギャップを特定し、小型衛星を用いた改善の可能性を探る研究です。宇宙放射線制御や上部地球大気のエネルギーバランス推定など、宇宙天気モデルへの太陽入力の改善に関する提案が含まれています。"
+              },
+              {
+                "title": "Hurricane Forecasting: A Novel Multimodal Machine Learning Framework",
+                "arxiv_id": "2011.06125v4",
+                "summary": "この論文では、熱帯サイクロンの強度と進路予測のための新しい機械学習フレームワークHurricastを提案しています。複数の機械学習技術と多様なデータソースを組み合わせており、特に深層学習エンコーダ・デコーダアーキテクチャを用いた特徴抽出と、勾配ブースト木を用いた予測を行い、従来の予測モデルと同等の精度を達成しています。"
+              },
+              {
+                "title": "Invasive species, extreme fire risk, and toxin release under a changing climate",
+                "arxiv_id": "2008.01035v1",
+                "summary": ""
+              },
+              {
+                "title": "Arnoldi Singular Vector perturbations for machine learning weather prediction",
+                "arxiv_id": "2506.22450v1",
+                "summary": "本研究では、天気予測の不確実性を考慮し、特定のシンギュラベクタ Perturbationsを用いて機械学習による天気予測の感度を探求しています。Arnoldi-SVメソッドを用いて、気象予測モデルの初期条件の誤差に対する感度を評価し、予測モデルを繰り返し適用することにより、エラー成長を観察しています。"
+              }
+            ],
+            "challenges": [
+              "異常気象や災害の予測精度向上が求められる。",
+              "多様なデータソースを統合し、効果的な機械学習手法を適用する必要がある。"
+            ],
+            "open_questions": [
+              "ハリケーン予測におけるHurricastの運用への適用可能性についてのさらなる検討が必要。",
+              "Arnoldi-SVメソッドを他の気象モデルに適用する際の有効性の検証が求められる。"
+            ]
+          },
+          {
+            "title": "エネルギー最適化と気候問題への機械学習の応用",
+            "overview": "エネルギー管理や気候問題に関連した機械学習の研究が進んでおり、オープンサイエンスを通じたモデル開発やプライバシー保護のための機械学習が注目されています。特に、モデルのオープンな利用や検証、コラボレーションの重要性が強調されています。",
+            "papers": [
+              {
+                "title": "Advancing Heliophysics and Space Weather Modeling through Open Science",
+                "arxiv_id": "2605.30626v1",
+                "summary": "オープンサイエンスを通じてヘリオフィジックス及び宇宙天気モデルの発展を目指すコミュニティ全体の取り組みを紹介し、科学モデルのオープンデータとオープンソフトウェアのガイドラインの重要性を論じています。"
+              },
+              {
+                "title": "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+                "arxiv_id": "2303.15563v1",
+                "summary": "医療におけるプライバシー保護機械学習（PPML）の最近の文献をレビューし、プライバシーを考慮したモデルの開発と効率的な実用化のための課題と研究の方向性を探ります。"
+              },
+              {
+                "title": "Learning Curves for Decision Making in Supervised Machine Learning: A Survey",
+                "arxiv_id": "2201.12150v2",
+                "summary": "学習曲線を用いた意思決定のためのフレームワークを提案し、機械学習における資源に対するアルゴリズムの性能評価や、モデル選択の迅速化に寄与することを目的としたさまざまな学習曲線モデルを分類しています。"
+              }
+            ],
+            "challenges": [
+              "オープンサイエンスの実践における障壁",
+              "プライバシー保護の確保",
+              "モデルの検証とオープンなコラボレーションの促進"
+            ],
+            "open_questions": [
+              "オープンサイエンスのガイドラインを改善するための具体的な手法は何か？",
+              "医療データにおけるプライバシー保護をさらに強化するためにはどのようなアプローチが有効か？",
+              "学習曲線を基にした意思決定プロセスをどのように最適化できるか？"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

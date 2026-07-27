@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# 発表資料など非公開にしたいもの
+docs/
+
 # Python
 __pycache__/
 *.py[cod]
